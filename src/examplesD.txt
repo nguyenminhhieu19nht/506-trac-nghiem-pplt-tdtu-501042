@@ -1,0 +1,82 @@
+9-1 Trên sơ đồ phả hệ ngôn ngữ, Lan nối ba thẻ BCPL → B → C.
+9-2 Lớp làm áp phích kỷ niệm 50 năm ngôn ngữ C vào năm 2022.
+9-3 Máy bán vé lặp qua từng khách, nếu khách là trẻ em thì giảm giá.
+9-4 Trong hàm tính lương, kế toán đặt tên biến là luong_thang3.
+9-5 Quầy vé đặt int veCon = 80; trước các hàm bán vé và hoàn vé để cả hai cùng cập nhật.
+9-6 Mỗi lần gọi hàm tính tiền, int tong = 0; bắt đầu một hóa đơn mới.
+9-7 Bãi xe nhận thêm một ô tô, biến toàn cục soXe tăng từ 8 lên 9, địa chỉ vẫn thế.
+9-8 Ứng dụng bản đồ lưu vĩ độ bằng double viDo = 10.776889;
+9-9 Cân hàng cộng thêm 0,25 kg bằng khoiLuong += 0.25, viết khoiLuong &= 0.25 sẽ lỗi.
+9-10 Muốn giảm một nửa âm lượng 0,75, dùng amLuong /= 2 thay vì amLuong >>= 1.
+9-11 Trình chọn màu dùng printf("%x", 255u) để hiện mức đỏ ff.
+9-12 Công cụ xem quyền tệp dùng printf("%o", 420u) để hiện 644.
+9-13 Máy in vé dùng printf("Day %c", 'F') để ghi dãy ghế F.
+9-14 Bảng giờ tàu dùng printf("Ga %s", "Hue") để hiện Ga Hue.
+9-15 Bảo tàng in tổng lượt khách trong năm bằng printf("%ld", 1250000L).
+9-16 Khi tìm lỗi tính tiền, in printf("%p", (void *)&tong) ở hai hàm để đối chiếu địa chỉ.
+9-17 Tủ đông dùng printf("%d C", -18) để hiện nhiệt độ âm.
+9-18 Kính hiển vi hiển thị đường kính hạt theo mét bằng printf("%e", 0.000003).
+9-19 Cân lưu float m = 0.5f; dùng %.1f hiện 0.5, dùng %.1e hiện 5.0e-01.
+9-20 Bộ đếm int 16 bit có dấu không lưu nổi 40.000 khán giả trong sân.
+9-21 Hai bảng đèn có mã 5 và 2 đều đang sáng, nhưng 5 & 2 bằng 0 vì không trùng bóng nào.
+9-22 Chia đôi 1,5 lít sữa bằng sua *= 0.5, viết sua >>= 1 sẽ lỗi.
+9-23 Trò chơi nhân đôi điểm qua hai vòng, diem <<= 2 đưa 5 điểm lên 20.
+9-24 Ứng dụng đặt xe chọn giá rẻ hơn bằng giaA < giaB ? giaA : giaB.
+9-25 Tiệm bánh dùng puts("Het banh") rồi in giờ mở cửa ở dòng kế tiếp.
+9-26 Đồng hồ đếm đủ 8 nhịp thì printf("%o", 8u) hiện 10.
+9-27 Hàm thử giảm giá nhận bản sao giá áo 200.000 đồng, giá trên kệ vẫn nguyên.
+9-28 Còn 7 ghế, nhóm cần 5 chỗ nên duCho = (7 >= 5) nhận 1.
+9-29 Quán đủ 6 hộp bánh nhưng chỉ có 2 túi, điều kiện hop >= 5 && tui >= 5 cho 0.
+9-30 Trong ứng dụng nhạc, int *p = &amLuong; cho nút xoay chỉnh âm lượng qua *p.
+9-31 Mã kiện hàng B7# gồm ba ký tự có thể lưu riêng là 'B', '7' và '#'.
+9-32 Khai báo int tinhPhi(int km); trước main để gọi tinhPhi(8) rồi viết thân hàm sau.
+9-33 Mô phỏng thiên văn dùng float để lưu gần đúng khối lượng Trái Đất 5.97e24f kg.
+9-34 Trạm xe dùng enum Mau cho màu đèn và int luot[24] cho số xe từng giờ.
+9-35 Khi cộng doanh thu, gặp đơn đã hủy thì dùng continue để xét đơn kế tiếp.
+9-36 Phiếu thi lưu lựa chọn bằng char dapAn = 'D'; mỗi ô chiếm một byte.
+9-37 Nhãn cỡ áo char co[] = "M"; cần một ô cho M và một ô cho '\0'.
+9-38 Trên máy dùng ASCII, quét phím 'Z' rồi in bằng %d sẽ thấy 90.
+9-39 Máy in nhãn dùng ASCII in dấu sao bằng printf("%c", 42).
+9-40 Xe 12 chỗ có 9 khách, một người xuống nên 12 - --khach cho 4 chỗ trống.
+9-41 Trạm xăng dùng printf("Bom %d: %.2f L", 3, 4.5) để hiện Bom 3: 4.50 L.
+9-42 Gõ Y rồi Enter để xác nhận đặt bàn, int c = getchar(); nhận 'Y'.
+9-43 Trong trò chơi DOS, getch() nhận phím P để tạm dừng mà không in chữ P.
+9-44 Bài tập gõ phím trên DOS dùng getche() để hiện ngay chữ K vừa bấm.
+9-45 In số nhà chẵn từ 6 đến 10 bằng %3d, các số 6, 8 và 10 đều vừa ba cột.
+9-46 Bảng điện tử dùng for (;;) để chạy đi chạy lại dòng chữ chào khách.
+9-47 Đọc ảnh gặp lỗi, goto dong_tep; chuyển đến nhãn đóng tệp ở cuối hàm.
+9-48 Tìm thấy ghế trống đầu tiên, dùng break để dừng duyệt cả dãy.
+9-49 Rạp có 3 hàng, mỗi hàng 5 ghế. Trong int ghe[3][5], ghế cuối là ghe[2][4].
+9-50 Quầy nước cộng hai món rồi in hóa đơn bằng tong = 12 + 15; printf("%d", tong);
+9-51 Mỗi vòng đua cập nhật thoiGian = giay; in sau vòng lặp chỉ thấy thời gian vòng cuối.
+9-52 Với khachMoi || coThe && !hetHan, khách mới được ưu đãi dù chưa có thẻ.
+9-53 Có 18 quả cam và 12 quả táo, chia đều được tối đa 6 giỏ giống nhau.
+9-54 Trong bảng tiền điện 12 tháng, dien[7] là hóa đơn tháng 8.
+9-55 Muốn đổi số áo của An và Bình, gọi hoanvi(&aoAn, &aoBinh) để sửa cả hai biến.
+9-56 Hàm nhận hai số ghế 4 và 8 theo giá trị rồi đổi chỗ, vé gốc vẫn ghi 4 và 8.
+9-57 Cửa hàng và ứng dụng cùng gọi tinhPhiShip(), đổi giá giao hàng chỉ cần sửa một hàm.
+9-58 Cân báo 3,9 kg nhưng int kg = 3.9; chỉ lưu 3.
+9-59 Sửa nhãn trong char ten[] = "Tra da"; bằng strcpy(ten + 4, "me"); được Tra me.
+9-60 Chia 7 lít nước cho 3 bình, printf("%.2f", (double)7 / 3) hiện 2.33.
+9-61 Đóng 23 bánh vào hộp 8 chiếc, chia số dư cho 2 bạn. Mỗi bạn nhận 3 chiếc theo phép tính 23 % 8 / 2.
+9-62 Bảng điểm có int diem = 8; muốn p trỏ tới ô điểm này thì viết p = &diem;
+9-63 Đổi mã chuyến AB1 thành AB2 bằng char ma[] = "AB1"; ma[2] = '2';
+9-64 Với char ga[] = "Hue"; char *p = ga; bảng điện tử đọc được 'H' qua *p.
+9-65 Mã kho K27B nằm trong mảng ma. Máy quét lấy địa chỉ chữ số 7 bằng ma + 2.
+9-66 Đồng hồ gửi biến int buoc qua void *data = &buoc; ứng dụng đọc bằng int *p = data;
+9-67 Thưởng một điểm chuyên cần rồi cộng 5 điểm bài tập, viết riêng ++diem; diem += 5;
+9-68 Quầy đăng ký đọc cả tên An Le bằng char ten[30]; fgets(ten, sizeof ten, stdin);
+9-69 Nếu p trỏ tới thứ Hai trong lịch tuần thì p + 3 trỏ tới thứ Năm.
+9-70 Trên cùng dãy ghế, &ghe[9] - &ghe[4] cho khoảng cách 5 vị trí.
+9-71 Máy nhập hàng dùng scanf("%d", &soThung) để ghi số vừa gõ vào đúng biến.
+9-72 Mua 3 kg gạo giá 12,5 nghìn mỗi kg, tích 3L * 12.5f có kiểu float.
+9-73 Nhập 12B C với %d%c, máy đặt vé đọc ghế 12 dãy B, còn lại dấu cách và C.
+9-74 Bảng tỉ số int banThang[] = {2, 0, 3}; cho biết trận thứ hai ghi banThang[1] = 0 bàn.
+9-75 Khi chưa chọn bài hát, ứng dụng đặt char *baiDangChon = NULL;
+9-76 Quầy sách dùng soCuon * donGia để tính tiền và tong >= 200000 để xét miễn phí giao hàng.
+9-77 Nếu p trỏ tới soVe, sau *p = 4; cả quầy đọc soVe và màn hình đọc *p đều thấy 4 vé.
+9-78 Khai báo int tuoi = 18; rồi gọi tang(nam) sẽ lỗi nếu chưa khai báo nam.
+9-79 Với if (coVe) if (treEm) mienPhi(); else thuTien(); chỉ người lớn có vé mới trả tiền.
+9-80 Gọi napTien(&vi), hàm cộng 50 qua *p += 50; nên ví từ 20 lên 70.
+9-81 Thang máy ở tầng 3. Nếu p trỏ tới biến tang, printf("%d%d", tang, *p) hiện 33.
+9-82 Kho A hết hàng, kho B còn 4 món nên 0 || 4 cho 1, cửa hàng vẫn nhận đơn.

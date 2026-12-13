@@ -1,0 +1,81 @@
+3-1 Quán cà phê dùng int ly[7] để ghi số ly bán mỗi ngày trong tuần.
+3-2 Với int ve[4] = {8, 6}, hai suất chiếu cuối đều chưa bán vé nào.
+3-3 Chuyến xe đầu ngày có giờ khởi hành lưu ở gio[0].
+3-4 Ba bàn gọi 2, 7, 4 suất cơm. Đọc suat[1] để dọn 7 suất cho bàn thứ hai.
+3-5 Sáu ngăn tủ dùng các ô tu[0] đến tu[5]. Ngăn cuối ứng với tu[5].
+3-6 Có thể sửa giá trong gia[0], nhưng không thể gán cả mảng gia = giaMoi.
+3-7 Đồng hồ lưu số bước từ thứ Hai. *(buoc + 2) cho số bước thứ Tư.
+3-8 Khi nhập điểm từng môn, scanf("%d", diem + i) ghi vào đúng ô của môn i.
+3-9 Cộng 12, 8 và 7 đơn của ba ca để báo cáo 27 đơn trong ngày.
+3-10 Ứng dụng chỉ lưu 7 ngày. Phải chặn yêu cầu xem ngày thứ mười trước khi đọc lich[9].
+3-11 Với int ban[4] = {3, 1}, màn hình báo bàn cuối có 0 khách.
+3-12 Khai báo int sizeAo[2] = {38, 40, 42} thừa cỡ 42, cần thêm một ô.
+3-13 Từ danh sách giá 15, 22, 18 nghìn, *(gia + 2) lấy giá món thứ ba là 18 nghìn.
+3-14 Nếu mỗi int chiếm 4 byte, lưu 24 số đo theo giờ cần 96 byte.
+3-15 Hàm đổi chỗ ghi ghe[0] = 8 thì vé đầu tiên cũng cập nhật sang ghế 8.
+3-16 Khi p trỏ bài đầu, *(p + 1) xem trước bài thứ hai. Sau p++, bài đó thành bài hiện tại.
+3-17 Máy chấm công lưu 4 ca. Ghi giờ vào ca[4] sẽ vượt vùng lưu của ngày đó.
+3-18 Tại bài hát đầu tiên, nút Lùi phải kiểm tra vị trí trước khi đọc bai[i - 1].
+3-19 Nếu p trỏ trạm đầu tuyến, p[1] và *(p + 2) cho hai trạm kế tiếp.
+3-20 Với mảng menhGia tại nơi khai báo, sizeof menhGia / sizeof menhGia[0] đếm số mệnh giá.
+3-21 Nhà hát dùng int ghe[6][8] để quản lý 6 hàng, mỗi hàng 8 ghế.
+3-22 Bảng điểm 30 học sinh, mỗi bạn 3 môn, có 90 ô điểm.
+3-23 Ba lần đo chiều cao của bé thứ hai là 80, 83, 85 cm. cao[1][2] lưu 85.
+3-24 Để in sơ đồ lớp, duyệt từng dãy bàn rồi in từng chỗ ngồi trong dãy.
+3-25 Đội thứ hai ghi 2, 0, 3 bàn qua ba trận. ban[1][1] cho biết trận giữa ghi 0 bàn.
+3-26 Hàm void inLich(int lich[][7]) nhận bảng có mỗi hàng là một tuần.
+3-27 Trên bàn cờ ca rô, co[0][0] là ô ở góc trên bên trái.
+3-28 Để tính điểm của riêng Lan ở hàng đầu, truyền diem[0] và số môn cho hàm tính tổng.
+3-29 Với ảnh xám, *(*(anh + 1) + 1) đọc độ sáng điểm thứ hai trên dòng thứ hai.
+3-30 Khách chọn hàng thứ hai, ghế thứ ba. Rạp đánh dấu ghe[1][2] đã bán.
+3-31 Kho thứ hai còn 9 áo S, 7 áo M, 4 áo L. ton[1][2] cho biết còn 4 áo L.
+3-32 Bốn trạm đo hai lần mỗi ngày cần 32 byte mỗi ngày nếu mỗi số đo là int 4 byte.
+3-33 Khay 2 hàng, mỗi hàng 4 ô, chỉ chứa được 8 mã bánh khi khởi tạo.
+3-34 Với 2 ghế mỗi hàng và p = ghe[0], đọc ghế cuối hàng hai bằng ghe[1][1] thay vì p[3].
+3-35 Hàm in bảng ba ca mỗi ngày đọc khach[1][1] để báo lượng khách ca giữa ngày thứ hai.
+3-36 Khởi tạo int datCho[5][8] = {0} để cả 40 ghế đều trống lúc mở bán.
+3-37 Trong bảng tiền điện, *(*(dien + 1) + 1) lấy tiền điện tháng Hai của hộ thứ hai.
+3-38 Bảng lịch chỉ có hai tuần. Ghi lich[2][0] là ghi sang tuần thứ ba chưa có chỗ lưu.
+3-39 Hàm nhận int (*ton)[3] có thể trừ một áo cỡ L ngay tại ton[0][2] của kho đầu.
+3-40 Muốn xem hai tiết cuối của buổi thứ hai có ba tiết, đặt p = lich[1] rồi đọc p[1], p[2].
+4-1 Quầy vé lưu mã tuyến bằng char tuyen[] = "B12" để in lên vé.
+4-2 Trong mã "AB\0CD", máy in dùng %s chỉ in AB.
+4-3 Mã phòng "A205" cần char phong[5] để còn chỗ cho dấu kết thúc.
+4-4 Khách dùng địa chỉ nhà để nhận hàng. Chép bằng strcpy(noiNhan, nha) nếu mảng noiNhan đủ chỗ.
+4-5 Mã "HN07" nằm trong mảng 20 byte nhưng strlen chỉ đếm 4 byte.
+4-6 Với mã vé "B7K", in ma[1] bằng %c để hiện số 7.
+4-7 Với char tep[16] = "anh", gọi strcat(tep, ".jpg") để tạo tên anh.jpg.
+4-8 Khi xếp mã vé, strcmp("A12", "A15") trả số âm nên A12 đứng trước A15.
+4-9 Nếu cần sửa chữ đầu của nhãn "sale", hãy lưu nhãn trong char nhan[] trước khi sửa.
+4-10 Dùng fgets để đọc đủ tên đường "Le Van Sy", kể cả hai khoảng trắng.
+4-11 Với tên mạng "WiFiTang2", printf("%s", ten) giữ nguyên cả chữ hoa lẫn chữ thường.
+4-12 Dùng strcpy để chép tên cũ vào mảng dự phòng đủ rộng trước khi đổi tên tài khoản.
+4-13 In độ dài mã "VIP72" bằng printf("%zu", strlen(ma)) để hiện 5.
+4-14 Nhãn char ma[3] = "VIP" thiếu dấu kết thúc. Dùng printf("%.3s", ma) để in đúng ba chữ.
+4-15 Với char ma[8] = "VN", strncat(ma, "2026", 2) tạo mã VN20.
+4-16 Nối "12" vào "Ban" để in nhãn Ban12 cần ít nhất 6 ô char.
+4-17 Khi xếp tên tệp "anh2" và "anh8", chỉ cần kiểm tra strcmp trả về số âm hay không.
+4-18 Dùng char ten[] = "Lan" cho tên có thể sửa và const char *mau = "Lan" cho tên mẫu.
+4-19 Với char ma[] = "A12", gán ma[1] = '3' để đổi mã thành A32.
+4-20 Máy in vé cần string.h để đo độ dài mã bằng strlen và stdio.h để in bằng printf.
+5-1 Tìm chìa khóa số 8 trong bốn chìa treo lộn xộn bằng cách xem từng nhãn.
+5-2 Ba kiện nặng 6, 9, 2 kg. Đổi kiện 2 kg với kiện đầu rồi xếp hai kiện còn lại.
+5-3 Ba bạn cao 170, 150, 160 cm. Bạn cao 170 cm đổi chỗ với từng bạn kế bên để về cuối.
+5-4 Dãy giá 7, 9, 3, 5 nghìn thành 7, 3, 5, 9 sau một lượt. Lượt sau bỏ qua giá 9.
+5-5 Tra một mã trong 1.000 mã đã xếp tăng cần tối đa 10 lần xét ô giữa.
+5-6 Với các cỡ giày 36, 37, 37, 39, 40, vẫn có thể tìm nhị phân dù cỡ 37 lặp lại.
+5-7 Trong danh sách số áo 14, 6, 6, 9, tìm tuần tự số 6 trả về chỉ số 1.
+5-8 Xếp thời lượng 4, 2, 3 phút bằng cách đổi 4 với 2 rồi đổi 4 với 3.
+5-9 Xếp thời gian chạy 18, 15, 17 giây bằng Selection được 15, 17, 18 giây.
+5-10 Tìm phòng 108 trong dãy 101, 104, 108. Xét 104 rồi sang phải, gặp 108 ở chỉ số 2.
+5-11 Dãy vé 1, 3, 2, 4 chỉ cần đổi một cặp, còn 4, 3, 2, 1 cần sáu lần đổi kề.
+5-12 Xếp giá tăng dần từ 9, 6, 2, 4 nghìn. Đổi 2 với 9 ở lượt đầu được 2, 6, 9, 4.
+5-13 Xếp điểm giảm dần từ 7, 5, 9, 8. Đổi 9 với 7 ở lượt đầu được 9, 5, 7, 8.
+5-14 Xếp sách từ mỏng đến dày. Một lượt đổi kề đưa 90, 60, 40 trang thành 60, 40, 90.
+5-15 Xếp pin từ nhiều đến ít. Một lượt đổi kề đưa 20%, 60%, 90% thành 60%, 90%, 20%.
+5-16 Dò số báo danh 27 trong dãy 11, 19, 13, 27, 32 thì dừng ở lần kiểm tra thứ tư.
+5-17 Tìm thẻ số 2 trong hộp có thẻ 8, 12, 5. Phải xem cả ba thẻ mới biết thiếu.
+5-18 Tìm áo số 99 trong dãy 7, 23, 18, 42. Xem hết bốn áo vẫn không gặp.
+5-19 Quầy còn ba đôi giày cỡ 40, 38, 41. Kiểm tra cả ba mới báo hết cỡ 42.
+5-20 Dò tuyến 3 qua các biển xe 8, 3, 11. Gặp ở chỉ số 1 sau hai lần xem.
+5-21 Dò mức −5 °C trong ba số đo 2, −1, 0 °C. Cả ba lần đối chiếu đều không khớp.

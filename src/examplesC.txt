@@ -1,0 +1,80 @@
+6-1 Ứng dụng điểm danh cần <stdio.h> để đọc danh sách lớp từ tệp.
+6-2 Quầy vé dùng FILE *ve để làm việc với tệp vé đã bán.
+6-3 Mỗi sáng, quán mở menu.txt bằng "w" để thay toàn bộ thực đơn cũ.
+6-4 Tiệm hoa dùng fputs để ghi nguyên lời chúc “Mừng sinh nhật mẹ!” vào tệp thiệp.
+6-5 Máy đo mưa gọi fclose sau lần ghi cuối ngày để lưu nốt dữ liệu còn đệm.
+6-6 Máy chấm bài dùng fgetc lấy từng chữ A, B, C hoặc D từ tệp đáp án.
+6-7 Nếu mở ảnh đại diện trả về NULL, ứng dụng hiện ảnh mặc định.
+6-8 Tiệm sửa xe mở sổ bằng "a" để thêm lượt thay nhớt vừa xong.
+6-9 Quầy bánh dùng fprintf với "%s: %d dong\n" để ghi giá từng món.
+6-10 Hãng xe dùng fgets để đọc trọn tên bến “Miền Đông mới” trên một dòng ngắn.
+6-11 Máy nghe nhạc gọi fopen("nhac.wav", "rb") trước khi đọc âm thanh.
+6-12 Lần đầu chơi chưa có tệp lưu, trò chơi mở đọc thất bại và hiện “Chơi mới”.
+6-13 Phòng khám dùng "a" để thêm lần tái khám mà vẫn giữ lịch sử điều trị.
+6-14 Thư viện gọi fclose ngay khi tra xong mã sách cuối cùng.
+6-15 Đọc ký tự đầu của mã vé B27, nhân viên biết khách ngồi dãy B.
+6-16 Khi đọc danh sách khách thất bại, kiểm tra feof để biết đã hết danh sách chưa.
+6-17 Máy in nhãn phải mở tệp và kiểm tra kết quả trước khi ghi mã hàng đầu tiên.
+6-18 Sau khi giao hàng, ứng dụng ghi “Da giao” bằng fputs vào tệp trạng thái trống.
+6-19 Trình xem ảnh dùng fseek bỏ qua 32 byte đầu của tệp nhị phân để đọc điểm ảnh.
+6-20 Máy tính tiền điện dùng fscanf với %d để lấy chỉ số 2847 từ tệp công tơ.
+6-21 Vườn ươm dùng struct Cay để gom tên cây và chiều cao.
+6-22 Kho khai báo struct Hop { int dai, rong, cao; }; để lưu kích thước thùng.
+6-23 Khách sạn khai báo struct Phong p203; để lưu thông tin phòng 203.
+6-24 Khi có bàn thắng, bảng tỉ số tăng doiNha.soBan thêm một.
+6-25 Với p trỏ tới xe đang thuê, cửa hàng đọc p->bienSo để in hợp đồng.
+6-26 Rạp phim dùng struct Ghe ghe[100]; để theo dõi chỗ trống trong một phòng.
+6-27 Cửa hàng truyền bản sao đơn để tính phí thử, truyền địa chỉ để chốt phí thật.
+6-28 Hồ sơ sách có mảng ký tự lưu tựa, số trang và con trỏ tới hồ sơ tác giả.
+6-29 Vé tàu chứa ngày khởi hành, nên có thể lấy tháng qua ve.ngayDi.thang.
+6-30 Nhập “Lan 12” với "%19s %d" để lưu tên vào mảng 20 ký tự và tuổi vào số nguyên.
+6-31 Khai báo struct { int doAm, nhietDo; } phongLab; để lưu số đo của phòng thí nghiệm.
+6-32 Bản đồ lưu tọa độ theo thứ tự x, y. Trạm xe ở {8, 6} nằm trên cột 8.
+6-33 Thủ thư gán sach.gia = 25000 khi điều chỉnh giá bán.
+6-34 Chưa đặt bí danh cho struct Mon, quán khai báo món phở bằng struct Mon pho;
+6-35 Với bí danh Gio, đổi hen.phut từ 15 sang 30 để dời lịch từ 9 giờ 15 sang 9 giờ 30.
+6-36 Mỗi chặng đi bộ lưu độ dài, tọa độ đích và con trỏ tới chặng kế tiếp.
+6-37 Thẻ vận động viên in “Mai 27” từ hai trường tên và số áo.
+6-38 Bài cuối danh sách phát có next bằng NULL vì chưa có bài tiếp theo.
+6-39 Hàm in vé nhận struct Ve, còn hàm đổi ghế nhận struct Ve * để sửa vé gốc.
+6-40 Mỗi mẫu đo gồm một mã 1 byte và số đo 4 byte. Bỏ đệm, 100 mẫu chiếm 500 byte.
+7-1 Lỡ đặt dấu ; sau for, máy chỉ in một phiếu sau khi đếm hết cả lô.
+7-2 Máy bán nước thử trả xu ba lượt, lần kiểm tra thứ tư vẫn tăng bộ đếm lượt thử.
+7-3 Tìm thấy chìa khóa trong ngăn thứ hai thì dùng break để ngừng lục các ngăn còn lại.
+7-4 Máy ảnh chụp một tấm rồi mới kiểm tra xem có bật chụp liên tiếp không.
+7-5 Gặp ghế trống số 8, chương trình dừng trước khi tăng số ghế để đặt đúng chỗ.
+7-6 Bưu tá bỏ qua số nhà chẵn để chỉ giao thư bên đường có số lẻ.
+7-7 Máy bán vé vừa vào vòng chờ đã nhận lệnh hủy nên thoát ngay lượt đầu.
+7-8 Khay ảnh bắt đầu với 1 ô, cứ tăng gấp đôi đến khi đủ 20 ảnh thì có 32 ô.
+7-9 Máy tưới chạy ba đợt với n = 3 và n-- > 0, sau lần kiểm tra cuối n còn −1.
+7-10 Khách sạn ghép từng số tầng với từng số phòng để in nhãn 11, 12, 21, 22.
+7-11 Máy soi hàng tăng chỉ số lúc kiểm tra và cuối lượt nên chỉ soi các hộp số 1, 3, 5.
+7-12 Quầy quét đủ năm vé, nhưng bỏ qua bước in phiếu quà từ vé thứ tư.
+7-13 Mỗi khay có hai bánh. Gặp bánh lỗi thì bỏ phần còn lại của khay và kiểm tiếp khay sau.
+7-14 Trong vòng đếm bàn, biến i cục bộ lưu số ghế tạm che i đang chỉ số bàn.
+7-15 Nếu khách hủy giữa lúc quét hàng, goto đưa chương trình đến bước kết thúc giao dịch.
+7-16 Đồng hồ dùng unsigned đếm lùi qua 0 sẽ nhảy lên số rất lớn và tiếp tục chạy.
+7-17 Góp lần lượt 2, 3 rồi 4 nghìn, quỹ chỉ vượt mốc 5 nghìn sau lần góp thứ ba.
+7-18 Máy phát nhịp đếm từ 0, mỗi lần tăng 2 nên luôn bỏ qua tiếng báo dành cho nhịp lẻ.
+7-19 Ghép học sinh với ghế, bỏ qua một ghế hỏng và dừng ngay khi một danh sách hết.
+7-20 Máy cấp số dùng biến static trong vòng lặp để vé sau mang số tiếp theo.
+7-21 In ba số vé liên tiếp bằng ba lần n++ trong cùng lời gọi printf sẽ cho kết quả không đáng tin.
+7-22 Tính tổng tồn kho trước và sau khi nhập một món, hãy lưu số cũ riêng thay vì dùng n+++n.
+7-23 Trong mảng nhiệt độ bắt đầu từ thứ Hai, *(nhietDo + 3) là số đo thứ Năm.
+7-24 Nhân viên cộng 5 điểm qua con trỏ tới số điểm trên thẻ của khách.
+7-25 Muốn sửa chữ đầu mã hàng từ A12 thành B12, hãy lưu mã trong char ma[] = "A12".
+7-26 Hai đội cùng ghi điểm cho lớp, hãy cộng từng lượt riêng thay vì tính diem++ + ++diem.
+7-27 Ban tổ chức dùng soBaoDanh & 1 để xếp thí sinh số lẻ vào phòng A.
+7-28 Máy in ghép các chữ số từ 0 đến 4 thành mã 01234, tăng số ngay trong lệnh in.
+7-29 Robot lấy toaDo->y để biết hàng hiện tại trên lưới kho.
+7-30 Nếu không mở được bảng giá, cửa hàng báo lỗi kể cả khi tệp có sẵn nhưng bị cấm đọc.
+7-31 Ghi vào ô điểm duy nhất bằng *p++ rồi đọc *p sẽ vượt khỏi ô điểm đó.
+7-32 Hàm tạo giỏ hàng cần trả con trỏ mới để bên gọi nhận được giỏ vừa cấp phát.
+7-33 Đang ở bài đầu, máy hiện tên bài kế rồi chuyển sang bài đó, nên tên hiện hai lần.
+7-34 Muốn đổi “Ban” thành “ban” giữa câu, trình soạn thảo cần sửa trên bản sao có thể ghi.
+7-35 Nếu gộp hai lần tăng lượt xem vào n++ + ++n, cả báo cáo in sau đó cũng mất tin cậy.
+7-36 Đổi chỗ hai con trỏ cục bộ trong hàm vẫn để nguyên số dư của hai tài khoản.
+7-37 Hàm nhận dữ liệu qua void * ép về int * để đọc số bước chân lưu dạng int.
+7-38 Hàm tính tiền nên trả tổng tiền trực tiếp vì biến tổng cục bộ hết tồn tại khi hàm kết thúc.
+7-39 Duyệt hết chuỗi ngày đo mưa, lùi một ô từ ngay sau mảng để đọc lượng mưa ngày cuối.
+7-40 Với pp trỏ tới con trỏ số ghế trống, gán **pp = 12 cập nhật ngay bảng đặt vé.

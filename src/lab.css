@@ -1,0 +1,37 @@
+#pip [hidden]{display:none!important}
+#pip .lab{container-type:inline-size;overflow-wrap:anywhere}
+#pip .teachOptions,#pip .explainSwitch,#pip .labTabs{display:flex;align-items:center;gap:8px}
+#pip .teachOptions{justify-content:space-between;flex-wrap:wrap}
+#pip .explainSwitch{cursor:pointer;font-size:14px;font-weight:600}
+#pip #explain{appearance:none;display:block;width:40px;height:24px;border-radius:16px;background:#898990;position:relative;transition:background .18s}
+#pip #explain:checked{background:#28b960}
+#pip #explain:before{content:'';position:absolute;top:2px;left:2px;width:20px;height:20px;border-radius:50%;background:white;box-shadow:0 1px 3px #0002;transition:transform .18s}
+#pip #explain:checked:before{transform:translateX(16px)}
+#pip .labTabs{border-radius:11px;padding:3px;gap:2px;background:var(--bg);font-size:13px}
+#pip .labTabs button{flex:1 1 auto;text-align:center;padding:6px 10px;white-space:nowrap;color:var(--muted);border-radius:8px;min-height:30px}
+#pip .labTabs button[aria-pressed=true]{background:var(--surface);box-shadow:0 1px 5px #0002;color:var(--blue);font-weight:600}
+#pip #labTabs{position:sticky;top:0;z-index:2;box-shadow:0 0 0 4px var(--surface)}
+#pip #codeEdit{display:flex;flex:1 0 auto;flex-direction:column;gap:6px}
+#pip #editor{height:clamp(135px,calc(var(--edh) - 58px),60vh)!important}
+#pip #analysisPanel{display:grid;gap:10px;min-width:0;font-size:14px}
+#pip #analysisPanel>*{min-width:0}
+#pip .annotated{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+#pip .spotlight{outline:2px solid var(--blue)}
+#pip .lineCode{display:flex;align-items:flex-start;background:#171c29;color:#eef3ff;min-height:32px}
+#pip .lineCode button{flex:none;min-width:36px;padding:8px 4px;text-align:center;color:#a8c5ff;font-size:13px}
+#pip .lineCode pre{flex:1;min-width:0;font-size:14px;padding:8px 8px 8px 0}
+#pip .lineText{padding:9px 12px}
+#pip .noteLine+.noteLine{margin-top:6px}
+#pip .runtimeNote,#pip .summaryC{padding:10px 12px;background:var(--tint);color:var(--blue);font-size:14px;font-weight:500}
+#pip .runtimeNote.hot,#pip .summaryC .hot{color:var(--hot);background:var(--light);padding:10px;border-radius:10px}
+#pip .summaryC{border-radius:14px;color:var(--ink);font-weight:400}
+#pip .seeStep{padding:8px 12px;display:block}
+#pip .chunks{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;max-height:135px;overflow:auto}
+#pip .chunk{background:var(--surface);border-radius:9px;padding:5px 10px;color:var(--blue);max-width:100%;overflow-wrap:anywhere}
+#pip .chunk small{display:block;font-size:11px}
+#pip .walk{display:grid;gap:8px;min-width:0}
+#pip .walk>*{min-width:0}
+#pip .walk .runtimeNote{border-radius:10px}
+#pip .walk .code{min-height:0;max-height:100px}
+#pip #stepRange{width:100%;appearance:auto;accent-color:var(--blue);height:25px;cursor:pointer}
+@container (max-width:390px){#pip #density{width:100%}#pip .labTabs button{padding-inline:4px;font-size:12px}#pip .lab .button{padding-inline:10px}}

@@ -1,0 +1,259 @@
+@0
+B0 Ritchie tạo C. Gosling gắn với Java, Stroustrup với C++, van Rossum với Python.
+C0 Nhớ bộ ba Ritchie – Bell Labs – UNIX. Các nơi còn lại không phải nơi ra đời C.
+B0 Mốc thường dùng là 1972. Năm 1960 quá sớm, 1983 và 1991 muộn hơn một thập kỷ trở lên.
+C0 C được phát triển để viết phần mềm hệ thống UNIX. Linux, Windows và Mac OS xuất hiện sau.
+B2 Biến là vùng lưu giá trị có tên. Nhập và xuất cần thao tác riêng như scanf và printf. Không thể gán lại hằng.
+B2 Khai báo theo thứ tự kiểu rồi tên rồi dấu chấm phẩy. C dùng int, không có kiểu dựng sẵn integer, num hay cú pháp var x: int.
+C3 Tên có thể bắt đầu bằng chữ. A bắt đầu bằng số, B dùng $ không di động, D có khoảng trắng.
+D2 Thường char 1 byte, int và float 4, double 8. Đây là kích thước hay gặp, không cố định trên mọi hệ.
+B2 const ngăn sửa qua tên đó. #define là chỉ thị có dấu #, static nói về thời gian lưu trữ hoặc liên kết, let không phải từ khóa C.
+B2 const float nhận giá trị thực. A sai cú pháp tiền xử lý, C gán địa chỉ chuỗi cho số nguyên, D đặt const sai chỗ.
+C2 #define thay PI bằng 3.14 trước khi biên dịch. A và D khai báo đối tượng, B thiếu kiểu trong C hiện đại.
+B3 if phải có điều kiện trong ngoặc tròn, rồi đến lệnh. Không có then hoặc dấu hai chấm như A, C, D.
+C2 Có thể viết if (...) {...} else if (...) {...} else {...}. C không dùng when ở đây.
+A3 == so sánh, 5 bằng 5 nên chạy printf đầu và bỏ qua else. Giả sử mã nằm trong hàm và có stdio.h.
+B3 switch xét một biểu thức nguyên với các nhãn case hằng nguyên. Điều kiện phức tạp dùng if, lặp dùng for, không switch trực tiếp trên số thực.
+C3 break đi tới sau switch. return rời cả hàm, exit cần gọi như hàm, stop không phải lệnh C.
+C4 Sau khi vào một case, chương trình chạy tiếp qua nhãn sau mà không kiểm tra lại. Đây là cú pháp hợp lệ, chỉ dừng khi có lệnh chuyển điều khiển hoặc hết switch.
+A3 Tìm đủ switch (biểu thức), ngoặc nhọn và case hằng kèm dấu hai chấm. B, C, D dùng cú pháp giả mã.
+C3 Dấu gạch dưới hợp lệ. int và float là từ khóa, 1value bắt đầu bằng số.
+C2 Theo ASCII, 'A' có mã 65. %c cho thấy A, %d cho thấy 65 của cùng một giá trị. A và B chỉ mô tả từng cách nhìn.
+@1
+A3 Phần đầu chạy một lần, giữa kiểm tra trước mỗi lượt, cuối cập nhật sau thân. B, C, D đảo các vai trò này.
+A3 i bắt đầu ở 0. Điều kiện < 5 chỉ nhận 0 đến 4, khi lên 5 đã dừng.|0 1 2 3 4|1 2 3 4 5|0 1 2 3 4 5|5
+C4 i đi qua 1, 3, 5, 7, 9. Đến 11 thì dừng. Đếm lượt in, đừng lấy giá trị cuối làm số lượt.|10 lần|4 lần|5 lần|6 lần
+B4 Dấu ; ngay sau for là thân rỗng. Khi i lên 3, điều kiện sai, printf ở ngoài mới chạy đúng một lần.|0 1 2|3|2|Không in gì
+D3 Đây là đoạn lệnh trong hàm, không cần thêm main hay return cho vòng lặp. i tăng đến 6 nên in 0 đến 5 rồi dừng.
+D3 In trước khi giảm, từ 5 xuống 1. Tại 0 điều kiện > 0 đã sai.|4 3 2 1 0|5 4 3 2 1 0|1 2 3 4 5|5 4 3 2 1
+B3 break thoát vòng gần nhất. continue chuyển lượt, return rời hàm, exit là hàm kết thúc chương trình.
+C4 Khi i bằng 3, break chạy trước printf nên 3 và 4 không được in. Nếu là continue thì vẫn có 4.|0 1 2 3 4|0 1 2 3|0 1 2|0 1 2 4
+A3 for (;;) hợp lệ. Bỏ điều kiện tương đương luôn đúng. Thân in mỗi lượt, không có break để đến return.
+B3 Cộng dồn qua 0 → 1 → 3 → 6 → 10. Dấu <= lấy cả 4, chỉ in tổng sau vòng.|6|10|4|15
+A3 while kiểm tra một biểu thức trong ngoặc rồi chạy thân. B và C đảo thứ tự, D đặt thân vào ngoặc điều kiện.
+A3 In rồi mới tăng. Ba lượt bắt đầu với 0, 1, 2. Đến 3 không vào thân nữa.|0 1 2|1 2 3|0 1 2 3|3
+D4 i nhận 1, 3, 5 vì tăng 2 và có dấu bằng. Giá trị 7 chỉ được kiểm tra, không in.|5 lần|2 lần|4 lần|3 lần
+B3 Giảm sau khi in. 5 được in trước, 0 là lúc dừng nên không xuất hiện.|4 3 2 1 0|5 4 3 2 1|5 4 3 2 1 0|0
+A4 i luôn bằng 0 vì thiếu i++. Kiểm tra 0 < 5 luôn đúng nên in 0 mãi. Thêm main hay return ở cuối không sửa được lỗi này.
+C4 i tăng sau mỗi lần in 0, 1, 2. Vừa chạm 3 đã break nên không in 3 và không đến 4.|0 1 2 3|0 1 2 3 4|0 1 2|3
+B4 continue bỏ phần còn lại của lượt rồi kiểm tra lại while. break thoát vòng, return rời hàm, exit kết thúc chương trình. Coi chừng bỏ qua cả i++.
+A2 1 là đúng trong C. Điều kiện cố định và không có lối ra nên printf lặp liên tục, return không tới được.
+D3 sum nhận 1, rồi 3, rồi 6. Khi i lên 4, dừng trước phép cộng tiếp theo.|3|10|4|6
+B4 Bắt đầu ở 0 và tăng 2 nên chỉ có số chẵn nhỏ hơn 5. Giá trị 6 không qua kiểm tra.|0 1 2 3 4|0 2 4|2 4|0 2 4 6
+A3 do chạy thân trước rồi while kiểm tra và có ; cuối. B là while thường, C dùng until, D sai cú pháp for.
+C3 In 1 rồi tăng lên 2. Tiếp tục in 2, 3. Khi tăng lên 4 thì điều kiện sai.|0 1 2|1 2|1 2 3|1 2 3 4
+B4 do chạy trước nên x từ 5 xuống 4. Kiểm tra 4 > 5 sai ngay. Không thể là 0 lượt hoặc lặp tiếp.
+D4 i tăng trước nên bắt đầu in 1. Khi i = 2 thì continue nhảy đến điều kiện, vẫn còn lượt 3 và 4. Lúc in 4 xong mới dừng.|0 1 3|1 2 3 4|1 3|1 3 4
+B3 Giả sử không có break hay return thì cuối mỗi lượt luôn quay lại. Điều kiện luôn đúng vẫn hợp lệ về cú pháp.
+A3 In n hiện tại rồi giảm. Ba lượt in 3, 2, 1. Khi n về 0 không lặp lại.|3 2 1|3 2 1 0|2 1 0|1 2 3
+A3 Phải viết while (i <= 3); cuối do. Ngoặc nhọn đã có và phép so sánh hợp lệ.
+B3 % 2 cho số dư. Từ 1 đến 5 chỉ 2 và 4 có dư 0. Giá trị 6 không qua điều kiện.|1 3 5|2 4|0 2 4|2 4 6
+B4 Sau mỗi lượt x là 8, 6, 4, 2, 0, −2. Tại 0 vẫn thỏa >= 0 nên còn lượt thứ sáu.
+C4 printf ở trước break nên có in 3. break thoát ngay, không tăng lên 4.|1 2|1 2 3 4 5|1 2 3|3
+B3 Ngay cả do {...} while (0); vẫn chạy thân đúng một lượt vì kiểm tra ở cuối.
+A2 Phải có do trước thân và while (...); sau thân. B và C thiếu phần của do, D không phải cú pháp C.
+D2 Điều kiện <= 3 được xét sau i++. Lượt cuối in 3 rồi i thành 4 mới dừng.|0 1 2|1 2|1 2 3 4|1 2 3
+C3 Ví dụ cần hiện menu ít nhất một lần mới biết có lặp không. A không nêu yêu cầu chạy trước, B phù hợp while, D vẫn cần điều kiện.
+B2 Dấu ; là thành phần cú pháp bắt buộc. Thiếu nó thì trình biên dịch phải chẩn đoán, chưa xét kết quả chạy.
+A3 Thân chạy một lần in Hi, tăng i lên 6. Điều kiện 6 < 5 sai nên không có lần hai.
+D2 Điều kiện nhận kiểu vô hướng, gồm số nguyên, số thực và con trỏ. 0 hoặc con trỏ null là sai. A, B, C mỗi đáp án chỉ nói một trường hợp.
+C3 x đi 0 → 2 → 4 → 6. Tới 4 vẫn nhỏ hơn 5. Bước nhảy 2 không thể cho 5.|4|5|6|8
+B4 break nhảy hẳn ra sau vòng, chương trình vẫn tiếp tục. C chỉ nói bỏ điều kiện, thiếu ý thoát vòng. continue mới chuyển tới bước kiểm tra.
+B4 Ba lượt bắt đầu với i = 1, 2, 3. Sau lượt thứ ba, i thành 4 nên break trước khi kiểm tra i < 10.|2 lần|3 lần|4 lần|9 lần
+@2
+C2 Hàm đóng gói công việc có thể gọi lại. Biến lưu dữ liệu, if chọn nhánh, vòng lặp lặp lệnh.
+C2 C đặt kiểu trả về trước tên, như int f(void). Không có từ khóa riêng function hay fun. #define dùng cho tiền xử lý.
+B2 Trong môi trường chạy ứng dụng thông thường, main là điểm vào. Đây là hàm người viết định nghĩa, không phải biến hay thư viện.
+C3 Prototype cần kiểu trả về, tên, kiểu từng tham số và ;. A thiếu kiểu của b, B dùng function, D thiếu kiểu trả về.
+A3 Khi gọi, truyền hai giá trị x và y đã khai báo. B thiếu đối số, C lặp kiểu như khai báo, D tạo biến chứ không gọi add.
+C2 void nghĩa là không trả giá trị. int trả số nguyên, null và empty không phải kiểu trả về có sẵn.
+A2 return kết thúc hàm hiện tại, có thể mang giá trị về nơi gọi. break chỉ rời vòng hoặc switch. Chỉ return từ lần gọi main đầu tiên mới kết thúc chương trình theo cách này.
+C2 Thay x bằng 3, x*x là 3×3 = 9 chứ không phải cộng hai lần. Đề lược dòng khai báo printf trong stdio.h.
+C3 C sao chép giá trị đối số vào tham số. Sửa bản sao không tự sửa biến gốc. Ngay cả khi truyền địa chỉ, giá trị địa chỉ cũng được sao chép.
+B1 Hàm giúp tái sử dụng và chia bài toán. Không đảm bảo tệp nhỏ hơn hay chạy nhanh hơn.
+A3 A là định nghĩa đồng thời khai báo hàm. B đảo kiểu, C thiếu (), D dùng [] của mảng. Nên viết int functionName(void) { return 0; } để trả giá trị hợp lệ.
+A2 3 và 4 là hai số nguyên. add trả tổng 7, không nối chữ thành 34. return 0 của main không được in.
+B2 Nhìn kiểu trước tên hàm. int, float và char đều trả giá trị, kể cả khi giá trị đó là 0.
+B4 a và b là bản sao của 5 và 10. swap đổi hai bản sao rồi chúng hết tồn tại. x và y ở main vẫn là 5 và 10. Muốn đổi thật, truyền &x và &y.
+B4 Để sửa biến gốc, truyền địa chỉ và ghi qua *p. C chỉ truyền giá trị, không có tham chiếu như C++. void và biến toàn cục không phải cơ chế truyền này.
+A4 n nhận địa chỉ num, nên *n chính là num. Gán 4×4 = 16 rồi trả về 16. Không nhân các địa chỉ.
+B2 C90 từng ngầm hiểu int. Từ C99 không còn kiểu ngầm định nên không phương án nào đúng nếu thật sự bỏ kiểu. Hãy viết int main(void).
+A2 factorial(3) = 3×2×1×factorial(0). Tại 0 trả 1 để dừng. Nhân ngược lại được 6.
+A3 func(int x) yêu cầu một đối số. Định nghĩa đã có return, nhưng func() không truyền x. Sửa thành func(2) sẽ trả 3.
+B2 Mỗi lần gọi in một Hello và khoảng trắng. void chỉ nói không có giá trị trả về, vẫn có thể in.
+B3 Hình dung p giữ địa chỉ nhà, *p là nội dung trong nhà. Có thể trỏ tới int chứ không riêng chuỗi. Con trỏ không phải lệnh.
+B3 Trong int *p, * khai báo con trỏ. & lấy địa chỉ, % dùng lấy dư, @ không phải ký hiệu khai báo.
+A3 &a có kiểu int *, khớp với p. Không thể lấy *a khi a là int. C không khai báo tham chiếu int &p hay đặt * trước kiểu.
+C3 &a tạo giá trị địa chỉ. Dấu = mới gán, *p đọc đối tượng. Ảnh ghi câu 24 ứng với vị trí này, PDF in số 42.
+C3 *p là phép gián tiếp, theo địa chỉ để đọc hoặc ghi. Dấu * giữa hai số mới là phép nhân. Lấy địa chỉ dùng &.
+B3 p chứa &a. Theo địa chỉ bằng *p được chính giá trị 5, không phải địa chỉ.
+B4 Gán *p là ghi vào ô của a. Giá trị cũ 5 bị thay bằng 10, địa chỉ trong p vẫn giữ nguyên.
+A3 Đọc từ tên ra ngoài, p là con trỏ (*) tới float. * đứng trước tên và sau kiểu, C không có từ khóa pointer.
+B3 Con trỏ null không trỏ tới đối tượng hay hàm. Có thể gán p = 0 để tạo null nhưng biểu diễn trong bộ nhớ không bắt buộc toàn bit 0. D chỉ phù hợp khi hiểu C theo lối viết tắt.
+D3 Con trỏ cho phép thao tác vùng nhớ hợp lệ, sửa biến qua địa chỉ và duyệt mảng, chuỗi. B là cách nói tắt của truyền giá trị địa chỉ.
+C2 Con trỏ lưu địa chỉ, không giữ bản sao nội dung được trỏ tới. Kiểu con trỏ được dẫn xuất từ kiểu đích.
+A3 p trỏ tới x nên %d in *p = 10. Muốn in địa chỉ dùng %p với (void *)p. return 0 không in gì.
+B3 Dấu * trước p khai báo con trỏ. A chỉ là int, C là dạng tham chiếu C++, D đặt * sai chỗ.
+B4 *p và x chỉ cùng ô nhớ. Ghi 20 qua *p thay thế 5 rồi printf đọc x, không đọc địa chỉ.
+A4 p chưa trỏ tới ô nhớ hợp lệ. Ghi *p gây hành vi không xác định dù cú pháp đúng. Sửa bằng int x; int *p = &x; trước khi ghi.
+B4 a trỏ tới x, b trỏ tới y. temp giữ 3, *a nhận 7, *b nhận 3. Trái với câu 14, hàm ghi thẳng vào hai biến ngoài.
+B3 NULL biểu thị không trỏ tới đối tượng hay hàm. Không suy ra địa chỉ vật lý 0 hoặc một biến kiểu void. 0 là cách viết hằng con trỏ null.
+B4 p bắt đầu tại arr[0]. p + 1 dịch một phần tử int tới arr[1]. Dấu * lấy giá trị 2.
+B4 p = &y thay địa chỉ đích từ x sang y. *p đọc 20, không in địa chỉ và không thay giá trị x.
+B4 p++ có thể tạo con trỏ ngay sau x. Không được ghi qua vị trí đó. *p = 10 gây hành vi không xác định dù ban đầu p đã được khởi tạo đúng.
+@3
+B3 Trong hàm, B tạo 10 số nguyên. A thiếu độ dài và khởi tạo để suy ra độ dài, C không theo cú pháp C, D dùng ngoặc tròn.
+A4 Đếm từ 0. Hai giá trị cho a[0], a[1]. Khi đã có danh sách khởi tạo, các ô còn lại nhận 0. Khác với mảng cục bộ không khởi tạo.
+B3 Chỉ số là độ lệch từ đầu nên phần tử đầu lệch 0. Chỉ số 1 là phần tử thứ hai.
+B3 Chỉ số 0, 1, 2 lần lượt ứng với 10, 20, 30. printf in giá trị tại chỉ số 1.
+C4 Mảng 5 ô chỉ dùng 0 đến 4. Các chỉ số 5, 6 và −1 đều vượt biên.
+X3 A là cách nhớ phổ biến nhưng mảng không phải con trỏ hằng. Trong phần lớn biểu thức, tên mảng chuyển thành con trỏ tới phần tử đầu. sizeof lại đo cả mảng. Không gán lại hay nới mảng. Chỉ được bỏ kích thước trong một số ngữ cảnh.
+C4 *(a+2) chính là a[2]. Dịch hai ô từ ô đầu 1 sẽ đến 3.|1|2|3|4
+BD4 &a[i] tương đương a+i, đều là int * trỏ đến ô cần nhập. &a là con trỏ đến cả mảng. a[i] là giá trị nên không dùng trực tiếp với scanf %d.
+A3 Cộng cả 5 ô theo thứ tự. Tổng lần lượt là 5, 9, 12, 14, 15. i = 5 không còn vào thân.|15|14|10|5
+D4 Chỉ có các ô 0 đến 4. Đọc hay ghi ô 10 đều gây hành vi không xác định. Trình biên dịch không buộc phải báo lỗi và việc chạy được không chứng minh hợp lệ.
+B4 Ba giá trị lấp ô 0 đến 2. Ô 3 và 4 được khởi tạo bằng 0. Không có ô mang giá trị rác trong mảng này.|3|0|4|Không xác định
+B3 Khai báo 3 ô nhưng cho 4 giá trị. Trình biên dịch phải chẩn đoán, có thể chỉ cảnh báo rồi bỏ giá trị thừa. Đây không phải lỗi chỉ xuất hiện khi chạy.
+D3 arr+2 chỉ tới phần tử thứ ba. Giải tham chiếu bằng * thu được 30, không phải chỉ số 2.|10|20|2|30
+C3 Đang hỏi kích thước. Với int 4 byte, 5×4 = 20 byte. 4 byte chỉ là một ô. sizeof trả size_t nên khi in phải dùng %zu thay %d.
+B4 Tham số int arr[] được điều chỉnh thành int *. Hàm nhận địa chỉ ô đầu và ghi 100 lên ô gốc, không tạo bản sao của cả mảng.
+A4 p+1 chỉ tính địa chỉ mà không sửa p. Lần đầu in arr[1]. Sau p++ thì p thực sự trỏ đến arr[1], nên lần hai cũng in 2.|2 2|2 3|1 2|1 1
+B4 Chỉ số cuối là 2. arr[3] ở ngay sau mảng, không được ghi hoặc đọc. Không thể cam kết in 10 hay bị lỗi biên dịch.
+C4 arr[-1] tương đương *(arr-1), đi trước đầu mảng. C không tự quay vòng về cuối và không tự trả 0.
+C4 p trỏ arr[0]. p[1] là *(p+1) bằng 2, rồi *(p+2) bằng 3. Đọc p[1] không dịch p.|1 2|2 2|2 3|1 3
+B4 Số byte cả mảng chia cho số byte một ô bằng 4. Công thức dùng tại nơi arr là mảng thật. Biểu thức có kiểu size_t, phải in với %zu, không dùng %d như đề.|16|4|10|3
+A1 Mỗi chiều dùng một cặp []. A có 3 hàng 4 cột. B và C sai dạng, D có ba chiều.
+D2 Đếm số phần tử bằng tích 3×4 = 12, không cộng. Tính byte thì còn nhân sizeof(int).
+D2 Hàng 1 là {4,5,6}. Cột 2 là ô thứ ba chứa 6. Cả hai chiều đều đếm từ 0.
+A2 i đi từ 0 đến 2 và j từ 0 đến 3. B đảo giới hạn, C thiếu chỉ số cột, D chỉ in một ô.
+C1 Bỏ phần nhãn sao chép “c CopyEdit” trong PDF. Hàng thứ hai là 4, 5, 6. Cột chỉ số 1 có giá trị 5.
+B3 Xét phần tham số, cần biết số cột để tính bước nhảy mỗi hàng. Dạng đầy đủ void function(int arr[][3]); cũng đúng. A thiếu số cột, C và D là một chiều.
+B1 Hai chỉ số đều bắt đầu từ 0. [1][1] là ô giữa, [3][3] vượt biên, [1][0] ở hàng thứ hai.
+C2 arr[0] là mảng con hàng đầu, thường chuyển thành &arr[0][0]. Muốn lấy số 1 phải thêm chỉ số cột hoặc giải tham chiếu.
+D3 *(arr+1) lấy hàng 1 là {3,4}. Dịch thêm 1 ô và lấy giá trị tương đương arr[1][1] = 4.
+A2 Hàng thứ 2 dùng chỉ số 1, cột thứ 3 dùng chỉ số 2. Trừ 1 ở cả hai chiều.
+B1 Hàng 1 là 4, 5, 6. Lấy cột 2 được 6. Chỉ số 2 không phải vị trí thứ hai.|5|6|3|4
+B2 Có 3×2 = 6 số nguyên. Với mỗi int 4 byte, kích thước là 24 byte. Để in sizeof dùng %zu vì kết quả là size_t.
+B2 Có 6 chỗ nhưng cho 7 giá trị. C yêu cầu chẩn đoán khi dịch, dù có trình biên dịch chỉ cảnh báo. Bỏ ngoặc trong từng hàng không phải lỗi chính.
+D2 p trỏ vào hàng đầu chỉ có 2 int. p+3 vượt cả vị trí ngay sau hàng. Dù thường thấy 4, C không đảm bảo. Dùng arr[1][1] để đọc 4 hợp lệ.|3|4|Lỗi cú pháp|Hành vi không xác định
+A2 arr[][3] cho biết mỗi hàng dài ba ô. Hàng chỉ số 1 là {4,5,6}, ô thứ hai là 5.|5|2|4|6
+C2 {0} khởi tạo ô đầu bằng 0 và mọi ô thiếu cũng nhận 0. Hàng 1 cột 2 nằm trong giới hạn.|1|2|0|Không xác định
+B2 arr+1 tiến một hàng, *(arr+1)+1 tiến tới ô thứ hai của hàng đó. Đọc giá trị arr[1][1] được 4.|3|4|2|1
+B3 Có đúng hai hàng là 0 và 1. Ghi hàng 2 vượt biên dù cột 0 hợp lệ. Không đảm bảo báo lỗi hay in 10.
+D3 (*arr)[3] cho biết con trỏ đến hàng ba int. Hàm sửa ngay ô [0][2] của mảng gốc, thay 3 bằng 100.|3|6|0|100
+C2 p trỏ vào hàng 0 gồm 3 int. p+4 và p+5 vượt phạm vi hàng này nên theo C chuẩn không có kết quả đảm bảo. Muốn in 5 6 hãy dùng arr[1][1] và arr[1][2].|5 6|4 5|Hành vi không xác định|1 2
+@4
+B2 Chuỗi gồm các char liên tiếp kết thúc bằng ký tự 0. Có thể lưu trong mảng hoặc dùng con trỏ tới đầu chuỗi. C không có kiểu string, text hay str dựng sẵn.
+A3 '\0' là ký tự có mã 0. '\n' xuống dòng, EOF báo hết luồng hoặc lỗi đọc, NULL là hằng con trỏ null.
+A4 Hello có 5 chữ và cần thêm 1 ô cho '\0'. B và C tạo được mảng 5 ký tự nhưng thiếu dấu kết chuỗi. D không phải kiểu C có sẵn.
+A2 strcpy chép cả dấu kết thúc sang vùng đích đủ rộng. strcat nối thêm, strlen đo độ dài, strcmp so sánh.
+C3 strlen đếm byte trước '\0'. Khác với sizeof tính cả mảng. Ví dụ char s[10] = "Hi" có strlen bằng 2.
+B2 s[0] là H, s[1] là e. %c chỉ in đúng một ký tự.
+A2 strcat tìm cuối chuỗi đích rồi nối chuỗi nguồn. strcpy chép đè, strcmp so sánh, strrev không thuộc C chuẩn.
+C3 Bỏ qua a, b giống nhau. Trong ASCII, c nhỏ hơn d nên kết quả âm. 0 chỉ khi hai chuỗi bằng nhau. Không cần biết chính xác độ lớn.
+C4 s trỏ tới chuỗi literal. Ghi vào đó gây hành vi không xác định, có thể sập chương trình. Dùng char s[] = "Hello" để sửa bản sao trong mảng.
+C4 Với str là mảng, fgets đọc tối đa sizeof(str)−1 ký tự, giữ được khoảng trắng. %s dừng ở khoảng trắng. gets từng đọc được cả dòng nhưng thiếu giới hạn và bị loại từ C11, nên D chỉ hợp cách học cũ.
+A2 Mảng tự có 6 ô tính cả ký tự kết thúc. %s in đến trước '\0', giữ nguyên chữ hoa và thường.
+B2 strcpy sao chép, strcat nối, strlen đo số byte trước dấu kết thúc và strcmp so sánh.
+A3 Hàm strlen trả 5 vì không đếm '\0'. sizeof str mới bằng 6. Đây là giá trị hàm theo ý đề. Phải sửa %d thành %zu để in size_t đúng chuẩn.
+B4 char[5] đủ chứa 5 chữ nhưng thiếu '\0'. C cho khai báo này, còn %s sẽ đọc quá mảng và gây hành vi không xác định. Dùng char str[] hoặc tăng lên 6.
+D3 strcat nối hết, strncat nối tối đa n ký tự rồi thêm '\0'. Cả hai đều cần đích đủ chỗ. strcpy chỉ chép đè.
+X4 str1 chỉ có 6 ô, trong khi HelloWorld cần 11 ô kể cả '\0'. strcat ghi vượt biên gây hành vi không xác định, không bắt buộc lỗi biên dịch. C chỉ chắc chắn sau khi sửa thành char str1[11] = "Hello".
+D3 Trong ASCII, a đứng trước b nên strcmp trả số âm. −1 có thể xảy ra nhưng không phải giá trị duy nhất được đảm bảo. 0 là bằng, số dương là lớn hơn.
+D3 A tạo mảng sửa được, C trỏ đến chuỗi không được sửa. B hợp lệ như mảng char nhưng không kết thúc bằng '\0' nên không phải chuỗi C.
+A3 str là bản sao trong mảng, có thể ghi. Thay chữ e tại chỉ số 1 bằng a tạo Hallo. Khác trường hợp char *str ở câu 9.
+C2 printf khai báo trong stdio.h. Ba hàm còn lại đều xử lý chuỗi và nằm trong string.h.
+@5
+B2 Tìm tuyến tính xem từng phần tử nên hợp với mảng nhỏ chưa sắp xếp. Không cần trả chi phí sắp xếp. Xét số phép so sánh thì tốt nhất là trúng ngay ô đầu.
+B3 Selection tăng dần ghi nhớ vị trí nhỏ nhất trong đoạn chưa xếp rồi đổi một lần về đầu đoạn. Đổi liên tiếp từng cặp kề là Bubble.
+B3 Duyệt từ trái sang phải, đổi hai phần tử kề nhau nếu trái lớn hơn phải. Sau một lượt phần tử lớn nhất nổi về cuối. A mô tả Selection.
+D3 a[j] và a[j+1] là hai ô kề, sai thứ tự thì đổi ngay. Cận n−i−1 bỏ qua phần đuôi đã ổn định. Không hề tìm một khóa hay lưu chỉ số nhỏ nhất.
+B3 Mảng đã sắp xếp cho phép loại khoảng nửa số ứng viên mỗi bước. Xấu nhất O(log n) thay cho O(n). Cả hai đều có thể tìm chính xác.
+A3 Cần thứ tự để loại đúng một nửa. Kích thước chẵn lẻ, phần tử lặp và việc cấp phát động không quyết định điều này.
+A3 Lần lượt so 5, 2, 9. Khớp ở chỉ số 2, return i trả chỉ số chứ không trả khóa 9. Chỉ trả −1 nếu duyệt hết mà không gặp.
+B3 Hai vòng for với so sánh arr[j] và arr[j+1] rồi đổi tại chỗ là Bubble. Selection tìm cực trị, Insertion chèn, Quick chia theo chốt.
+A3 Chọn 12 đổi với 64 được 12 34 25 64. Tiếp theo chọn 25 đổi với 34. Hai số cuối đã đúng. B giữ nguyên, C còn 25 trước 12.
+A4 mid ban đầu là 2, giá trị 4 nhỏ hơn 10 nên left = 3. mid mới là 3, gặp 10. Hàm trả chỉ số 3, không trả 10 hay số thứ tự 4.
+A2 Mỗi lần đổi hai ô kề sai thứ tự loại một cặp nghịch thế. Mảng gần đúng có ít cặp như thế. Số phép so sánh vẫn có thể là n(n−1)/2 nếu không dừng sớm.
+@6
+B1 stdio.h khai báo FILE và các hàm nhập xuất. stdlib.h có cấp phát, string.h xử lý chuỗi, conio.h không chuẩn.
+B1 C phân biệt hoa thường. FILE là kiểu, còn fopen trả con trỏ nên thường viết FILE *fp.
+B2 w tạo mới hoặc xóa nội dung cũ để ghi. r đọc, rw sai chế độ, open không phải fopen của C chuẩn.
+CD2 fputs(s, fp) chuyên ghi chuỗi. fprintf(fp, "%s", s) cũng ghi được. fread và fgets đều đọc.
+B1 fclose đẩy dữ liệu ghi còn đệm và đóng luồng. Tệp trên đĩa vẫn còn. Đây không phải lệnh giải phóng RAM nói chung.
+BCD2 fgetc(fp) và getc(fp) đọc một ký tự. fscanf(fp,"%c",&ch) cũng làm được. getchar chỉ đọc stdin. Với fgetc hãy giữ kết quả bằng int để nhận ra EOF.
+C2 fopen trả con trỏ null khi thất bại. Dùng if (!fp) để kiểm tra. Số 0 có thể viết thay NULL trong phép so sánh con trỏ, còn kiểu trả về vẫn là FILE *.
+C2 a là append. Mỗi lần ghi đều vào cuối, giữ nội dung trước đó. w xóa nội dung cũ, r chỉ đọc.
+B1 fprintf nhận thêm FILE * trước chuỗi định dạng. printf và puts xuất stdout, scanf là nhập. Nhớ thêm \\n nếu cần xuống dòng.
+A2 fgets đọc tối đa size−1 ký tự và có thể giữ cả dấu xuống dòng. %s chỉ lấy một từ, gets không giới hạn độ dài và đã bị loại khỏi C11.
+A1 fopen mở, fclose đóng, fscanf đọc có định dạng, fwrite ghi khối dữ liệu.
+B3 r cần file đã tồn tại. Nếu không có, fp bằng NULL và nhánh đầu xử lý lỗi bình thường, không gây sập.
+C2 a đảm bảo nối cuối. r+ cho đọc ghi nhưng khởi đầu ở đầu tệp, w cắt tệp còn 0 byte, r không ghi.
+B1 Sau khi dùng xong gọi fclose(fp). fseek định vị, feof kiểm tra cờ cuối tệp, fopen mở.
+A1 Giả sử mở thành công. fgetc lấy đúng ký tự đầu H rồi dời vị trí đọc. Cần gọi lần nữa mới lấy e.
+B3 feof kiểm tra cờ đã gặp cuối tệp sau thao tác đọc. Không dự báo được lần đọc tiếp theo. Nên lặp theo kết quả đọc, ví dụ while (fgets(buf, sizeof buf, fp)).
+B2 fp mới được khai báo và chưa nhận kết quả fopen. fputs đúng cú pháp nhưng dùng luồng không hợp lệ. Mở và kiểm tra fp trước khi ghi.
+A1 Nếu thao tác thành công, w mở để ghi, fputs đưa Hello World vào file, fclose hoàn tất. Không tự thêm xuống dòng.
+A2 fseek(fp, offset, mốc) cho chọn vị trí. rewind chỉ về đầu tệp nên không thay thế được với vị trí tùy chọn. ftell cho biết vị trí hiện tại.
+A2 %d đọc cả dãy chữ số liên tiếp thành một số nguyên 12345 rồi lưu qua &num. Không dừng ngay sau chữ số đầu như fgetc.
+C1 C dùng struct. class thuộc C++, structure và object không phải từ khóa khai báo này.
+C1 struct Person là tên kiểu có thẻ Person. Các trường cần kiểu và dấu ;. B thiếu char cho name, A và D sai thứ tự hoặc từ khóa.
+C2 Viết kiểu đầy đủ struct SinhVien rồi mới đến tên biến sv1. B đảo tên thẻ với tên biến.
+C2 hs là đối tượng nên dùng hs.tuoi. HocSinh chỉ là thẻ kiểu, -> cần con trỏ, [] dùng chỉ số mảng.
+B2 p->x viết gọn của (*p).x. Dấu chấm trực tiếp dành cho đối tượng, *. không phải toán tử, [] dùng để lấy phần tử.
+B2 Dùng kiểu struct SinhVien rồi tên sv[100]. A thiếu tên, C chỉ đúng nếu đã có typedef, D đảo cú pháp.
+C2 Có thể nhận bản sao struct hoặc nhận con trỏ tới nó. Muốn sửa trực tiếp đối tượng bên ngoài thì chọn cách truyền địa chỉ.
+D1 Một struct có thể gom int tuoi, char ten[20] và một con trỏ, mỗi thành viên có tên riêng.
+A1 Một struct có thể chứa đối tượng struct khác đã được định nghĩa đầy đủ, ví dụ Ngay trong SinhVien. Không bắt buộc con trỏ.
+A3 %s cần char * nên sv1.ten đã đủ. %d cần int * nên phải lấy &sv1.tuoi. Nên đổi %s thành %19s để chừa chỗ cho ký tự kết thúc.
+BD2 D bao quát hai khai báo kiểu struct Point tương đương. B cũng hợp lệ nhưng tạo biến tên Point thuộc kiểu struct không có thẻ. Đề không buộc phải có thẻ.
+A1 Danh sách {3,4} gán theo thứ tự trường. p.x nhận 3, p.y nhận 4. Chỉ x được in.
+A2 p là đối tượng dùng dấu chấm. Với con trỏ hợp lệ dùng p->x hoặc (*p).x. B và C đảo vai trò, D dùng -> sau khi đã lấy đối tượng.
+B3 Không có typedef, trong C phải viết struct Point p. Sau khi sửa, {1,2} và các định dạng %d đều đúng.
+B2 typedef cho phép viết Point p. Ban đầu y là 10 rồi p.y = 20 ghi đè. x vẫn là 5 nhưng không được in.
+D1 Cho phép trường cơ bản, struct đã đầy đủ và con trỏ đến chính kiểu đang khai báo. Không thể lồng trực tiếp chính nó bằng giá trị vì kích thước sẽ không hữu hạn.
+A1 %s in Alice, dấu cách nằm trong định dạng và %d in 20. Cả hai trường đều khớp kiểu.
+A2 Node chứa con trỏ tới Node là hợp lệ vì biết kích thước con trỏ. next đã gán NULL, printf chỉ đọc data bằng 10.
+D2 A nhận bản sao, B nhận địa chỉ đối tượng. C dùng tham chiếu của C++, không phải C.
+B2 Không đệm và int 4 byte thì 1 + 4 = 5. Có căn chỉnh, kích thước thường thành 8. Đề yêu cầu bỏ phần đệm.
+@7
+B4 Dấu ; sau for là một lệnh rỗng. Khi i = 5 thì vòng kết thúc, khối trong ngoặc nhọn chạy một lần với i = 5.
+B4 i++ dùng giá trị cũ để so. 0, 1, 2 qua kiểm tra, 3 trượt. Có 4 lần kiểm tra nhưng chỉ 3 dòng, i cuối là 4.
+B3 break chuyên thoát vòng gần nhất. return rời cả hàm, continue chuyển lượt, goto cần nhãn đích.
+B3 do tăng i từ 0 lên 1 trước khi xét 1 < 0. Sai ngay nên in 1, không quay lại.
+B3 i tăng đến 3 thì break đứng trước i++. Giá trị giữ ở 3 khi ra ngoài in.
+B4 Số chẵn có phần dư 0 nên continue bỏ printf nhưng vẫn chạy i++ của for. Chỉ còn 1, 3, 5, 7, 9.
+B3 for (;;) hợp lệ và không có điều kiện dừng ở đầu. break vô điều kiện kết thúc ngay lượt đầu tiên.
+B3 Nhân đôi từ 1 qua 2, 4, 8, 16, 32, 64. Vì 64 vẫn nhỏ hơn 100, phải nhân tiếp thành 128 mới dừng.
+A4 Thân là dấu ;. Giá trị cũ 10, 9, 8, 7, 6 thỏa > 5. Lần kiểm tra thứ sáu dùng 5 rồi giảm xuống 4 nhưng không chạy thân.
+A4 Với mỗi i, j khởi động lại từ 1. Ghép cặp (1,1), (1,2), (2,1), (2,2). Hai %d liền nhau nên không có khoảng cách trong cặp.
+A4 Đầu mỗi lượt i = 0, 2, 4. i++ trong if kiểm tra số chẵn cũ rồi tăng trước printf nên in 1, 3, 5. Cuối mỗi lượt for tăng thêm một lần.
+A4 Điều kiện dùng i cũ rồi mới tăng. Trong thân i từ 1 đến 5, nhưng 4 và 5 bị continue nên chỉ có ba lần in.
+X4 Kết quả là 1 3 4. Vòng trong lần đầu tăng i từ 0 lên 1 và in 1. Khi i cũ bằng 1 nó tăng lên 2 rồi break, chỉ rời vòng trong. do lặp lại, đặt j = 0 và in tiếp 3, 4 trước khi xét i < 3.
+B3 Trong C99 trở đi, khối thân for có phạm vi con. printf đầu dùng i ngoài chạy 0 đến 4. Từ dòng khai báo i trong, tên này che i ngoài nên lần in thứ hai luôn là 10.
+A2 i bằng 3 thì goto nhảy thẳng tới nhãn end trước khi in 3. Các lượt trước in 0 1 2, rồi mới có End.
+A4 unsigned không âm. Giảm 0 đi 1 sẽ quay về UINT_MAX. Điều kiện >= 0 luôn đúng nên 0 chưa phải cuối.
+B4 sum sau từng phép cộng là 1, 3, 6, 10. Tại 6 chưa lớn hơn 6. Phải cộng 4 rồi mới break.
+B4 Lệnh in đầu thấy 0, 2, 4. Cộng thêm 2 luôn được số chẵn, continue bỏ lần in thứ hai và quay về kiểm tra. Đến 6 thì dừng.
+C4 In cặp 0 0. Lượt sau i = j = 1, tăng riêng j lên 2 rồi in 1 2. Cập nhật cả hai thành 2 và 3. Điều kiện && sai vì j đã bằng 3.
+A3 static giữ cùng một biến qua các lượt, chỉ khởi tạo 0 một lần. Tăng trước khi in nên thấy 1 tới 5.
+B4 Ba đối số cùng sửa x mà C không quy định thứ tự giữa các lần sửa. Đây là hành vi không xác định. Tách thành ba câu lệnh riêng nếu cần thứ tự rõ ràng.
+X3 C tách thành a++ + a. Phép cộng không sắp thứ tự giữa việc sửa và đọc cùng a. Cú pháp hợp lệ nhưng hành vi không xác định, cả 10 và 11 đều không được đảm bảo.
+B4 arr+3 tiến ba phần tử từ arr[0]. *(arr+3) bằng arr[3], tức phần tử thứ tư có giá trị 4.
+C4 *p là tên gọi khác của ô a. *p += 5 cộng 5 vào 10 và ghi lại thành 15, không dịch địa chỉ.
+X3 C gần ý nhất nhưng không chắc có lỗi lúc chạy. Ghi vào chuỗi literal gây hành vi không xác định. Con trỏ vẫn sửa được dữ liệu nếu trỏ tới mảng char có quyền ghi.
+X3 Hai vế dấu + cùng sửa a mà không được sắp thứ tự. Hành vi không xác định. Không cộng các giá trị giả định để chọn 12 hay 13.
+A2 5 dạng nhị phân 101. Phép AND theo bit với 001 cho 1, khác 0 nên nhánh Odd chạy.
+A3 i++ đưa giá trị cũ cho printf rồi tăng, dừng khi i = 5. A đúng về dãy số. Đầu ra chính xác là 01234 liền nhau vì định dạng không chứa khoảng trắng.
+B2 ptr->y chính là (*ptr).y tức p1.y. Phần tử khởi tạo thứ hai bằng 2. Giả sử đã khai báo printf.
+B2 Giả sử đúng như tên file là không tồn tại. Chế độ r không tạo mới, fopen trả NULL nên !fp đúng. Nếu có file đọc được thì nhánh A mới chạy.
+X4 *p++ là *(p++). Ghi 10 vào a rồi p trỏ ngay sau a. Lần đọc *p sau đó gây hành vi không xác định cho cả chương trình. B gần ý đề nhưng không thể đảm bảo in cả số 10.
+A3 Đề thiếu stdlib.h nên malloc không có khai báo trong C chuẩn hiện đại, cần chẩn đoán. Dù thêm thư viện, p chỉ là bản sao, ptr ngoài vẫn NULL. Đọc *ptr gây hành vi không xác định, có thể sập như C. Hãy trả con trỏ mới, kiểm tra rồi free.
+A4 p++ dùng địa chỉ cũ là đầu mảng. Cộng 1 rồi đọc được arr[1] = 2. Sang câu lệnh sau, p đã tiến đúng một ô nên *p cũng bằng 2.
+C3 str trỏ đến chuỗi literal. Không được ghi vào đó dù dịch được. Muốn in hello chắc chắn phải khai báo char str[] = "Hello" trước khi sửa.
+C3 x++ và ++x cùng thay đổi x trong hai toán hạng chưa được sắp thứ tự. Không thể đảm bảo cả lần in sau. Hãy tách hai lần tăng thành hai lệnh.
+B4 Hàm nhận hai địa chỉ nhưng chỉ hoán đổi các bản sao a, b. Không có phép ghi qua *a hay *b nên x, y vẫn là 5, 10.
+A3 void * giữ địa chỉ a. Ép về đúng int * rồi dùng * để đọc lại int gốc được 10. Không đọc trực tiếp từ void.
+C4 x tự động hết thời gian sống khi hàm trả về. Đọc qua địa chỉ cũ không hợp lệ. Cảnh báo hay sập đều có thể xảy ra, không đảm bảo. Nên trả trực tiếp số nguyên.
+A4 Được tạo địa chỉ sau phần tử cuối. p−1 lùi về arr[4] rồi mới đọc nên hợp lệ và có giá trị 5. Đọc thẳng *p mới sai.
+A4 pp trỏ p, p trỏ x. Theo hai dấu * tới chính x rồi ghi 20. Cả x và **pp đều đọc cùng ô vừa sửa.

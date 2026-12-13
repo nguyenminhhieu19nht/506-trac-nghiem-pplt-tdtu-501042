@@ -1,0 +1,24 @@
+ÔN CUỐI KỲ PHƯƠNG PHÁP LẬP TRÌNH — 506 CÂU
+Nguyễn Minh Hiếu - Hệ thống Thông tin
+Astra 6.3 High hân hạnh đồng hành cùng chương trình
+
+Giải nén toàn bộ ZIP, mở PPLT.html bằng Chrome hoặc Edge trên máy tính. Giữ ba PDF trong cùng thư mục để mở từ mục Bộ đề hoặc Báo cáo. Trang luyện thi và trình chạy C hoạt động ngoại tuyến. Nếu điện thoại chỉ hiện bản xem trước của tệp HTML, mở bản web trong trình duyệt.
+https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/
+
+Nếu chỉ còn ít thời gian, đọc OnNhanh.pdf (4 trang), làm bộ Ôn nhanh 20 câu rồi chọn Ôn lại câu sai. Mở Bộ đề để lọc câu Đáng lưu tâm hoặc chọn theo từng tệp gốc. Tiến độ được lưu trong trình duyệt, riêng cho từng bản và từng thiết bị.
+
+Chọn một phương án để xem kết quả, lời giải, ví dụ và đáp án nguồn. Với câu có nhiều đáp án hợp lệ, chỉ cần chọn một đáp án được chấp nhận. X là lựa chọn bổ sung khi đề thiếu dữ kiện hoặc không có đáp án hoàn toàn đúng. 44 câu tự tính có phương án soạn thêm. Xem các giả định C17 trong Báo cáo.
+
+Chọn Chạy C hoặc Chạy thử bên cạnh đoạn mã. Kéo thanh tiêu đề để di chuyển cửa sổ, kéo góc dưới phải để đổi kích thước. Dùng dấu trừ để thu nhỏ, nút vuông để phóng to và dấu × để đóng. Điền dữ liệu đầu vào trước khi chạy. Trình chạy tự dừng sau 5 giây. Kết quả máy chạy không chứng minh mã có hành vi xác định.
+
+BaoCao-506.pdf có đề, lựa chọn, lời giải, ví dụ và mức ưu tiên của từng câu.
+DoiChieu.pdf ghi riêng các trường hợp cần xem lại, bao gồm đáp án khác nguồn và câu phụ thuộc giả định.
+
+KHI MUỐN HIỂU TỪNG DÒNG C
+Bật Giải thích trước khi chạy. Nhẹ nêu mục đích, Bình thường giải thích điều kiện và dữ liệu, Cao đi sâu vào toán tử, kiểu và định dạng. Có thể đổi mức sau khi chạy để đọc thêm.
+
+Ở Chú thích, chọn một phần kết quả để đến bước đã in ra nó. Ở Từng bước, dùng Trước, Tiếp hoặc kéo thanh trượt. Chọn số dòng để quay lại sửa mã. Nếu tắt Giải thích, chương trình chỉ chạy bản gốc.
+
+Trang ghi tối đa 800 bước từ một bản sao có theo dõi, rồi kiểm tra đầu ra và mã thoát với bản gốc. Các bước có thể thiếu khi mã dùng macro, kiểu phức tạp, con trỏ hoặc cách in khác. Ghi chú cú pháp vẫn có thể xuất hiện ở những dòng không được chạy. Không dùng một lần chạy để kết luận về hành vi không xác định.
+
+Bạn có thể gửi nguyên tệp ZIP cho người khác để họ học ngoại tuyến, không cần tài khoản.

@@ -1,0 +1,100 @@
+0-1 Khi làm thẻ học về C, Lan chọn ảnh Dennis Ritchie cho mặt ghi tên tác giả.
+0-2 Trên bản đồ lịch sử máy tính, nhóm gắn ghim nơi C ra đời tại Bell Labs ở New Jersey.
+0-3 Trên dòng thời gian, lớp đặt mốc C năm 1972, ba năm sau chuyến đổ bộ Mặt Trăng đầu tiên.
+0-4 Năm 1973, nhóm phát triển UNIX đã viết lại phần lớn nhân hệ điều hành bằng C.
+0-5 Mỗi khi có khách lên xe, biến soKhach tăng thêm một.
+0-6 Quầy vé khai báo int veCon = 80; trước khi mở bán.
+0-7 Rạp phim dùng char dayGhe = 'C'; để ghi hàng ghế trên vé.
+0-8 Trên máy có double 8 byte, 100 số đo độ cao kiểu double chiếm 800 byte.
+0-9 Phần mềm cờ vua dùng const int soCot = 8; để tránh đổi nhầm số cột.
+0-10 Công thức bánh ghi định lượng mỗi mẻ bằng const float suaLit = 0.5f;
+0-11 Lịch học dùng dòng #define SO_TIET 5 để đặt số tiết mỗi buổi.
+0-12 Cân hành lý dùng if (canNang > gioiHan) baoPhuThu(); để báo phí quá cân.
+0-13 Máy bán nước dùng if cho tiền thiếu, else if cho vừa đủ, else cho tiền thừa.
+0-14 Khi soVe == 0, quầy hiện “Hết vé”, còn lại hiện “Mời mua”.
+0-15 Tổng đài dùng switch theo phím bấm để chọn đặt vé, đổi vé hoặc hoàn vé.
+0-16 Máy pha cà phê thêm break sau nhánh cà phê đen để khỏi rót thêm sữa.
+0-17 Tiệm bánh để nhánh combo tặng nước rồi chạy tiếp sang nhánh giao bánh.
+0-18 Máy giặt chọn chương trình bằng switch (nut) { case 1: giat(); break; default: baoLoi(); }
+0-19 Cửa hàng đặt tên biến đếm đơn trong ngày là so_don_hom_nay.
+0-20 Trên máy dùng ASCII, vé ghi khu 'B' còn máy quét đọc mã 66.
+1-1 Thư viện dán nhãn 30 kệ bằng for (int ke = 1; ke <= 30; ke++).
+1-2 Ứng dụng ảnh đánh số năm bộ lọc từ 0 đến 4 để tra theo chỉ số.
+1-3 Người phát thư đi một bên phố, ghé các nhà số lẻ từ 1 đến 9.
+1-4 Viết nhầm for (i = 0; i < 8; i++); inVe(i); khiến máy chỉ in vé số 8.
+1-5 Bảng màu có sáu ô, nên duyệt các chỉ số từ 0 đến hết 5 là vừa đủ.
+1-6 Đồng hồ đếm ngược từ 5 đến 1 rồi phát còi xuất phát.
+1-7 Tìm được ghế trống đầu tiên, ứng dụng dùng break rồi chuyển sang đặt ghế.
+1-8 Máy in dừng trước trang lỗi số 4 nên chỉ in các trang 1, 2, 3.
+1-9 Bảng điện dùng for (;;) để lần lượt phát lại các thông báo suốt ngày.
+1-10 Bốn ngày chạy lần lượt 1, 2, 3, 4 km, đồng hồ ghi tổng 10 km.
+1-11 Bưu cục dùng while (soGoi > 0) để lấy từng gói ra phân loại.
+1-12 Máy chụp ba ảnh, ghi số ảnh hiện tại từ 0 rồi mới tăng bộ đếm.
+1-13 Vườn được tưới cách ngày từ mùng 1 đến hết mùng 5, tổng cộng ba buổi.
+1-14 Trước mỗi lượt chơi, màn hình báo số lượt còn lại từ 5 xuống 1.
+1-15 Quên tăng số trang trong while khiến máy photocopy cứ sao mãi trang đầu.
+1-16 Băng chuyền gặp hộp vỡ ở vị trí 3 nên chỉ dán tem cho vị trí 0 đến 2.
+1-17 Đọc từng dòng sổ thu chi, gặp dòng trống thì dùng continue để bỏ qua.
+1-18 Trạm thời tiết dùng while (1) để đo và gửi nhiệt độ mỗi phút.
+1-19 Ba giỏ cam lần lượt nặng 1, 2, 3 kg, cân điện tử cộng dồn được 6 kg.
+1-20 Máy quay lấy một khung hình mỗi hai giây, bắt đầu ở giây 0 và dừng trước giây 5.
+1-21 Trò chơi cho gieo xúc xắc bằng do { mat = gieo(); } while (mat == 6);
+1-22 Máy phát phiếu bắt đầu từ số 1, phát xong phiếu số 3 thì nghỉ.
+1-23 Kho còn 5 thùng, xuất một thùng rồi mới xét còn trên 5 thùng để xuất tiếp.
+1-24 Đọc mã bàn từ 1 đến 4, gặp bàn 2 đang sửa thì bỏ qua và tiếp tục gọi bàn 3.
+1-25 Nếu cờ phát lại luôn bật, loa cứ phát lại bản nhạc sau mỗi lần nghe hết.
+1-26 Bếp báo còn 3, 2 rồi 1 phần ăn trước mỗi lần phục vụ.
+1-27 Đoạn nhập tuổi kết thúc bằng while (tuoi < 0); để hỏi lại khi nhập số âm.
+1-28 Trong năm căn hộ số 1 đến 5, thợ điện chỉ kiểm tra căn mang số chẵn.
+1-29 Tủ đông hạ từ 10°C mỗi lần 2°C, đến 0°C vẫn hạ thêm một lần nữa.
+1-30 Tìm sách trên năm kệ, ghi xong số kệ 3 thì thấy sách và dừng tìm.
+1-31 Ứng dụng phát một đoạn ghi âm rồi mới hỏi có nghe lại không.
+1-32 Quầy tự phục vụ dùng do { chonMon(); } while (muonThem()); để khách gọi thêm món.
+1-33 Máy đóng tập in số tập hiện tại rồi tăng số, hoàn tất sau tập thứ ba.
+1-34 Trò đố vui cần nhận câu trả lời đầu tiên rồi mới biết có phải hỏi lại.
+1-35 Trong do { doNhiet(); } while (conNong); bỏ dấu ; cuối sẽ khiến trình biên dịch báo lỗi.
+1-36 Đã đủ 5 người mà vẫn mời thêm rồi mới kiểm tra, nhóm có tới 6 người.
+1-37 Trình phát nhạc chuyển sang bài kế rồi xét while (baiKe); với baiKe là con trỏ.
+1-38 Mua trứng theo cặp cho đủ ít nhất 5 quả thì phải mua 6 quả.
+1-39 Đang nhập danh sách khách, nhấn Hủy để break rồi xem các tên đã lưu.
+1-40 Máy in thử tối đa 10 tờ nhưng dừng ngay khi tờ thứ ba đạt chuẩn.
+2-1 Mỗi lần quét một món hàng, quầy gọi hàm tinhThue để tính thuế cho món đó.
+2-2 Ứng dụng đếm bước khai báo int demBuoc(void); để nhận số bước nguyên.
+2-3 Khi mở ứng dụng bán vé, main gọi hàm nạp sơ đồ ghế rồi hiện suất chiếu.
+2-4 Tiệm in khai báo int tinhTien(int soTrang, int donGia); trước khi dùng hàm.
+2-5 Sổ quỹ dùng tongThu = cong(80, 25); để ghi nhận 105 nghìn đồng.
+2-6 Chuông cửa dùng hàm void reoChuong(void) để phát âm báo.
+2-7 Hàm tính tiền thừa dùng return tienNhan - tienHang; để quầy hiện số cần trả.
+2-8 Hàm tính diện tích sân vuông nhận cạnh 6 m và trả về 36 m².
+2-9 Hàm xem thử giá sau giảm chỉ sửa bản sao, giá niêm yết vẫn là 90 nghìn.
+2-10 Web và quầy vé cùng gọi hàm tinhPhi nên khi đổi phí chỉ cần sửa một chỗ.
+2-11 Máy đếm xe có hàm int soChoTrong(void) { return 50 - soXe; } với soXe là biến toàn cục.
+2-12 Bảng điểm gọi cong(8, 6) để hiện tổng 14 điểm của hai phần thi.
+2-13 Hàm void inBienLai(void) gửi hóa đơn ra máy in mà không cần trả số tiền.
+2-14 Gọi doiCho(gheAn, gheBinh) với hai tham số int chỉ đổi số ghế trong hàm.
+2-15 Quầy mượn sách gọi muon(&sachCon) để hàm trừ một cuốn ngay trong kho.
+2-16 Hàm nhanDoi(&diem) vừa đổi điểm từ 7 lên 14 vừa trả 14 cho bảng xếp hạng.
+2-17 Tiện ích đổi đơn vị viết int main(void) và trả 0 khi hoàn tất.
+2-18 Xếp 4 bạn thành hàng có 4 cách chọn bạn đầu, còn lại là bài toán xếp 3 bạn.
+2-19 Hàm int tinhCuoc(int km) cần quãng đường, nên chuyến 8 km phải gọi tinhCuoc(8).
+2-20 Quầy gọi inPhieu() hai lần để khách và cửa hàng mỗi bên giữ một bản.
+2-21 Phần mềm kho dùng con trỏ để đánh dấu mặt hàng đang xem trong danh sách.
+2-22 Trong trò chơi, int *diemDangChon; khai báo con trỏ tới điểm của người được chọn.
+2-23 Với int soBan = 12; nhà hàng dùng int *p = &soBan; để theo dõi số bàn.
+2-24 Quầy gửi xe dùng scanf("%d", &soXe); để nhập số xe vào biến int soXe.
+2-25 Khi p trỏ tới số vé còn lại, (*p)-- trừ một vé vừa bán.
+2-26 Nếu p trỏ tới biến đếm 12 học sinh vắng, đọc *p được 12.
+2-27 Khi p trỏ tới số ghế đã đặt, *p = 8; cập nhật đơn thành 8 ghế.
+2-28 Với float nhietDo = 36.5f; nhiệt kế dùng float *p = &nhietDo; để đọc số đo.
+2-29 Trước khi khách chọn phòng, ứng dụng đặt phongDaChon = NULL;
+2-30 Hàm sửa tên nhận con trỏ tới chuỗi và đổi từng chữ thường thành chữ hoa tại chỗ.
+2-31 Con trỏ tới ô điểm Toán giúp sổ liên lạc đọc được điểm mới sau khi giáo viên sửa.
+2-32 Khi p trỏ tới số bàn thắng kiểu int, printf("%d", *p); hiện số bàn đội nhà ghi được.
+2-33 Bảng đấu khai báo int *diemDoi; rồi mới chọn đội cần theo dõi.
+2-34 Nếu p trỏ tới âm lượng, sau *p = 30; màn hình đọc biến âm lượng và hiện 30.
+2-35 Máy đếm kiện phải gán p = &soKien; trước khi dùng *p = 0; để bắt đầu ca.
+2-36 Hàm doiCho(&hangAn, &hangMinh) đổi trực tiếp thứ hạng của hai vận động viên.
+2-37 Tìm mã sách không có trong kho, hàm trả NULL để quầy hiện “Không tìm thấy”.
+2-38 Với giá ba món là 20, 35, 40 nghìn và p trỏ vào giá đầu, *(p + 1) cho 35.
+2-39 Chuyển p từ &nhietDoTrong sang &nhietDoNgoai để màn hình hiện nhiệt độ sân.
+2-40 Nếu p trỏ tới một biến điểm đơn lẻ, tăng p rồi ghi qua *p để lưu điểm thứ hai là sai.

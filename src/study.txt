@@ -1,0 +1,245 @@
+D0 B là tiền thân trực tiếp, B lại bắt nguồn từ BCPL. D tính cả hai nguồn ảnh hưởng. DEC PDP là dòng máy.
+B0 C gắn với Dennis Ritchie tại Bell Labs khoảng 1972. Tên Dennish trong đề là lỗi chính tả.
+B0 C và Pascal đều có khối lệnh, rẽ nhánh và vòng lặp có cấu trúc. Assembly chủ yếu dùng lệnh nhảy. COBOL hiện đại cũng hỗ trợ cấu trúc.
+C3 Cục bộ có thể bắt đầu bằng _. Các tên còn lại chứa khoảng trắng, bắt đầu bằng số hoặc dùng dấu trừ. Tránh tên bắt đầu bằng _ ở phạm vi tệp.
+B2 Khai báo ngoài mọi hàm cho phạm vi tệp. Chỉ ở ngoài main chưa đủ vì có thể vẫn nằm trong hàm khác.
+A2 Khai báo trong khối của bất kỳ hàm nào, kể cả main, là cục bộ. B và C bỏ sót trường hợp.
+D2 Biến toàn cục tồn tại suốt thời gian chạy. Vùng lưu trữ cố định, còn giá trị bên trong vẫn có thể bị gán lại từ nhiều hàm.
+A2 double là kiểu thực cơ bản. Con trỏ và mảng là kiểu dẫn xuất, union do người viết định nghĩa.
+D2 &= thực hiện AND từng bit rồi gán, cần số nguyên. Cộng, nhân và gán dùng được với số thực.
+C2 >>= dịch bit phải nên không nhận số thực. Trừ và nhân hợp lệ. A trong PDF bị khuyết toán tử giữa a và b nên không đủ chữ để kiểm tra ý gốc.
+B2 %x in unsigned int theo hệ 16. %d, %i và %u in thập phân.
+C2 %o là octal, cơ số 8. %x cơ số 16, %ld và %u cơ số 10.
+D2 %c in một ký tự, %s in chuỗi, %f in số thực, %x in số hệ 16.
+C3 %s nhận địa chỉ chuỗi kết thúc bằng '\0'. %c chỉ in một ký tự, %f và %x dùng cho số.
+A3 Chữ l trong %ld biểu thị long int. %d dành cho int, %x và %o in số không dấu ở hệ khác.
+D3 Dùng printf("%p", (void *)&x). %u và %o đòi số nguyên không dấu, %e dùng cho số thực.
+C2 Theo ý đề là int có dấu, dùng %d. %u cũng in số nguyên nhưng là unsigned int. %e in số thực, %p in địa chỉ.
+B2 %e in double dạng khoa học. %u và %o cần số nguyên, %p cần địa chỉ. Đừng nhầm với scanf, nơi double cần %lf.
+BC3 Khi truyền vào printf, float được nâng lên double. %f in dạng thập phân, %e in dạng khoa học cũng hợp lệ. %u và %o dành cho số nguyên.
+B2 B áp dụng cho int 16 bit bù hai như Turbo C. int 32 bit thường từ −2147483648 đến 2147483647. Các khoảng còn lại ứng với kiểu 8 bit hoặc không dấu.
+X3 Cả bốn biểu thức đều đúng với số nguyên. 3 & 2 = 2 theo bit, 3 && 2 = 1 theo logic, 3/2 = 1, 3 << 2 = 12. Gạch A là nhầm hai loại AND.
+C2 Chỉ số nguyên mới dịch bit được. Ba phép toán cộng, trừ, nhân rồi gán vẫn dùng cho số thực.
+B2 3 ở nhị phân là 11, dịch trái hai chỗ được 1100 tức 12. <<= cập nhật cả a, giá trị biểu thức cũng là 12.
+A3 100 < 56 sai, toán tử ?: chọn nhánh sau dấu hai chấm là b = 56. Đổi void main thành int main khi chạy C chuẩn.
+A1 puts in chuỗi rồi xuống dòng. printf dùng định dạng, scanf và gets là nhập.
+A2 Theo ý chuyển cơ số, 10 = 1×8 + 2 nên in 12. %o yêu cầu unsigned int, nên dùng 10u cho đúng kiểu.
+A3 Gán lại tham số số học chỉ sửa bản sao. Nếu truyền địa chỉ, hàm có thể ghi qua con trỏ để sửa biến gốc.
+C2 Biểu thức quan hệ đúng trả int 1, sai trả 0. 5 lớn hơn 1.
+B3 Tính 2+4 trước. 6>2 đúng nhưng 4<2 sai. && cần cả hai đúng nên được 0.
+A3 p giữ địa chỉ, *p mới truy cập giá trị tại đó. Ví dụ int *p = &x.
+D1 '0', 'A' và '?' đều lưu được dưới dạng ký tự. Phân biệt chữ số '0' với giá trị số 0.
+C3 C hiện đại cần khai báo hàm trước khi gọi. Viết prototype như int f(int); rồi định nghĩa sau. Không buộc void hay boolean.
+A1 A gần ý về bậc độ lớn, số mũ in phẳng và cận dưới chưa chuẩn. float IEEE 754 có số dương chuẩn nhỏ nhất khoảng 1,175×10⁻³⁸ và lớn nhất 3,403×10³⁸, còn có số âm, 0 và số dưới chuẩn. B–D là khoảng số nguyên.
+AB2 Mảng là kiểu dẫn xuất. Theo phân loại ISO C, enum cũng là kiểu liệt kê riêng, không thuộc nhóm kiểu cơ bản. short int và unsigned int là kiểu nguyên cơ bản.
+C4 continue bỏ đuôi lượt rồi đến bước cập nhật của for hoặc kiểm tra của while. break thoát vòng, goto nhảy nhãn, return thoát hàm.
+A2 Giả sử ch khai báo là char thì chiếm 1 byte. Chỉ nhìn phép gán không thể suy ra kiểu. Bản thân hằng 'A' trong C có kiểu int.
+B3 Với char ch[] = "A", có hai byte dành cho 'A' và '\0'. Đây là chuỗi một chữ, khác một char.
+C2 %d in mã số của A, bằng 65 trong ASCII. Muốn thấy A phải dùng %c.
+B2 ASCII có a = 97, b = 98. %c biến mã thành chữ, còn %d mới in 98.
+D3 --j giảm 6 thành 5 trước phép trừ. i mới là 5−5 = 0. Đừng đọc thành i--.
+A2 Cụm mã quy cách chỉ các định dạng như %d hoặc %.2f. Toàn bộ tham số đầu thực tế là chuỗi có thể chứa cả văn bản thường.
+B1 getchar là hàm C chuẩn đọc một ký tự từ stdin. scanf cần định dạng, getch và getche là mở rộng ngoài chuẩn.
+C0 Trong conio.h kiểu cũ, getch đọc ngay và không hiện phím. getche hiện phím. C chuẩn không cam kết cách hoạt động này.
+D0 Chữ e chỉ echo, hiện lại ký tự vừa gõ. getch không echo, hai hàm chuẩn còn phụ thuộc chế độ của thiết bị.
+C4 Từ 2 bước 2, i chỉ nhận 2 và 4. %3d dành tối thiểu ba cột, mỗi số một chữ số có hai dấu cách phía trước.
+A3 Bỏ điều kiện for nghĩa là luôn đúng, không có break. Theo ý đề vòng không có điểm dừng. Nếu chạy tới vượt INT_MAX thì tràn int có dấu gây hành vi không xác định.
+B1 goto nhãn chuyển trực tiếp tới nhãn trong cùng hàm. break, continue và exit không nhận tên nhãn.
+A4 Nếu muốn kết thúc vòng hoặc switch hiện tại, dùng break. continue chỉ bỏ phần còn lại một lượt. goto phụ thuộc nhãn nên không thể gom cả ba như D.
+B2 Có 3×5 = 15 phần tử int. A đúng nhưng thiếu kích thước. [3][5] vượt biên, ô cuối là [2][4].
+D2 Cần ; sau phép cộng, %d trong chuỗi và dấu phẩy trước sum. Viết sum = 453 + 343; printf("Ket qua la: %d", sum); bỏ cả dấu gạch chéo thừa. Tổng là 796.
+C4 Chỉ j=i nằm trong for. Lần cuối gán j = 3 rồi i lên 4 thoát. printf ở ngoài nên in một số 3 rộng ba cột.
+D3 ! kết hợp trước &&, rồi mới đến ||. Ví dụ !a || b && c được hiểu là (!a) || (b && c).
+C3 Đây là tìm ước chung bằng trừ dần. a đi 40, 36, 32,…, 8, 4. Lúc đó bằng b nên dừng và in 4.
+C3 a[0] là phần tử thứ nhất nên a[7] là thứ tám. Kiểu double chỉ ảnh hưởng số byte.
+X4 hoanvi cần hai int * nhưng lời gọi đưa hai int. Trình biên dịch phải chẩn đoán, nếu vẫn chạy thì có thể truy cập địa chỉ sai. B chỉ đúng sau khi sửa thành hoanvi(&a,&b). C không diễn đạt đúng lỗi lúc dịch.
+B4 px và py là bản sao. Hoán đổi hai biến trong hàm không đổi a và b của main nên vẫn là 15 21.
+D1 Câu hỏi có chữ không. A, B, C đều là lợi ích nên theo ý D không có mục nào trong ba mục thỏa yêu cầu.
+X4 Cả bốn phép gán đều hợp lệ. int nhận 2.5 thì bỏ phần lẻ thành 2. Mất độ chính xác có thể gây cảnh báo nhưng không làm D sai cú pháp.
+X4 s trỏ đến chuỗi literal nên strcpy ghi vào đó gây hành vi không xác định. C chỉ đúng nếu dùng char s[] = "chao cac ban" và có string.h. Khi ấy chép ban kèm dấu kết thúc vào vị trí 5.
+C3 Ép kiểu trước phép chia cho 16,666… rồi %.2f làm tròn thành 16.67. Nếu chia nguyên trước rồi mới gán double thì mới được 16.00.
+A3 % và / cùng mức, tính từ trái qua phải. 4%5 = 4, 4/2 = 2. Cộng −3 được −1.
+B3 p cần địa chỉ int nên gán &x. x chỉ là 15, còn *x sai vì x không phải con trỏ.
+A3 msg[2] là một char nên nhận được value cùng kiểu đã khởi tạo. Không thể gán cả mảng bằng toán tử = sau khi khai báo.
+B3 msg chuyển thành &msg[0] có kiểu char *. value chỉ là một char nên không thể gán làm địa chỉ.
+X4 Địa chỉ của phần tử thứ ba là a+2 hay &a[2]. B là *(a+2), tức giá trị tại địa chỉ đó. A lấy giá trị thứ tư, C cộng vào giá trị đầu, D đọc vượt biên.
+BC3 Có thể gán int * hay char * cho void *. B không thể lấy giá trị void trực tiếp. C ép thành một char thay vì char *. Sửa thành kitu = tongquat trong C, khi địa chỉ đích thích hợp.
+D3 Trong C, p bị sửa bởi ++p và bởi phép gán ngoài mà không có thứ tự đảm bảo. Kết quả không xác định. Muốn chắc chắn 15 hãy viết ++p; p = 10 + p;.
+X2 B là cách cũ, gets bị loại từ C11. tb không chứa được chuỗi, mang không gán lại được và gets không nhận một char. Dùng fgets(mang, sizeof mang, stdin).
+A4 p+n cùng kiểu với p và tiến n phần tử, không phải n byte. Phải còn trong mảng hoặc ngay sau phần tử cuối.
+B4 Nếu hai con trỏ ở cùng mảng, hiệu cho số phần tử cách nhau, kiểu nguyên ptrdiff_t. Cùng kiểu nhưng khác mảng thì phép trừ không được đảm bảo.
+C3 &x cho địa chỉ của x. Khi p đã trỏ x, &*p cũng là p. *p lấy nội dung, ! phủ định logic.
+A1 Lược đồ nhập môn cho các kiểu ghi trong đề. Ví dụ long cộng float thì long đổi sang float. Không phải mọi phép tính đều đi hết các bước này, nhất là khi có unsigned.
+C3 %d đọc 29 và dừng ngay trước h. %c đọc ngay h, bỏ lại khoảng trắng và b. %3d in thêm một khoảng trắng trước 29.
+B3 Khởi tạo theo thứ tự từ chỉ số 0. x[3] nằm ngoài mảng ba phần tử.
+C3 Có thể viết p = NULL hoặc p = 0 để tạo con trỏ null. Biến con trỏ cục bộ chưa khởi tạo không tự động là NULL.
+D1 Các ký hiệu như +, *, == là toán tử. Biểu thức có thể gồm toán hạng và toán tử, biến là nơi lưu giá trị.
+C4 p trỏ x nên *p = 9 ghi đè 6. Cả ba lệnh in đều nằm sau phép ghi cuối, không có khoảng trắng nên ra 999.
+X3 main khai báo a nhưng gọi change(i) và in i chưa khai báo. Đây là lỗi lúc dịch. Nếu đổi int a=5 trong main thành int i=5, hàm sửa bản sao và A mới đúng.
+AD3 A mô tả rẽ nhánh. D đúng khi hiểu là if gần nhất còn trống else trong cùng cấu trúc. Lưu đồ cơ bản có một điểm vào, hằng ký tự dùng nháy đơn.
+B4 change nhận &i, nên *a = 10 viết vào i. Không cần gán kết quả trả về thì i vẫn đổi.
+B3 p trỏ x = 6. Hai lệnh lần lượt đọc x và *p cùng bằng 6. Không có dấu cách nên hiện 66.
+C3 3<2 sai, nhưng 6 khác 0 là đúng. OR logic cho 1, %d in chữ số chứ không in true.
+B2 Kiểu và môi trường triển khai quyết định sizeof. Đổi tên hay gán một số khác không thay kích thước ô nhớ đó.
+C3 Không có điều kiện dừng. Chỉ k=5 thuộc thân nên không đến printf theo cách dò vòng. Khi i vượt INT_MAX thì C không đảm bảo do tràn số có dấu.
+B3 i nhận 1,2,3,4, mỗi lượt k tăng 1 từ 0. Khi i = 5 không tăng nữa nên k = 4.
+C1 goto nhảy tới nhãn hợp lệ trong cùng hàm. break chỉ đến ngay sau vòng hoặc switch, continue vẫn trong vòng.
+C2 putchar nhận mã một ký tự. puts nhận chuỗi và thêm xuống dòng, printf cần định dạng.
+C2 Theo môi trường cũ, %s dừng trước khoảng trắng đầu tiên nên trường nhập chỉ là Chao. Chương trình còn in tiền tố. C chuẩn không có conio.h và không định nghĩa fflush(stdin). Dùng fgets để đọc cả dòng.
+C4 Dấu ; kết thúc thân for. Sau 24 lượt trống, i lên 25 rồi printf ở ngoài chỉ in 25 trên dòng mới. Giả sử hỗ trợ conio.h.
+D2 ISO C không định nghĩa fflush trên luồng chỉ nhập. Một số hệ cũ xóa bộ đệm như B nhưng không dùng chung được. Có thể đọc bỏ từng ký tự tới xuống dòng hoặc EOF.
+A4 %c không tự bỏ qua khoảng trắng. Sau 10 là dấu cách nên c nhận dấu cách. Muốn lấy T viết "%d %c".
+A2 ASCII có a = 97, đi thêm 3 mã đến d = 100. %c in chữ, %d mới in 100.
+D2 #define thay văn bản trước khi dịch, const khai báo đối tượng không thể sửa qua tên đó. Đây là hai cách có khác biệt về kiểu và phạm vi.
+B0 Trong conio.h, x là cột ngang và y là dòng dọc. gotoxy di chuyển con trỏ màn hình, không lưu tọa độ.
+X3 floar không phải tên kiểu nên nguyên văn không biên dịch được. Sửa thành float, dấu ; sau for vẫn làm thân rỗng. i và j gặp ở 2, chỉ đổi một ô với chính nó nên A đúng về thứ tự sau khi sửa.
+D3 tong chưa có giá trị mà đã đem so sánh, chu cũng chưa được nhập. Chương trình không đảm bảo kết quả. toupper chỉ chuyển ký tự được truyền vào, không đọc bàn phím.
+C3 7%3 = 1 vì 7 = 2×3 + 1. Hai toán hạng của % phải thuộc kiểu nguyên.
+A0 clrscr của conio.h xóa màn hình và đưa con trỏ về góc trên trái. Không xóa bộ đệm hay một ký tự riêng.
+D3 %c cần char * nhưng nhận &n, %d cần int * nhưng nhận &c. Sai kiểu gây hành vi không xác định, có thể chỉ báo cảnh báo. Đổi thứ tự thành &c, &n mới được r và 45.
+D2 Gần nhất là gets vì đều đọc cả khoảng trắng. Không hoàn toàn tương đương vì %[ không lấy dấu xuống dòng, có thể thất bại ở dòng rỗng. Ưu tiên fgets với dung lượng rõ ràng.
+AB3 Mỗi lượt getchar lấy một ký tự, lặp đến khi gặp *. A mô tả từng lượt, B mô tả toàn bộ. Nên dùng int và kiểm tra thêm EOF để không lặp mãi khi hết dữ liệu.
+A2 Hai phép so sánh 3<7 và 8>6 đều đúng nên && trả int 1, %d không in chữ true.
+D3 ++ đứng trước n nên tăng rồi dùng giá trị mới. Nếu n = 4 thì x = ++n làm cả hai thành 5.
+A3 n-- cho giá trị cũ rồi giảm. Nếu n = 4 thì x = n-- cho x = 4 và n = 3 sau câu lệnh.
+C3 *p lần theo địa chỉ để lấy nội dung. & lấy địa chỉ và ! phủ định logic.
+B3 p−k lùi k phần tử và vẫn là con trỏ. Hiệu hai con trỏ trong cùng mảng mới cho số nguyên. Không lùi trước đầu mảng.
+C2 Hai mảng không kích thước đặt trước Salary không hợp lệ. Còn thiếu struct trước Employee, lẫn el với e1 và e2 là biến nên dùng dấu chấm. Không thể cộng lương trước khi sửa.
+D3 2 trong %2f chỉ là độ rộng tối thiểu. Mặc định in 6 số lẻ, làm tròn 123.5678908 thành 123.567891. Muốn hai số lẻ dùng %.2f.
+B3 strstr trả địa chỉ nơi khớp đầu tiên. Năm chữ a trước e nên p = S+5. Một char chiếm 1 byte nên địa chỉ là 1005.
+C2 Phải nhập n trước phép tính, rồi xét phần dư n%2. Nếu bằng 0 là chẵn, còn lại lẻ. Chỉ dùng thương n/2 thì không phân biệt được.
+C3 %p in con trỏ kiểu void *. %s đọc chuỗi, %f số thực, h chỉ là một bổ nghĩa độ dài.
+D3 Kết quả cần kiểu long, nhận địa chỉ đầu và số phần tử. A và C trả void. long *a[] ở B là mảng con trỏ và còn thiếu độ dài.
+D3 Theo yêu cầu trả tổng và truyền đủ độ dài thì cần long Sum(int *a, int n). A, C không trả giá trị. B không có n, chỉ dùng được nếu biết kích thước từ nơi khác.
+B3 Truyền mảng dưới dạng int * cùng n, trả int 1 hoặc 0. A không trả cờ, C thiếu n, D dùng double không tự nhiên cho câu hỏi đúng sai.
+AD4 Có thể cất a hoặc b vào t trước. Thử a = 2, b = 5, cả A và D đều cho 5,2. B không gán lại b, C dùng t trước khi lưu.
+AC3 Biến thường sửa được. Trong cùng hàm có thể khai báo hai biến cùng tên ở khối lồng nhau. D chỉ đúng khi giới hạn trong cùng phạm vi đối với hai biến cục bộ khác nhau.
+A1 Ký hiệu quy định thao tác là toán tử. Ví dụ trong a+b, a và b là toán hạng, + là toán tử.
+D3 Con trỏ thường 8 byte trên máy 64 bit và 4 trên máy 32 bit. B phản ánh mô hình địa chỉ 16 bit cũ. Kiểm tra bằng sizeof p, đừng nhầm với sizeof *p.
+B3 (2+4)>2 cho 1, 4<2 cho 0. 1 && 0 bằng 0 vì cần đúng cả hai.
+B3 Trong ngoặc, 1&&1 đã đúng nên || bỏ qua vế sau. Phủ định 1 bằng 0.
+A3 Nằm giữa hiểu là không gồm hai đầu. Dùng && để đồng thời lớn hơn 1, nhỏ hơn 9 và khác 4. C nhận cả 1 lẫn 9, B quá rộng.
+B4 n /= 2 là chia nguyên. Dãy 18 → 9 → 4 → 2 → 1 → 0. Tới 0 điều kiện sai nên không in. Bổ sung stdio.h và kiểu int cho main khi chạy.
+A3 Năm lượt i từ 0 tới 4. Mỗi lượt in trước rồi tăng mã ASCII thêm một nên lần lượt A B C D E liền nhau.
+C3 Bốn lượt, mã ký tự bắt đầu ở A rồi mỗi lần tăng 2 nên bỏ qua B, D, F. Kết quả ACEG.
+B3 msg chuyển thành con trỏ tới ký tự đầu, đúng kiểu char *. v là giá trị ký tự đơn lẻ, muốn trỏ nó dùng &v.
+A2 Có chuỗi định dạng quy định cách đọc hoặc in từng đối số. Một lần gọi có thể kết hợp cả %d, %c, %s.
+B2 getchar và putchar đọc, ghi từng ký tự mà không cần chuỗi định dạng. scanf và printf cần chuỗi định dạng.
+B3 strcmp so theo byte khác đầu tiên dưới dạng unsigned char. Âm nghĩa là S1 đứng trước S2, bằng nhau trả 0, lớn hơn trả dương. Không so độ dài đơn thuần.
+CD3 D sai vì mỗi char là 1 byte. C cũng dùng sai thuật ngữ, ký tự kết thúc là NUL có mã 0, còn NULL là hằng con trỏ null. A mô tả khái quát, B nêu đúng dấu kết thúc.
+D2 %u dành cho unsigned int hệ 10. %d và %i là int có dấu. %unsigned sẽ bị đọc thành %u rồi chữ nsigned.
+A2 %f in số thực dạng thập phân. %u và %i dùng cho số nguyên. %float còn in thừa loạt chữ loat.
+A2 A chỉ gồm phép tính số học. B lẫn so sánh, C là logic, D còn có gán và so sánh khác.
+A2 Tên thông thường bắt đầu bằng chữ hoa, chữ thường hoặc _. Không bắt buộc _, không bắt đầu bằng số hay phép toán.
+D4 Đọc “ì” là lỗi in của if. Với mỗi i đếm các bội của i trong 1…9. Số lượt in là 9+4+3+2+1+1+1+1+1 = 23. Nguyên văn cần sửa từ khóa trước khi biên dịch.
+C2 Bắt đầu, nhập n, lấy phần dư chia 2, xét dư 0 thì chẵn, ngược lại lẻ rồi kết thúc. Kiểm tra trước bước 5 là quá sớm.
+B4 i đi qua 0, 4, 8. Cộng dồn n = 0+4+8 = 12. Bước tiếp đưa i lên 12 nhưng không cộng nữa.
+A3 Mảng là dãy liên tiếp các phần tử cùng kiểu truy cập qua chỉ số. Các trường khác kiểu và có tên riêng phù hợp với struct.
+C3 Cần phân biệt số ô và số byte. Với int a[5] và int 4 byte, độ dài là 5 còn sizeof a là 20. C bao gồm hai cách hiểu kích thước, không nói chúng bằng nhau.
+D3 malloc xin bộ nhớ khi chạy, realloc có thể thay kích thước và đổi địa chỉ, free giải phóng. Hãy kiểm tra kết quả cấp phát trước khi dùng.
+C2 Trong chuỗi C, dấu gạch chéo ngược bắt đầu ký tự thoát như \\t. Muốn ghi đường dẫn Windows hãy dùng dấu / hoặc gấp đôi từng dấu gạch chéo ngược.
+A2 r chỉ cho phép đọc. fprintf lại yêu cầu ghi nên không thể trông đợi ghi được 7. Mở w hoặc a tùy có muốn giữ nội dung cũ và kiểm tra f trước.
+AC3 Khi là tham số, int a[] và int *a tương đương. Cần biết sức chứa từ nơi khác để tránh vượt mảng. B nhận một số. D và E dùng tham chiếu & kiểu C++, không hợp lệ trong C.
+B2 fread lấy một khối sizeof(int) đặt vào &x. fscanf dành cho chữ số và cần địa chỉ, getw ngoài chuẩn và C không gán kết quả vào x.
+X1 Không có đáp án đúng chung. Trên Windows, cặp CR LF có thể đọc thành LF như B. 0x1A có thể báo cuối tệp trong chế độ cũ. Không phải mọi CR bị bỏ, EOF không phải một ký tự mã −1.
+X1 Khi ghi văn bản trên Windows, LF có thể mở thành CR LF, không phải chiều ngược lại. CR riêng không buộc bị bỏ. 0x1A không có quy tắc đổi sang −1. D sai.
+B1 Giả sử mở và sao chép thành công, cùng quy ước dòng, văn bản thông thường, độ dài thường bằng nhau. Chế độ text có chuyển đổi tùy hệ nên không đảm bảo số byte. Muốn sao chép nguyên byte dùng rb và wb.
+C1 fgetc chuyên đọc một ký tự từ FILE *. fscanf đọc theo định dạng, scanf đọc stdin, getch ngoài chuẩn.
+BC1 fscanf đọc có định dạng từ tệp, getc cũng đọc được một ký tự từ tệp. scanf dùng stdin, getch là hàm bàn phím ngoài chuẩn.
+D1 fputc(c,fp) ghi một ký tự vào luồng chỉ định. fputs ghi chuỗi, puts ghi chuỗi ra stdout, putch ngoài chuẩn.
+C1 fputs(s,fp) ghi cả chuỗi lên tệp, không tự thêm xuống dòng. fputc chỉ ghi một ký tự, puts dùng stdout.
+D2 fread đọc các khối có kích thước đã chỉ định. fwrite ghi khối. fgets đọc dòng, fputs ghi chuỗi.
+C2 fwrite nhận con trỏ dữ liệu, kích thước mỗi phần tử, số phần tử và luồng. fread làm ngược lại. Hai hàm còn lại xử lý chuỗi.
+D3 feof chỉ bật sau khi đọc gặp cuối. Vòng vẫn in lần đọc thất bại và %c in ký tự, không in mã thập phân. Dùng int ch; while ((ch=fgetc(f)) != EOF) putchar(ch);. Chế độ text còn tùy hệ.
+X3 Độ lệch tính theo byte. SEEK_END với 10 là sau cuối 10 byte nếu hỗ trợ, SEEK_CUR với n dịch n byte. Muốn bản ghi cuối từ đầu phải dùng (n−1)×sizeof x, không phải n như C.
+D2 Đề chỉ có struct T, không có typedef T nên cả hai sai ở sizeof(T). Sửa thành sizeof(struct T) thì cách 2 khả thi với tệp thường. Cách 1 dựa vào feof và đọc dư. Nên dùng n = fread(x, sizeof x[0], 100, f).
+X2 Cặp đúng là 3 và 4. Văn bản có thể dịch dấu xuống dòng, nhị phân giữ dữ liệu theo byte. B chứa mệnh đề 1 sai. Không có phương án ghép đúng.
+C3 fgets lưu vào bộ đệm có sẵn. Nếu đọc được '\n' thì giữ nó, thường mã 10, rồi thêm '\0'. Không tự thêm cả 10 và 13. A gần với fgetc.
+D1 fputs ghi chuỗi vào FILE *. puts dùng stdout, fputc chỉ ghi một ký tự, putch ngoài chuẩn.
+D3 Gọi fgetc rồi so kết quả với EOF trước khi xử lý, kể cả ký tự xuống dòng cũng được đọc. EOF báo hết dữ liệu hoặc lỗi, không phải một ký tự thật. ch nên là int.
+C2 Với luồng ghi, fflush chuyển dữ liệu đang đệm ra môi trường, thành công trả 0, lỗi trả EOF. Không dùng để xóa bàn phím trong ISO C.
+B1 rewind chỉ đưa về đầu và xóa cờ lỗi, fseek định vị nhiều nơi, ftell báo vị trí.
+X2 D đúng thứ tự đối số nhưng sai kiểu trong nguyên mẫu. Viết size_t fread(void *ptr, size_t size, size_t n, FILE *f). Hàm trả số phần tử hoàn chỉnh đọc được.
+X2 A đúng thứ tự nhưng ghi nhầm tên puts. Cần int fputs(const char *s, FILE *f). puts chỉ nhận chuỗi như B và in ra stdout.
+D2 r yêu cầu tồn tại, b chọn nhị phân. w sẽ cắt tệp, a dùng để nối cuối.
+C1 Trong thư viện hỗ trợ t, a+t mở văn bản để đọc và ghi nối. C chuẩn dùng a+ vì văn bản là mặc định. r+ không đảm bảo ghi cuối, b là nhị phân.
+A0 Trong thư viện DOS cũ, filelength nhận handle int và trả long. Đây không phải hàm ISO C nên không áp dụng chữ ký đó cho mọi hệ.
+B2 ab mở nhị phân để nối cuối và có thể tạo mới nếu chưa tồn tại. Không xóa dữ liệu cũ. Viết lời gọi đúng là FILE *f = fopen(tep1,"ab").
+C0 Trong thư viện cũ chsize trả int báo trạng thái, tham số long chỉ độ dài mới. Không phải hàm ISO C.
+A2 fgetc trả EOF khi gặp cuối tệp hoặc lỗi. NULL cho con trỏ, '\n' chỉ hết dòng. Ctrl+Z là quy ước ở một số môi trường cũ.
+C2 r+ mở tệp đã tồn tại để đọc và ghi, không cắt tệp ngay khi mở. D chỉ nêu phần đọc. Lời gọi dùng FILE *f = fopen(tep1,"r+").
+B1 O_TRUNC yêu cầu cắt tệp thường về độ dài 0 khi mở thành công với quyền ghi. Thường dùng cùng O_WRONLY hoặc O_RDWR. Đây là cờ ngoài ISO C, không phải chế độ fopen.
+A3 (*p).a tương đương p->a. Dấu -> ưu tiên cao hơn * nên *p->a lại là *(p->a), chỉ phù hợp nếu trường cũng là con trỏ để đọc tiếp.
+BD3 p cần struct T *. &t.x là int * và &a là con trỏ tới cả mảng 10 struct. &t và &a[5] mới cùng kiểu đích.
+B2 sinhvien là thẻ, hai tên sau struct ngay là biến. Hai biến cùng kiểu gán được. Muốn biên dịch cần sửa ngay ngaysinh thành struct ngay ngaysinh và thêm tên bí danh nếu dùng typedef.
+D2 S1 và S2 là thẻ kiểu, chưa có biến nào để gán. Ngoặc tròn không tạo danh sách khởi tạo. Cần viết struct S2 sv = {"Ly Ly", {4,5,6}}; để dùng ý thứ hai.
+D3 Có thể gán hai đối tượng cùng kiểu struct, kể cả từng ô mảng. Không thể dùng = gán nguyên mảng, dù cùng độ dài. Hãy sao chép từng ô.
+D3 x[i] là struct, &x[i].to là int *, &x[i].soluong là float *. Đúng cặp %d và %f trong scanf nên nhận định C sai. Vòng for hợp lệ từ C99.
+C1 C phân biệt hoa thường. struct Sv ở cách 1 khác struct SV nên không tự trỏ đúng kiểu. Cách 2 có bí danh trước, cách 3 dùng đúng thẻ.
+B0 Nếu đổi dữ liệu, cách 2 chỉ hoán đổi hai con trỏ thay cho 1 KB. Đổi liên kết cũng có thể nhanh ở cách 1. Không thể chắc D vì đọc thông tin qua thêm một lần truy cập con trỏ. B là lợi thế có điều kiện.
+B3 Đánh chỉ số H=0, e=1, l=2, e=3, n=4. *(p+3) lấy chữ e thứ hai, không lấy ký tự thứ ba.
+C2 Hiểu A là các trường có thể khác kiểu. struct nhóm các trường có tên và cho phép cả trường cùng kiểu như hai tọa độ int. B diễn đạt chính xác hơn khi đứng riêng.
+B3 Nếu toán hạng bên trái trực tiếp là con trỏ p thì chỉ dùng p->x. Viết (*p).x cũng đúng vì đã lấy đối tượng trước dấu chấm. Không thể viết p.x nên C dễ gây nhầm.
+D3 p là con trỏ nên p.d1 sai. Dùng p->d1++ hoặc (*p).d1++. typedef cũng thiếu tên ST sau }. Sửa cả hai mới được {6,6,7}.
+D3 typedef chưa đặt bí danh sau dấu }. Trong C phải dùng struct STUDENT v hoặc thêm STUDENT trước dấu ; cuối typedef. Chỉ sau khi sửa, ba giá trị là 3,3,4 và trung bình thực 10/3 như ý C.
+X2 Name[] là mảng linh hoạt, không được đứng trước các trường điểm. A, D còn sai cú pháp. Sửa C thành typedef struct { char Name[50]; float s1,s2,s3; } STUDENT;.
+A3 Ví dụ p = &x, p chứa địa chỉ của x. Muốn lấy giá trị x qua địa chỉ phải dùng *p. Không nhầm hai tầng này.
+X2 Dấu ; sau struct diem chỉ khai báo trước kiểu. Khối sau đó không định nghĩa các trường nên chưa thể tạo m. Bỏ dấu ; thừa mới có dãy A vì %.1f in một chữ số lẻ.
+D2 struct nhóm các trường khác kiểu. Mảng yêu cầu cùng kiểu, con trỏ giữ địa chỉ, tệp là cách lưu dữ liệu.
+D2 p bằng &m nên kỳ vọng cùng một địa chỉ hai lần. Không thể suy ra số hex cụ thể. FFE4 chỉ là ví dụ và A cũng chỉ là một khả năng. Ép cả hai về void * khi in %p.
+D2 "NguyenVanTuan" cần 14 ô kể cả '\0', còn ht chỉ có 10. strcpy làm tràn mảng, nên không thể dự đoán chuỗi in ra như ghi chú C. (*p).d và p->d còn chỉ cùng một trường bị gán hai lần trong cùng biểu thức. Dùng ht[14], một phép gán p->d = 10 và khai báo đúng thư viện thì mới kỳ vọng B.
+A2 Trường thiếu trong khởi tạo nhận 0. %.1f in 12.0 rồi 1.0 rồi 0.0 liền nhau, không có khoảng cách. Không phải mặc định sáu số lẻ.
+A4 ++px chuyển px từ a[0] sang a[1] trước khi trừ. Hiệu với &a[5] là 1−5 = −4 phần tử. Kết quả kiểu ptrdiff_t nên in bằng %td thay vì %d.
+B1 Theo cách chia của tài liệu có hai dạng, struct có thẻ tên và struct vô danh. Đây là cách phân nhóm, không phải giới hạn số cú pháp khai báo biến.
+A2 typedef kèm bí danh cho phép dùng tên mới trực tiếp. Ví dụ typedef struct SV { int a; } SV; rồi SV s;. Chỉ viết typedef mà thiếu bí danh thì không tạo được tên mới.
+X1 thang không có :số_bit nên dùng cả unsigned int. Với int 16 bit, tổng số bit dữ liệu là 5+16+11=32 như C, còn int 32 bit cho 48 như D. Bộ nhớ thực có thể thêm đệm. Đề thiếu giả thiết.
+X0 Độ rộng trường bit phụ thuộc kiểu nền. Có thể vượt 16 trên hệ int 32 bit, nên A chỉ phù hợp máy cũ. Không dùng float chuẩn, không lấy địa chỉ hay tạo mảng các bit-field riêng lẻ.
+B1 Tự trỏ nghĩa là thành viên trỏ tới chính kiểu struct đó. A thiếu ràng buộc cùng kiểu. C chứa trực tiếp chính nó sẽ không xác định được kích thước hữu hạn.
+D1 D kém di động vì bit-field kiểu long int tùy trình biên dịch hỗ trợ. Nhiều hệ vẫn chấp nhận nên không phải lỗi chắc chắn. A tạo kiểu có thẻ, B tạo biến, C đặt bí danh.
+B0 Các nút có thể nằm rải rác, không cần liền nhau. Độ dài thay đổi được, có thể xóa giữa và có thể mô phỏng liên kết bằng chỉ số.
+B0 Hiểu onion là union. Các trường dùng chung vùng nhớ nên không cộng kích thước như B. A là cách nói gần đúng vì kích thước có thể lớn hơn trường lớn nhất do đệm.
+D0 u là thẻ union. Với int 4 byte, hai struct thường có kích thước 12 và 24, union thường chiếm 24 byte. B chỉ ứng với int 2 byte và cách căn chỉnh phù hợp.
+B1 head trỏ nút 1, hai lần next tới nút 3. Gán info = 111 ở đó, giả sử có ít nhất ba nút.
+B0 next của nút 1 lấy địa chỉ sau nút 2 nên nối thẳng 1 sang 3. Nút 2 bị tách nhưng chưa được free.
+B0 Thêm một đầu, lấy đầu kia là hàng đợi Queue, vào trước ra trước. Stack thêm và lấy ở cùng đầu.
+C0 Có thể chỉnh liên kết ở đầu, giữa hoặc cuối nên hai phát biểu giới hạn vị trí đều sai.
+C0 Với danh sách thông thường, có thể thay liên kết để bỏ một nút bất kỳ. Không bị giới hạn như hàng đợi hay ngăn xếp.
+D3 malloc cấp byte, calloc cấp và đặt bit về 0, realloc đổi kích thước hoặc cấp mới nếu nhận NULL. Ví dụ struct SV *p = malloc(sizeof *p); kiểm tra p rồi dùng và free(p).
+A0 Trước hết nối p tới đầu cũ rồi đặt head = p. Đảo thứ tự có thể mất địa chỉ đầu cũ. C sửa liên kết sau đầu thay vì chèn trước.
+B0 Khi head khác NULL, dịch head một bước để bỏ nút đầu. C bỏ hai nút. Nếu nút được cấp phát động cần lưu địa chỉ cũ để giải phóng.
+B0 So cùng số phần tử với mảng vừa đủ, mỗi nút còn tốn con trỏ nên C thường đúng, B sai. Đáp án nguồn giả định mảng phải dành dư nhiều ô. Đề thiếu mô hình so sánh.
+D1 Có thể nhóm trường khác kiểu, chứa chuỗi và lồng cấu trúc. Không đảm bảo dùng ít bộ nhớ hơn vì có thể có byte đệm.
+D3 SV1 là biến còn p là địa chỉ của nó. SV1.hoten và p->hoten chỉ cùng mảng. hoten không phải tên biến độc lập.
+D3 Bất cứ trường phù hợp kiểu tham số đều có thể truyền, ví dụ f(s.tuoi). Cũng truyền được cả struct, con trỏ hoặc con trỏ struct. Đề hỏi phát biểu sai.
+A2 Chọn một ô A[i] trước, rồi dùng . để lấy trường. D lấy địa chỉ trường. B và C áp dụng dấu chấm lên cả mảng.
+A0 Liên kết prev và next giúp nối các nút không cần kề nhau. Phân trang không phải đặc trưng của danh sách kép.
+B0 So sánh từ gốc và đi trái hoặc phải tới vị trí trống phù hợp. Không biết trước chỉ cần tìm một nhánh cố định.
+D0 Nút cuối có next bằng NULL trong danh sách đơn không vòng. info chỉ là dữ liệu. Phải có p hợp lệ trước khi dùng ->.
+D0 Phải tìm nút rồi xét 0, 1 hay 2 con để nối lại. Chỉ xét nút lá hay sự tồn tại đều chưa đủ.
+A0 FIFO là ai vào hàng trước sẽ ra trước. FILO là ngăn xếp, Round Robin là cách lập lịch.
+C0 Nếu p là đầu danh sách, p bằng NULL nghĩa là không có nút. p->next bằng NULL có thể chỉ là danh sách một nút.
+D0 Giả sử p hợp lệ, phải có con phải trước rồi mới kiểm tra con phải của nó. && bỏ kiểm tra sau nếu vế đầu sai, tránh truy cập NULL.
+A0 FILO tương đương LIFO. Phần tử vào đầu tiên nằm dưới cùng nên ra cuối cùng. FIFO là hàng đợi.
+A0 Cây nhị phân đúng có mỗi nút không phải lá mang hai con. D còn đòi các lá cùng mức, điều kiện mạnh hơn. B và C nói về thứ tự khóa.
+A0 Cần một nút cha p tồn tại và vị trí con phải trống. Chỉ kiểm tra một trong hai có thể truy cập sai hoặc làm mất nhánh cũ.
+C3 q chưa khởi tạo mà được đọc. t là float * không khớp int * của p. %f còn đòi double chứ không nhận địa chỉ. Không thể tính đầu ra số hợp lệ.
+A0 b bit mỗi pixel cho tối đa 2 mũ b mã màu. Độ phân giải là số điểm ảnh, không phải số bit mỗi điểm.
+D0 2 mũ 8 bằng 256. Bảy bit chỉ có 128 mã nên chưa đủ.
+X0 BGI của Borland dùng graphics.h, không phải GRAPH.H như A. Tệp .CHR chỉ cần cho một số phông, driver có thể liên kết sẵn. TXT và DOC không phải thư viện đồ họa.
+B0 Ba phần theo cách chia bài giảng cũ. Có thể nhớ khởi tạo, thao tác vẽ và đóng. Không có quy định của C về số đoạn đồ họa.
+A0 Trong BGI mặc định, x tăng sang phải và y tăng xuống dưới. Gốc ở góc trên trái.
+A0 Mô hình ánh sáng RGB gồm đỏ, lục và lam. Màu vàng tạo từ đỏ và lục.
+B0 getpixel đọc màu điểm. putpixel mới vẽ một điểm có màu được chọn.
+D0 Hiểu tên hàm là setviewport. Sau khi đặt vùng vẽ, tọa độ tính từ góc trên trái của vùng đó chứ không nhất thiết là góc màn hình.
+BC0 outtext vẽ chữ ở vị trí hiện tại, outtextxy cho chọn tọa độ. Cả hai hiện chuỗi trong BGI. printf và putchar dành cho luồng văn bản.
+D0 Khởi tạo cần trình điều khiển và chế độ hiển thị phù hợp, có thể tự phát hiện. A và B nêu từng phần.
+C0 linerel dùng độ dời tính từ vị trí hiện tại, không từ gốc. moveto chỉ di chuyển, lineto vẽ tới điểm, line nối hai tọa độ.
+A0 Theo chức năng putpixel ghi màu tại tọa độ. Đề thiếu tham số màu thứ ba trong dạng BGI chuẩn. getpixel mới đọc màu.
+B0 closegraph đóng hệ đồ họa. getch chỉ đọc phím, thường dùng để chờ trước khi đóng.
+A0 closegraph giải phóng tài nguyên đồ họa và khôi phục chế độ hiển thị. Chờ phím và xóa màn hình là thao tác khác.
+B0 rectangle vẽ viền còn bar tô vùng chữ nhật. A đúng khái quát nhưng thiếu khác biệt. C đảo chức năng.
+D0 Chế độ hiển thị gắn với độ phân giải và khả năng biểu diễn màu, gồm số lượng và bảng màu. A–C chỉ nêu từng mặt.
+B0 setcolor đặt màu dùng khi vẽ tiếp. Đổi màu nền dùng setbkcolor.
+B0 Khi bật clip, phần nằm ngoài viewport bị cắt. Phần ở trong vẫn được vẽ, nên A sai.
+D0 Từ điểm hạt giống, tô vùng đến màu biên đã chọn. Hình tròn, chữ nhật và đa giác chỉ là trường hợp riêng của miền kín.
+C0 settextstyle chọn phông, hướng và kích thước. Hai hàm outtext chỉ vẽ chữ theo thiết lập hiện hành.

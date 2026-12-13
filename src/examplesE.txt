@@ -1,0 +1,82 @@
+9-83 Trên máy có int 4 byte, biến đếm khách vẫn chiếm 4 byte dù quán có 2 hay 200 khách.
+9-84 Máy cứ tăng số lượt và đặt lại giá vé vì quên điều kiện dừng trước bước in vé.
+9-85 Quét vé từ ghế 3 đến trước ghế 6, bộ đếm tăng 3 lần.
+9-86 Tìm thấy sách, dùng goto in_phieu để thoát cả hai vòng duyệt kệ và ngăn.
+9-87 Mỗi khi tải xong một ảnh, putchar('.') in thêm một chấm.
+9-88 Nhập tên món “Bun bo Hue” bằng %s, phiếu bếp chỉ ghi “Bun”.
+9-89 Viết for(i=1;i<=3;i++); trước lệnh in số bàn, máy chỉ in số 4.
+9-90 Sau khi đọc tuổi từ “18 tuoi”, đọc bỏ đến hết dòng hoặc EOF trước khi hỏi tên.
+9-91 Đọc “32 kg” bằng %d%c, ô đơn vị nhận dấu cách ngay sau 32.
+9-92 Máy in nhãn dùng ASCII in chữ M khi nhận printf("%c",77).
+9-93 Lịch học dùng #define SO_NGAY 7 cho tuần và const int soTiet = 5 cho mỗi ngày.
+9-94 Trên màn hình DOS, gotoxy(20,3) đưa điểm số tới cột 20, dòng 3.
+9-95 Đảo 5 lá bài mà đặt nhầm dấu ; sau for, máy chỉ đổi lá giữa với chính nó.
+9-96 Muốn in hoa mã lớp “kt”, cần nhập mã và biết độ dài trước khi chạy vòng lặp.
+9-97 Xếp 29 quả trứng vào khay 6 quả, 29 % 6 cho biết còn lẻ 5 quả.
+9-98 Máy tra cứu DOS gọi clrscr() để xóa lịch tàu cũ trước khi hiện lịch mới.
+9-99 Đọc ghế “B 12” bằng scanf("%c%d",&day,&so) với day kiểu char và so kiểu int.
+9-100 Với char mon[30], %29[^\n] đọc trọn “Com ga” và để lại dấu xuống dòng.
+9-101 Máy nhận “625*9” dừng ngay sau dấu *, để số 9 cho lượt nhập sau.
+9-102 Khách 15 tuổi, cao 155 cm nên điều kiện tuoi>=12 && cao>=140 cho kết quả 1.
+9-103 Quầy vừa phát số 38, lệnh ve = ++so cấp vé 39 cho khách kế tiếp.
+9-104 Còn 8 giây, lệnh hien = giay-- lấy 8 để hiện rồi bộ đếm còn 7.
+9-105 Nếu p trỏ tới số dư ví, *p cho biết trong ví còn bao nhiêu tiền.
+9-106 Trong mảng điểm danh, p trỏ tới ngày 6 thì p-2 trỏ tới ngày 4.
+9-107 Hồ sơ struct Sach có char ma[8] và long gia. Hai cuốn có tổng giá a.gia + b.gia.
+9-108 Cân điện tử dùng %2f cho 2,5 kg sẽ hiện 2.500000 ở locale C.
+9-109 Trong mã “VN-HN-HN”, strstr tìm “HN” tại vị trí cách đầu chuỗi 3 byte.
+9-110 Lớp có 31 bạn, 31 % 2 bằng 1 nên ghép đôi sẽ dư một bạn.
+9-111 Khi dò lỗi tính điểm, dùng printf("%p",(void *)&diem) để xem địa chỉ ô điểm.
+9-112 Với doanh thu 7 ngày lưu trong mảng long, Max(thu,7) trả về mức thu cao nhất.
+9-113 Tiệm bánh bán 12, 8 và 15 ổ trong ba ca. Sum(ban,3) trả về tổng 35 ổ.
+9-114 Các mốc chạy 2, 5, 8 km tăng dần nên CheckAsc(moc,3) trả về 1.
+9-115 Đổi nước giữa hai cốc đầy bằng cách rót tạm một cốc sang cốc thứ ba.
+9-116 Trong hàm tính vé, biến gia của khối giảm giá che biến gia bên ngoài cho đến hết khối.
+9-117 Trong tien = soDem * donGia, dấu * nhân số đêm ở khách sạn với giá mỗi đêm.
+9-118 Trên máy có con trỏ 8 byte, p chiếm 8 byte dù chỉ trỏ tới một char ghi hạng vé.
+9-119 Giỏ hàng đủ 300 nghìn nhưng mã đã hết hạn nên duTien && conHan bằng 0.
+9-120 Đủ vé và thẻ thì !(coVe && coThe || coGiayMoi && coTen) bằng 0 dù chưa xét giấy mời.
+9-121 Chỉ cho đặt tầng 2 đến 8, trừ tầng 4 đang sửa. Tầng 5 đặt được.
+9-122 Mỗi vòng giữ nửa số đội, bỏ phần lẻ. Từ 13 đội còn 6, rồi 3, rồi 1.
+9-123 Rạp dùng mã ASCII để đánh nhãn ba dãy ghế liên tiếp từ D thành DEF.
+9-124 Chia xen kẽ các lớp theo chữ cái, nhóm bắt đầu ở B nhận B, D, F trên hệ ASCII.
+9-125 Với char ma[] = "SGN", gán p = ma cho con trỏ char *p thì *p là 'S'.
+9-126 Tiệm áo đọc “M 3” bằng %c%d rồi in hóa đơn theo mẫu “Size %c, %d ao”.
+9-127 Bài tập gõ phím dùng getchar() đọc chữ K rồi dùng putchar() hiện lại chữ đó.
+9-128 Sắp mã hàng bằng strcmp, “SP12” đứng trước “SP3” vì '1' nhỏ hơn '3'.
+9-129 Mã sân bay “HAN” cần 4 byte, gồm ba chữ và một byte '\0'.
+9-130 Bảng thống kê dùng printf("%u",32000u) để hiện 32000 lượt xem.
+9-131 Nhiệt kế dùng %.1f để hiện 36.5 độ với đúng một chữ số sau dấu chấm.
+9-132 Chia 23 bánh cho 5 bạn, 23/5 cho 4 bánh mỗi bạn và 23%5 cho 3 bánh dư.
+9-133 Khi đặt tên biến điểm học kỳ 2, dùng diemHK2 thay cho 2diemHK.
+9-134 Từ ngày 1 đến 6, tưới lan vào ngày chia hết cho 2 và hồng vào ngày chia hết cho 3, tổng 5 lượt.
+9-135 Máy nhận số nhà 48, tính 48 % 2 được 0 rồi xếp vào bên đường số chẵn.
+9-136 Cộng điểm các ô cách nhau 3 bước từ ô 0 đến trước ô 8 được 0 + 3 + 6 = 9.
+9-137 Lưu lượng mưa cả tuần trong float mua[7], dùng mua[0] để xem ngày đầu.
+9-138 Trên máy có double 8 byte, mảng 12 số đo theo tháng chiếm 96 byte.
+9-139 Quầy vé dùng malloc cho 20 chỗ, realloc khi thêm chỗ và free khi hết buổi.
+9-140 Trong mã C, viết "C:\\nhac\\thu.wav" để mở bản thu trên Windows.
+9-141 Sổ thu chi đang mở bằng "r". Muốn ghi thêm tiền điện, mở lại bằng "a".
+9-142 Để nạp 7 số đo từ tệp, hàm Read có thể nhận mảng đích qua int a[] hoặc int *a.
+9-143 Đọc số vòng đua đã lưu dạng int nhị phân bằng fread(&vong,sizeof vong,1,f).
+9-144 Trên Windows, dòng “An” kết thúc bằng CR LF có thể được đọc thành "An\n" ở chế độ văn bản.
+9-145 Ghi "OK\n" ở chế độ văn bản trên Windows có thể tạo 4 byte gồm O, K, CR, LF.
+9-146 Chép lời bài hát từ tệp dùng LF sang tệp dùng CR LF, mỗi lần xuống dòng thêm 1 byte.
+9-147 Dùng fgetc(f) đọc chữ đầu của tệp đáp án để biết lựa chọn câu đầu tiên.
+9-148 Tệp ghi “8A” cho phép đọc số lớp bằng fscanf(f,"%d",&lop) rồi đọc 'A' bằng getc(f).
+9-149 Mỗi ngày tập đủ bài, ứng dụng ghi một dấu cộng vào nhật ký bằng fputc('+',f).
+9-150 Ghi fputs("Tra ",f) rồi fputs("dao",f), thực đơn có “Tra dao” trên cùng dòng.
+9-151 Máy phát nhạc dùng fread để nạp tối đa 512 byte âm thanh vào bộ đệm mỗi lượt.
+9-152 Trạm thời tiết lưu 24 số đo theo giờ bằng fwrite(nhiet,sizeof nhiet[0],24,f).
+9-153 Tệp chỉ có “AB”. Nếu đợi feof rồi mới dừng, máy vẫn thử in lần đọc thứ ba bị hụt.
+9-154 Tệp có 5 vé, mỗi vé 20 byte. Vé cuối bắt đầu ở độ lệch 80 byte tính từ đầu tệp.
+9-155 Kho có 63 phiếu trong tệp. Đọc vào mảng 100 ô bằng fread thành công thì nhận về 63.
+9-156 Mở lời nhắn bằng "r" để đọc từng dòng và ảnh PNG bằng "rb" để giữ nguyên dữ liệu.
+9-157 Đọc dòng “Lan” có xuống dòng bằng fgets vào ô đủ rộng sẽ nhận chuỗi "Lan\n".
+9-158 Máy in đơn hàng ghi lời dặn “It da” vào tệp bằng fputs("It da",f).
+9-159 Đếm dấu phẩy trong cả tệp CSV bằng cách đọc từng ký tự đến EOF, kể cả qua nhiều dòng.
+9-160 Sau khi in lời nhắc nhập tuổi chưa xuống dòng, gọi fflush(stdout) để hiện ngay lời nhắc.
+9-161 Đọc hết danh sách để đếm khách rồi gọi rewind(f) để in từ tên đầu tiên.
+9-162 Tệp chỉ còn 6 mẫu âm thanh nên fread(mau,sizeof mau[0],10,f) trả về 6.
+9-163 Ứng dụng ghi chú dùng fputs("Mua sua",soTay) để lưu việc cần làm vào tệp soTay.
+9-164 Trình xem ảnh dùng fopen("bien.jpg","rb") để đọc ảnh biển có sẵn.

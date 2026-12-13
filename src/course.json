@@ -1,0 +1,131 @@
+{
+  "F": [
+    "Review1-Buo--i 1.1 Gio--i thie--u-Gu--i.pdf",
+    "Review1-Buo--i 1.2 Vo-ng la--p-Gu--i.pdf",
+    "Review1-Buo--i 1.3 Ha-m - Con tro--Gu--i.pdf",
+    "Review2-Buổi 2.1 Mảng-Gửi.pdf",
+    "Review2-Buổi 2.2 Chuỗi-Gửi.pdf",
+    "Review2-Buổi 2.3 Tìm kiếm và sắp xếp - Gửi.pdf",
+    "Review3-Buo--i 3.1 FileStruct-Gui_1.pdf",
+    "Review3-Buo--i 3.2 Final-Gui.pdf",
+    "[studocu.com] - ÔN TẬP CUỐI KÌ PHƯƠNG PHÁP LẬP TRÌNH (C Programming).pdf",
+    "[studocu.com] - ÔN TẬP PPLT - Trắc nghiệm ôn ngôn ngữ lập trình C.pdf"
+  ],
+  "D": "on-tap-ck-pplt (1).docx",
+  "topics": [
+    [
+      "Khái niệm cơ bản, tổng quan về C",
+      "Trung bình"
+    ],
+    [
+      "Hàm và thiết kế từ trên xuống",
+      "Trung bình"
+    ],
+    [
+      "Cấu trúc điều khiển và vòng lặp",
+      "Cao"
+    ],
+    [
+      "Con trỏ và mảng một chiều",
+      "Cao"
+    ],
+    [
+      "Mảng nhiều chiều",
+      "Thấp"
+    ],
+    [
+      "Tập tin",
+      "Thấp"
+    ],
+    [
+      "Ký tự và chuỗi",
+      "Trung bình"
+    ],
+    [
+      "Đệ quy",
+      "Thấp"
+    ],
+    [
+      "Tìm kiếm và sắp xếp",
+      "Trung bình"
+    ],
+    [
+      "Kiểu dữ liệu do người dùng định nghĩa (struct)",
+      "Thấp"
+    ]
+  ],
+  "outline": [
+    "TRƯỜNG ĐẠI HỌC TÔN ĐỨC THẮNG – KHOA CÔNG NGHỆ THÔNG TIN",
+    "Môn: Phương pháp lập trình (501042)",
+    "NỘI DUNG ÔN TẬP THI CUỐI KỲ",
+    "1. Thông tin chung",
+    "Hình thức: trắc nghiệm, chiếm 50% điểm tổng kết môn học.",
+    "Ngôn ngữ: C chuẩn. Các câu hỏi về cú pháp, đọc hiểu đoạn code và chọn kết quả đều dựa trên C, không phải C++.",
+    "Dạng câu hỏi: có ba mức. Câu dễ hỏi khái niệm và cú pháp. Câu trung bình yêu cầu hiểu cách lệnh chạy. Câu khó cho một đoạn code ngắn và hỏi kết quả, hoặc so sánh hai cách viết.",
+    "Phạm vi: các chương trong bảng dưới. Mục “Trọng tâm” cho biết chương nào có nhiều câu hơn để các em phân bổ thời gian ôn.",
+    "2. Nội dung cần nắm theo từng chủ đề",
+    "2.1. Khái niệm cơ bản, tổng quan về C",
+    "Chú thích một dòng và nhiều dòng; quy tắc đặt tên biến hợp lệ (không trùng từ khoá, không bắt đầu bằng số).",
+    "Các kiểu dữ liệu có sẵn (char, short, int, long, float, double), kích thước và phạm vi giá trị, phân biệt signed và unsigned. Lưu ý C không có kiểu string có sẵn.",
+    "Định dạng trong printf/scanf: %d, %ld, %f, %.nf, %c, %s và ký tự xuống dòng \\n.",
+    "Chia nguyên và chia thực; chuyện gì xảy ra khi gán số thực cho biến nguyên hoặc ngược lại.",
+    "Biểu thức quan hệ và logic cho kết quả 0 hoặc 1; cách viết hằng số hệ 8 (số 0 đứng đầu) và hệ 16 (0x).",
+    "2.2. Hàm và thiết kế từ trên xuống",
+    "Phân biệt khai báo hàm (prototype), định nghĩa hàm và lời gọi hàm.",
+    "Kiểu trả về void, lệnh return; gọi hàm với số tham số không khớp thì trình biên dịch xử lý ra sao.",
+    "Truyền theo giá trị và truyền địa chỉ (qua con trỏ): khi nào giá trị biến bên ngoài bị thay đổi.",
+    "Trả mảng từ hàm thông qua con trỏ; khai báo f(void) và f() trong C.",
+    "Con trỏ hàm là gì, dùng để làm gì.",
+    "2.3. Cấu trúc điều khiển và vòng lặp",
+    "Ba vòng lặp for, while, do…while: điều kiện kiểm tra trước hay sau, vòng nào chạy ít nhất một lần.",
+    "Đếm số lần lặp của một vòng for với bước nhảy khác 1.",
+    "break và continue, kể cả khi nằm trong vòng lặp lồng nhau (break chỉ thoát vòng chứa nó).",
+    "switch…case: giá trị sau case phải là hằng, vai trò của break, hiện tượng chạy “lọt” sang case sau.",
+    "Đọc một đoạn code có vòng lặp và xác định kết quả in ra hoặc giá trị biến sau khi chạy. Đây là dạng câu khó hay gặp, các em nên tự dò tay từng bước.",
+    "2.4. Con trỏ và mảng một chiều",
+    "Khai báo, khởi tạo mảng; giá trị các phần tử không được khởi tạo khi danh sách khởi tạo ngắn hơn kích thước mảng.",
+    "Toán tử & và *; khai báo con trỏ; kích thước con trỏ trên hệ 64-bit.",
+    "Quan hệ mảng và con trỏ: tên mảng là địa chỉ phần tử đầu, số học con trỏ (arr + k, *arr + 1 khác *(arr + 1)).",
+    "Tính địa chỉ phần tử thứ k khi biết địa chỉ phần tử đầu và kích thước kiểu (tính ở hệ 16).",
+    "Truyền mảng vào hàm thực chất là truyền gì; vì sao không so sánh hai mảng bằng ==.",
+    "Cấp phát động với malloc (dùng sizeof cho đúng số byte) và giải phóng bằng free.",
+    "2.5. Mảng nhiều chiều",
+    "Khai báo, khởi tạo, truy cập phần tử mảng 2 chiều và 3 chiều.",
+    "Tính tổng số byte của một mảng nhiều chiều.",
+    "Truyền mảng 2 chiều vào hàm (phải ghi rõ số cột).",
+    "Phân biệt int a[2][4], int *a[2] và int (*p)[5].",
+    "2.6. Tập tin",
+    "Mở và đóng tập tin bằng fopen/fclose; các chế độ mở r, w, a và thêm b cho tập tin nhị phân.",
+    "Kiểm tra mở tập tin thành công (fopen trả về NULL khi thất bại).",
+    "Đọc/ghi: fprintf, fscanf, fgets, fread, fwrite; các hàm này thuộc thư viện nào.",
+    "EOF, hàm feof; di chuyển vị trí đọc bằng fseek.",
+    "So sánh tập tin văn bản và tập tin nhị phân (cách lưu một số nguyên, kích thước tập tin).",
+    "2.7. Ký tự và chuỗi",
+    "Kiểu char, bảng mã ASCII (nhớ mã của '0', 'A', 'a').",
+    "Thư viện ctype.h: isalpha, isdigit, isalnum, islower, toupper, tolower… Phân biệt hàm kiểm tra (is…) và hàm chuyển đổi (to…).",
+    "Chuỗi là mảng ký tự kết thúc bằng '\\0'; các cách khai báo và khởi tạo chuỗi đúng.",
+    "Thư viện string.h: strlen, strcmp (giá trị trả về), strcpy, strcat, strchr, strstr.",
+    "Nhập chuỗi: vì sao nên dùng fgets thay cho gets; cấp phát động cho chuỗi.",
+    "2.8. Đệ quy",
+    "Hai thành phần của hàm đệ quy: trường hợp cơ sở (điểm dừng) và bước đệ quy.",
+    "Chuyện gì xảy ra khi thiếu điểm dừng (tràn bộ nhớ stack).",
+    "Ưu, nhược điểm của đệ quy so với vòng lặp; bài toán nào nên và không nên giải bằng đệ quy.",
+    "2.9. Tìm kiếm và sắp xếp",
+    "Tìm kiếm tuần tự: cách hoạt động, số lần so sánh, độ phức tạp.",
+    "Tìm kiếm nhị phân: điều kiện mảng phải có thứ tự, cách chọn phần tử giữa, trường hợp tốt nhất và xấu nhất.",
+    "Sắp xếp chọn (selection sort) và sắp xếp nổi bọt (bubble sort): nhận ra thuật toán khi nhìn code, vai trò của vòng lặp trong.",
+    "Độ phức tạp O(1), O(log n), O(n), O(n²) của các thuật toán trên.",
+    "2.10. Kiểu dữ liệu do người dùng định nghĩa",
+    "Khai báo struct, typedef; khai báo và khởi tạo biến cấu trúc.",
+    "Truy cập thành phần bằng dấu chấm (.) và qua con trỏ bằng mũi tên (->).",
+    "Gán hai biến cấu trúc cho nhau được, nhưng so sánh thì phải tự viết hàm.",
+    "Kích thước của một struct (tổng kích thước các thành phần, lưu ý trình biên dịch có thể chèn thêm byte đệm).",
+    "Mảng các struct, truyền struct vào hàm và trả struct từ hàm.",
+    "3. Gợi ý cách ôn",
+    "Ôn lại slide bài giảng và các bài thực hành theo từng chương trong bảng trên, ưu tiên các chương có trọng tâm cao.",
+    "Với câu hỏi đọc code, hãy tự dò tay trên giấy trước, sau đó gõ vào máy chạy thử để kiểm tra. Trong phòng thi không có máy, nên kỹ năng dò tay rất quan trọng.",
+    "Chú ý các lỗi hay gặp: chia nguyên, nhầm = với ==, quên break trong switch, chỉ số mảng vượt giới hạn, quên '\\0' ở cuối chuỗi, nhầm . với ->.",
+    "Khi làm bài, đọc kỹ câu hỏi có chữ “ĐÚNG” hay “SAI”/“KHÔNG”.",
+    "Chúc các em ôn tập tốt!"
+  ]
+}

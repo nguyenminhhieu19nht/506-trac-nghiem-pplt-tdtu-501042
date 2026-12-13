@@ -1,0 +1,81 @@
+9-165 Mở sổ thu chi bằng "a+", đọc đến EOF rồi ghi thêm tiền chợ vào cuối sổ.
+9-166 Trên DOS, tiệm ảnh dùng filelength để xem ảnh đang mở có vừa đĩa mềm không.
+9-167 Máy đo mưa mở tệp bằng "ab" để nối thêm mẫu nhị phân lúc 8 giờ.
+9-168 Tệp tải dở có 20 byte rác ở cuối, dùng chsize để rút từ 520 xuống 500 byte.
+9-169 Đọc danh sách lớp, gặp xuống dòng thì đếm tiếp, gặp EOF thì kiểm tra lỗi đọc.
+9-170 Mở sơ đồ ghế bằng "r+", dùng fseek đến ô B3 rồi đánh dấu X để giữ chỗ.
+9-171 Mở tệp kết quả với O_WRONLY | O_TRUNC để bắt đầu lượt thi mới từ tệp rỗng.
+9-172 Khi p trỏ tới vé tàu, (*p).toa cho biết hành khách lên toa nào.
+9-173 Hàm cần địa chỉ một kiện hàng thì đưa &kien[2], đừng đưa riêng địa chỉ ô cân nặng.
+9-174 Với struct Ngay di, ve, chuyến đi trong ngày chỉ cần gán ve = di.
+9-175 Phiếu hẹn có tên và ngày khám có thể khởi tạo bằng {"An", {5, 8, 2026}}.
+9-176 Sao lưu đội hình 11 cầu thủ bằng cách gán duBi[i] = chinh[i] cho từng vị trí.
+9-177 Nhập "7 2.5" vào phiếu cân để ghi mã sọt 7 và khối lượng 2,5 kg.
+9-178 Trong chuỗi toa tàu, struct Toa cần trỏ tới struct Toa tiếp theo, viết nhầm ToA là khác kiểu.
+9-179 Đổi chỗ hai ảnh trong album bằng cách đổi hai con trỏ, khỏi chép hàng triệu điểm ảnh.
+9-180 Nếu p trỏ vào đầu mã vé "SGN7", *(p+3) lấy được ký tự '7'.
+9-181 Một điểm trên bản đồ có thể lưu cả kinh độ và vĩ độ bằng hai trường double.
+9-182 Khi p trỏ tới phòng khách sạn, lễ tân xem giá qua p->gia.
+9-183 Khi p trỏ tới đội chủ nhà, p->banThang++ nâng tỉ số từ 1–0 lên 2–0.
+9-184 Sau khi đặt bí danh KetQua, có thể viết KetQua lan1 = {7, 8, 9} để lưu điểm thi.
+9-185 Phiếu thi dùng char ten[40] trước ba ô điểm để lưu được cả tên Lan và điểm 8,5.
+9-186 Nếu p = &nhietDo, khi nhiệt độ tăng từ 25 lên 27 thì đọc *p được 27.
+9-187 Muốn tạo biến struct Ve v, cần định nghĩa các trường ngay trong struct Ve { int ghe; }.
+9-188 Một hồ sơ thú cưng gộp tên Mít, tuổi 3 và cân nặng 4,2 kg.
+9-189 Nếu p = &donHang, in (void *)p và (void *)&donHang để đối chiếu cùng địa chỉ.
+9-190 Mã kiện "AB123" cần 6 ô char vì còn phải dành một ô cho ký tự kết thúc.
+9-191 Bảng điểm ba hiệp khởi tạo bằng {2, 1} thì hiệp cuối hiện 0.0 với %.1f.
+9-192 Trong mảng ghế rạp, &ghe[3] - &ghe[8] bằng −5 vì ghế đầu nằm trước ghế sau 5 chỗ.
+9-193 Lưu hai mốc giờ bằng struct { int gio, phut; } den, di hoặc đặt tên kiểu là struct Gio.
+9-194 Đặt bí danh SanPham cho struct MatHang để khai báo gọn SanPham ao, quan.
+9-195 Gói lịch dùng 5 bit cho ngày nhưng quên ghi :4 sau thang thì tháng chiếm cả unsigned int.
+9-196 Trên máy có unsigned int 32 bit, trường unsigned ma:20 đủ lưu mã hàng 900000.
+9-197 Mỗi bài hát trong danh sách phát có một con trỏ tới bài hát kế tiếp.
+9-198 Để lưu số ngày nghỉ từ 0 đến 31 trên nhiều máy, chọn unsigned int nghi:5 thay cho long int.
+9-199 Ba ảnh nằm ở ba vùng nhớ khác nhau vẫn nối được thành album theo thứ tự chụp.
+9-200 Ô giảm giá dùng union để lưu 15% hoặc 30000 đồng tùy loại mã.
+9-201 Máy chấm công lưu 100 bản ghi kiểu union Luot, cần 100 * sizeof(union Luot) byte.
+9-202 Tuyến xe có bốn trạm A, B, C, D. Từ A đi hai liên kết để sửa tên trạm C.
+9-203 Bỏ bài B khỏi danh sách A → B → C bằng cách cho A phát tiếp sang C.
+9-204 Bếp nhận phiếu gọi món ở cuối hàng và lấy phiếu đầu hàng để nấu.
+9-205 Lịch trình Hà Nội → Huế có thể chèn thêm điểm dừng Vinh ở giữa.
+9-206 Hủy lịch khám lúc 9 giờ vẫn giữ được hai lịch 8 giờ và 10 giờ hai bên.
+9-207 Quầy vé dùng malloc cấp mảng hồ sơ khách rồi dùng realloc mở rộng mảng khi đoàn thêm người.
+9-208 Ghim tin mới lên đầu bảng bằng cách cho nó trỏ tới tin đầu cũ rồi cập nhật đầu bảng.
+9-209 Khi khách đầu hàng đã nhận vé, người kế tiếp trở thành khách đầu hàng.
+9-210 Với 100 điểm số, danh sách đơn cần thêm 100 con trỏ so với mảng vừa đủ 100 ô.
+9-211 Bản ghi gồm mã loại 1 byte và giá 4 byte có thể chiếm 8 byte vì có đệm.
+9-212 Nếu p = &sach, sửa chữ đầu qua p->ten[0] thì sach.ten[0] cũng đổi.
+9-213 Quầy giao hàng gọi tinhPhi(kien.canNang) khi chỉ cần biết số kilôgam.
+9-214 Muốn xem hạn dùng của hộp sữa thứ tư, đọc hop[3].hanDung.
+9-215 Album dùng prev và next để lật ảnh hai chiều dù các nút nằm xa nhau trong bộ nhớ.
+9-216 Chèn mã sách 45 vào cây có gốc 50 và con trái 30 thì tìm chỗ bên phải 30.
+9-217 Ở bài cuối danh sách phát, next bằng NULL nên ứng dụng tắt nút Tiếp.
+9-218 Xóa mã 50 có hai con 30 và 70 đều là lá, có thể đưa 70 lên và giữ 30 bên trái.
+9-219 Máy in nhận báo cáo trước hóa đơn nên in báo cáo trước nếu cả hai cùng ưu tiên.
+9-220 Giỏ hàng vừa xóa món cuối có head bằng NULL nên hiện “Giỏ trống”.
+9-221 Với cây mã hàng 10 → phải 20 → phải 30, phải thấy nút 20 rồi mới kiểm tra nhánh tới 30.
+9-222 Gõ A rồi B trong hai lượt riêng, bấm Hoàn tác một lần sẽ xóa B trước.
+9-223 Cây hỏi đáp có hai nhánh Có và Không ở mỗi câu hỏi, dù có đáp án đến sớm hơn.
+9-224 Thêm lựa chọn bên phải câu hỏi số 3 khi câu đó tồn tại và nhánh phải còn trống.
+9-225 Cân điện tử có float kg = 2.5f và float *p = &kg thì in cân nặng bằng printf("%.1f", *p).
+9-226 Biểu tượng 16×16 dùng 2 bit mỗi điểm chỉ chọn được tối đa 4 màu cùng lúc.
+9-227 Ảnh dùng bảng 256 màu có thể ghi chỉ số màu 255 bằng tám bit 11111111.
+9-228 Vẽ mặt đồng hồ chỉ có vạch bằng BGI cần graphics.h nhưng không cần nạp phông .CHR.
+9-229 Chương trình xem bản đồ mở chế độ đồ họa, vẽ đường phố rồi đóng khi người dùng thoát.
+9-230 Từ góc trên trái, đặt logo tại (20,10) để cách mép trái 20 và mép trên 10 điểm ảnh.
+9-231 Đèn RGB bật hết đỏ và lam, tắt lục sẽ cho màu hồng cánh sen.
+9-232 Công cụ hút màu gọi getpixel(40,60) để lấy màu áo tại chỗ người dùng bấm.
+9-233 Khung bản đồ bắt đầu ở (100,50) thì chấm tại (5,4) trong khung nằm ở (105,54) trên màn hình.
+9-234 Dùng outtext để ghi tên trạm ngay chỗ bút vẽ và outtextxy để đặt tiêu đề tại (20,10).
+9-235 Trên máy DOS, đặt trình điều khiển là DETECT để initgraph tự nhận card và chọn chế độ phù hợp.
+9-236 Bút đang ở (30,20), gọi linerel(10,5) sẽ vẽ đến (40,25).
+9-237 Trên bản đồ sao, putpixel(80,40,WHITE) tạo một ngôi sao trắng nhỏ.
+9-238 Khi người xem nhấn Esc để rời bản đồ, chương trình gọi closegraph().
+9-239 Sau khi xem biểu đồ, closegraph() trả bộ nhớ đồ họa và đưa máy về màn hình chữ ban đầu.
+9-240 Thanh pin dùng rectangle vẽ vỏ và bar tô phần pin còn lại.
+9-241 Khi chọn chế độ 640×480 với 16 màu, họa sĩ cần xem bảng màu có sắc xanh mong muốn không.
+9-242 Gọi setcolor(RED) trước khi kẻ đường báo động đỏ trên biểu đồ nhiệt độ.
+9-243 Bật cắt nét để đường chạy trên bản đồ không lấn sang bảng thành tích bên cạnh.
+9-244 Vẽ kín viền lá màu đen, chọn màu tô xanh rồi gọi floodfill từ một điểm trong lá với biên BLACK.
+9-245 Dùng settextstyle(DEFAULT_FONT, VERT_DIR, 2) để viết nhãn dọc cỡ lớn bên trục tung.
