@@ -35,3 +35,30 @@
 #pip .walk .code{min-height:0;max-height:100px}
 #pip #stepRange{width:100%;appearance:auto;accent-color:var(--blue);height:25px;cursor:pointer}
 @container (max-width:390px){#pip #density{width:100%}#pip .labTabs button{padding-inline:4px;font-size:12px}#pip .lab .button{padding-inline:10px}}
+.guideSteps,.tracePanel{container-type:inline-size;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.guideSteps{border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.guideSteps>summary{background:var(--tint);color:var(--blue);font-weight:650;padding:13px 15px;cursor:pointer}
+.guideBody,.tracePanel{display:grid;grid-template-columns:minmax(0,1fr);gap:9px;font-size:14px}
+.guideBody{padding:12px}
+.traceTip,.traceEnd{padding:10px 12px;background:var(--tint);border-radius:10px;white-space:pre-wrap}
+.traceEnd{background:var(--good);color:var(--yes)}
+.traceGrid{overflow:auto;max-height:65vh;border:1px solid var(--line);border-radius:10px;min-width:0}
+#pip .traceGrid{max-height:none;overflow:visible}
+.traceGrid table{border-collapse:separate;border-spacing:0;text-align:left;table-layout:fixed;width:100%;font-size:14px;line-height:1.45}
+.traceGrid caption{text-align:left;color:var(--muted);padding:8px 10px}
+.traceGrid th,.traceGrid td{padding:9px 8px;white-space:pre-wrap;vertical-align:top;border-top:1px solid var(--line)}
+.traceGrid th{position:sticky;top:0;background:var(--bg);color:var(--ink)}
+.traceGrid th:first-child{width:20%}
+.traceGrid td:first-child{font-weight:600;color:var(--blue)}
+.traceGrid .printed{background:var(--good);color:var(--yes)}
+.traceGrid .jumped{background:var(--light);color:var(--hot)}
+.traceGrid .failed{background:var(--bg)}
+.traceGrid .link{white-space:pre-wrap;text-align:left}
+@container (max-width:530px){
+ .traceGrid table,.traceGrid tbody,.traceGrid tr,.traceGrid caption{display:block;width:100%}
+ .traceGrid thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+ .traceGrid tr{padding:7px 10px;border-top:1px solid var(--line)}
+ .traceGrid td{display:grid;grid-template-columns:32% minmax(0,1fr);gap:8px;padding:3px 0;border:none}
+ .traceGrid td:before{content:attr(data-title);font-size:12px;color:var(--muted);font-weight:500}
+}
+@container (max-width:310px){#pip #labTabs{display:grid;grid-template-columns:1fr 1fr}}

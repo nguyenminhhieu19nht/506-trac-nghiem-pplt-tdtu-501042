@@ -126,7 +126,7 @@ def overview(data):
         rows.append(f'<tr><td><b>2.{i} &nbsp; {esc(title)}</b></td>'
                     f'<td><span class="tag l{levels.index(weight)}">{esc(weight)}</span></td>'
                     f'<td>{skill}<span class="refs">{links}</span></td></tr>')
-    intro = heading('C chuẩn &nbsp; / &nbsp; Thi cuối kỳ', '506 câu trắc nghiệm có lời giải',
+    intro = heading('C chuẩn &nbsp; / &nbsp; Thi cuối kỳ', f'{len(qs)} câu trắc nghiệm có lời giải',
                     f'Thi trắc nghiệm chiếm 50% điểm môn học. Theo đề cương <b>{esc(data["D"])}</b>, '
                     'hãy ưu tiên cấu trúc điều khiển, vòng lặp, con trỏ và mảng một chiều.')
     tiles = stats((name, counts[i]) for i, name in enumerate(levels))
@@ -159,6 +159,7 @@ def sources(data):
     <h2>Số câu theo nguồn</h2><p class="small muted" style="margin-bottom:2mm">{legend}</p>
     <table class="sources"><tr><th>Nguồn · Nhấn tên để mở nhóm câu</th><th>M0</th><th>M1</th><th>M2</th><th>M3</th><th>M4</th><th>Tổng</th></tr>{''.join(rows)}</table>
     <h2>Cách đọc lời giải</h2><div class="intro">{LEGEND} Nhãn <b>Thêm lựa chọn</b> chỉ câu được bổ sung phương án để tự luyện.
+    PDF 02 có 257 câu trùng các nguồn 0–7. Bốn bài dùng dãy sáu số được ghi riêng ở nguồn 11.
     Xem <b>DoiChieu.pdf</b> để kiểm tra {n} câu có khác biệt, thiếu điều kiện hoặc còn mơ hồ.</div></section>'''
 
 
@@ -175,7 +176,7 @@ def question(q, data, review=False):
         origin += ' · Thêm lựa chọn'
     flag = f'<span class="tag l4">{esc(q["diff"])}</span>' if q.get('diff') else ''
     text = q['t']
-    match = CODE.search(text)
+    match = re.search(r'(?m)^// Đoạn', text) if q['id']=='10-23' else CODE.search(text)
     start = match.start() if match else len(text)
     stem = f'<div class="stem keep">{esc(text[:start].rstrip())}</div>' if start else ''
     if match:
@@ -187,7 +188,7 @@ def question(q, data, review=False):
                       for i, s in enumerate(q['o']))
     accepted = ', '.join(q['a'])
     if review:
-        source = ', '.join(q.get('k') or '') or 'Không ghi'
+        source = esc(q.get('sourceText') or ', '.join(q.get('k') or '') or 'Không ghi')
         if q.get('orig'):
             source += f' (ảnh ghi {esc(q["orig"])})'
         elif q.get('method'):
@@ -318,8 +319,8 @@ def render(page, title, body):
 
 def main():
     data = json.loads((SRC / 'ready.json').read_text(encoding='utf-8-sig'))
-    if len(data['Q']) != 506:
-        raise ValueError('ready.json phải có đủ 506 câu.')
+    if not data['Q']:
+        raise ValueError('ready.json chưa có câu hỏi.')
     OUTPUT.mkdir(exist_ok=True)
     with sync_playwright() as pw:
         browser = pw.chromium.launch(channel='chrome', headless=True)
@@ -327,7 +328,7 @@ def main():
             page = browser.new_page()
             page.emulate_media(media='print')
             for filename, title, build in [
-                ('BaoCao-506.pdf', 'Báo cáo 506 câu', report),
+                ('BaoCao-506.pdf', f'Báo cáo {len(data["Q"])} câu', report),
                 ('DoiChieu.pdf', 'Đối chiếu đáp án', review),
                 ('OnNhanh.pdf', 'Ôn nhanh cuối kỳ', quick),
             ]:

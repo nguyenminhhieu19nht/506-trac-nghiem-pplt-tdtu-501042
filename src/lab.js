@@ -5,7 +5,7 @@ function lab(){
  if(worker)stopRun();lesson=null;labTab=0;stepIndex=0;
  $('#pip .lab').innerHTML=`<div class="between"><small>${esc(labFrom)}</small><button class="link tiny" style="white-space:nowrap" onclick="sample()">Nạp ví dụ</button></div>
  <div class="teachOptions"><label class="explainSwitch"><input type="checkbox" id="explain" ${data.explain?'checked':''} onchange="toggleNotes(this.checked)">Giải thích</label><div id="density" class="labTabs">${levels.map((name,i)=>`<button onclick="density(${i+1})">${name}</button>`).join('')}</div></div>
- <div class="labTabs" id="labTabs"><button onclick="viewLab(0)">Soạn mã</button><button onclick="viewLab(1)">Chú thích</button><button onclick="viewLab(2)">Từng bước</button></div>
+ <div class="labTabs" id="labTabs"><button onclick="viewLab(0)">Soạn mã</button><button onclick="viewLab(1)">Chú thích</button><button onclick="viewLab(2)">Từng bước</button><button onclick="viewLab(3)">Chạy tay</button></div>
  <div id="codeEdit"><textarea class="mono" id="editor" aria-label="Mã C" spellcheck="false" autocapitalize="off" autocorrect="off" oninput="labCode=this.value;invalidateLab()">${esc(labCode)}</textarea><label for="stdin"><small>Dữ liệu vào · scanf, fgets, getchar</small></label><textarea spellcheck="false" class="mono" id="stdin" placeholder="Ví dụ 5 10" oninput="labIn=this.value;invalidateLab()">${esc(labIn)}</textarea></div>
  <div class="between"><b>Kết quả</b><small id="exitStatus"></small><button id="run" class="button button-fill" onclick="runC()">${icon('play_fill')} Chạy mã</button></div><pre id="stdout" class="code" role="status">Nhấn Chạy mã hoặc Ctrl + Enter.</pre>
  <div id="analysisPanel"></div><details class="small"><summary>Hướng dẫn · XCC / WebAssembly</summary>Kéo tiêu đề để di chuyển, kéo góc dưới bên phải để đổi kích thước. Chạy thử từ đề có thể thêm main, stdio.h và đổi nháy cong. Chương trình dùng tệp ảo, tự dừng sau 5 giây. Một số thư viện cũ như conio.h không có trên WebAssembly.<br>Chú thích giải thích cú pháp cả ở nhánh không chạy. Các bước được ghi từ bản sao có lệnh theo dõi. Trang chỉ hiện các bước khi đầu ra và mã thoát trùng bản gốc. Có thể thiếu bước với macro, biểu thức phức tạp, biến con trỏ hoặc thao tác mảng. Kết quả quan sát không chứng minh mã đúng chuẩn C.</details>`;
@@ -18,7 +18,7 @@ function updateControls(){
  const on=data.explain;
  $('#density').hidden=!on;$('#labTabs').hidden=!on||!lesson?.notes;
  $('#density').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i+1===data.density));
- $('#labTabs').querySelectorAll('button').forEach((b,i)=>{b.setAttribute('aria-pressed',i===labTab);b.disabled=i===2&&!lesson?.steps?.length});
+ $('#labTabs').querySelectorAll('button').forEach((b,i)=>{b.setAttribute('aria-pressed',i===labTab);b.disabled=i>=2&&!lesson?.steps?.length});
 }
 const trimNote=(s,n=96)=>s.length>n?s.slice(0,n)+'…':s;
 function describe(s){
@@ -28,10 +28,10 @@ function describe(s){
  case 'param':return `Tham số ${label} nhận ${value}.`;
  case 'init':return `Khởi tạo ${label} = ${value}.`;
  case 'input':return `scanf đã đọc ${value} vào ${label}.`;
- case 'test':return `${label} kiểm tra ${s.expr} → ${value?'đúng':'sai'}. `+(label==='if'?(value?'Vào nhánh if.':'Bỏ qua nhánh if.'):(value?'Chạy thân vòng lặp.':'Thoát vòng lặp.'));
+ case 'test':return `${label} kiểm tra ${s.expr} → ${comparison(s)}. ${change(s)} ${testAction(s)}`;
  case 'update':return `Cập nhật ${label} thành ${value} rồi kiểm tra lại điều kiện.`;
  case 'write':return s.old===undefined?`${label} nhận giá trị ${value}.`:`${label} thay đổi từ ${s.old} thành ${value}.`;
- case 'jump':return ({continue:'Bỏ phần còn lại của lượt hiện tại.',break:'Thoát vòng lặp hoặc switch gần nhất.',goto:'Chuyển đến nhãn đích.'})[label];
+ case 'jump':return jumpAction(s);
  case 'return':return label==='main'?`main kết thúc với mã ${value}. Mã này không được in ra.`:`Hàm ${label} trả ${value} về nơi gọi.`;
  case 'leave':return `Gặp return trong ${label}.`;
  case 'print':return s.printed?`Đầu ra ghi thêm ${JSON.stringify(trimNote(s.printed,220))}.`:'Không ghi thêm ký tự nào.';
@@ -75,6 +75,7 @@ function viewLab(n){
   let msg=lesson.warning?`<div class="runtimeNote hot">${esc(lesson.warning)}</div>`:'';
   if(labTab===1){panel.innerHTML=msg+explainResult()+`<div class="between"><b>Mã có chú thích</b><button class="link tiny" onclick="viewLab(0)">Sửa mã</button></div><small>Chọn số dòng để sửa. Giá trị màu xanh lấy từ lần chạy theo dõi.</small>`+renderAnnotated()}
   else if(labTab===2)panel.innerHTML=renderStep();
+  else if(labTab===3)panel.innerHTML=traceTable(lesson,true);
   else panel.innerHTML=msg;
  }
  $('#pip .lab').scrollTop=0;

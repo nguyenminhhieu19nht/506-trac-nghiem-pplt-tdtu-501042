@@ -40,12 +40,20 @@ self.onmessage=async ({data:{zip,code,input,explain}})=>{
  postMessage({original});
  let warning='';
  try{
-  const probe=instrument(code),steps=[];let count=0,offset=0;const previous=new Map();
+   const probe=instrument(code),steps=[];let count=0,offset=0;const previous=new Map(),after=new Map(),operand=new Map();
   const trace=await execute(files,probe.code,input,(id,value,output)=>{
    const s=probe.sites[id];if(!s)throw Error('event');
-   if(s.kind==='before'){previous.set(s.label,value);return}
+    if(s.kind==='before'){previous.set(s.label,value);return}
+    if(s.kind==='after'){after.set(s.label,value);return}
+    if(s.kind==='operand'){operand.set(s.label,value);return}
    ++count;
-   if(count<=800){const step={...s,value};if(s.kind==='print'){step.printed=output.slice(offset);offset=output.length}if(s.previous!==undefined){step.old=previous.get(s.previous);previous.delete(s.previous)}steps.push(step)}
+    if(count<=800){
+     const step={...s,value};
+     if(s.kind==='print'){step.printed=output.slice(offset);offset=output.length}
+     if(s.previous!==undefined){step.old=previous.get(s.previous);previous.delete(s.previous)}
+     if(s.variable)Object.assign(step,{old:previous.get(id),after:after.get(id),rhs:operand.get(id)});
+     steps.push(step)
+    }
   });
   if(trace.error||!count)warning='Không ghi được các bước với cấu trúc này. Bạn vẫn có thể xem chú thích từng dòng.';
   else if(trace.out!==original.out||trace.status!==original.status)warning='Lần chạy có theo dõi cho kết quả khác lần chạy gốc. Đã ẩn các bước để tránh giải thích sai. Hãy kiểm tra việc dùng địa chỉ, dữ liệu chưa khởi tạo và thứ tự tăng biến.';

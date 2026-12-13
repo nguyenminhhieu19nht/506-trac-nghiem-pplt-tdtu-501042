@@ -7,7 +7,8 @@ export function instrument(code){
   const line=at=>{let lo=0,hi=starts.length;while(lo+1<hi){let mid=(lo+hi)>>1;if(starts[mid]<=at)lo=mid;else hi=mid}return lo+1};
   const source=n=>code.slice(n.from,n.to),kids=n=>{let out=[];for(let c=n.firstChild;c;c=c.nextSibling)if(!/Comment/.test(c.name))out.push(c);return out};
   const insert=(at,value)=>edits.push([at,at,value]);
-  const site=(n,kind,label,expr=source(n))=>sites.push({line:line(n.from),end:line(n.to-1),kind,label,expr:expr.trim().slice(0,210)})-1;
+  const loops=[];
+  const site=(n,kind,label,expr=source(n))=>sites.push({line:line(n.from),end:line(n.to-1),kind,label,expr:expr.trim().slice(0,210),loops:[...loops]})-1;
   const log=(id,val='0')=>`__pplt_event(${id}, (double)(${val}))`;
   const marker=(n,kind,label,expr)=>log(site(n,kind,label,expr))+';';
   const scopes=[];
@@ -53,6 +54,21 @@ export function instrument(code){
   function scans(n){if(n.name==='CallExpression'&&source(n.firstChild)==='scanf')observeScan(n);else for(const c of kids(n))scans(c)}
   function condition(n,label){
     const id=site(n,'test',label);
+    // Only observe an unconditional, known scalar operand. The comma operator
+    // sequences both snapshots around ONE evaluation, even for a false test.
+    const match=source(n).trim().match(/^(?:(\+\+|--)\s*)?([a-zA-Z_]\w*)\s*(\+\+|--)?\s*((?:%\s*\d+\s*)?(?:<=|>=|==|!=|<|>)\s*(?:-?\d+|[a-zA-Z_]\w*))?$/);
+    if(match&&lookup(match[2])&&!(match[1]&&match[3])){
+      const [,pre,v,post,tail]=match;
+      const rhs=tail?.match(/[a-zA-Z_]\w*$/)?.[0];
+      const other=rhs&&lookup(rhs)&&rhs!==v?rhs:null;
+      const before=log(site(n,'before',id),v);
+      const second=other?log(site(n,'operand',id),other)+',':'';
+      const after=site(n,'after',id);
+      Object.assign(sites[id],{variable:v,pre,post,tail,other});
+      insert(n.from,`(${before},${second}__pplt_bool=!!(`);
+      insert(n.to,`),${log(after,v)},__pplt_test(${id},__pplt_bool))`);
+      return;
+    }
     insert(n.from,`__pplt_test(${id}, !!(`);scans(n);insert(n.to,'))');
   }
   function walk(n,fn,wrapped=false){
@@ -82,17 +98,21 @@ export function instrument(code){
         insert(n.from,'{'+source(init)+(init.name==='Declaration'?'':';')+initEvents.join(';')+';');
         edits.push([init.from,init.to,init.name==='Declaration'?';':'']);
       }
+      loops.push({id:n.from,type:'for'});
       if(test)condition(test,'for');else insert(right,`__pplt_test(${site({from:left,to:right},'test','for','1')},1)`);
       if(update){let w=watch(update,'update');insert(update.to,','+(w||log(site(update,'step','Cập nhật for'))))}
-      walk(body,fn,true);if(init)insert(n.to,'}');scopes.pop();return;
+      walk(body,fn,true);loops.pop();if(init)insert(n.to,'}');scopes.pop();return;
     }
     if(['WhileStatement','IfStatement','DoStatement'].includes(type)){
       const clause=parts.find(c=>c.name==='ConditionClause'||c.name==='ParenthesizedExpression');if(!clause)throw Error('condition');
+      if(type!=='IfStatement')loops.push({id:n.from,type:type==='DoStatement'?'do':'while'});
       const expr={from:clause.from+1,to:clause.to-1,firstChild:clause.firstChild};condition(expr,type==='IfStatement'?'if':type==='DoStatement'?'do…while':'while');
-      for(const c of parts)if(c.name.endsWith('Statement'))walk(c,fn,true);return;
+      for(const c of parts)if(c.name.endsWith('Statement'))walk(c,fn,true);
+      if(type!=='IfStatement')loops.pop();return;
     }
     if(type==='SwitchStatement'){
-      insert(n.from,'{'+marker(n,'step','Xét switch',source(parts[1])));walk(parts.at(-1),fn);insert(n.to,'}');return;
+      loops.push({id:n.from,type:'switch'});
+      insert(n.from,'{'+marker(n,'step','Xét switch',source(parts[1])));walk(parts.at(-1),fn);insert(n.to,'}');loops.pop();return;
     }
     if(type==='CaseStatement'||type==='LabeledStatement'){
       const colon=source(n).indexOf(':');if(colon<0)return;
@@ -129,6 +149,7 @@ export function instrument(code){
   const header=`#include <stdio.h>
 __attribute__((import_module("pplt"),import_name("event"))) int __pplt_event(int,double);
 static int __pplt_rc;
+static int __pplt_bool;
 static int __pplt_test(int id,int v){ __pplt_event(id,(double)v);return v; }
 static int __pplt_return(int id,int v){ __pplt_event(id,(double)v);return v; }
 `;

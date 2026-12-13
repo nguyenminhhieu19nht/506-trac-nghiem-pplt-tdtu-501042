@@ -1,4 +1,4 @@
-# 506 C practice questions for TDTU 501042
+# 540 C practice questions for TDTU 501042
 
 **[Start studying](https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/)** · [Download the offline ZIP](https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/PPLT-506.zip) · [Tiếng Việt](../README.md)
 
@@ -11,9 +11,19 @@ Open the site on a phone or computer. To work offline, extract the entire ZIP an
 1. Read the [four-page quick review](../OnThi/OnNhanh.pdf). Start with **Ôn nhanh 20 câu** and select an answer to see feedback and an everyday example. Bookmark questions to revisit.
 2. Focus first on control flow, loops, pointers and one-dimensional arrays. Predict the output on paper before running code. Track the starting value, condition, body, update and output for each iteration.
 3. Open **Bộ đề** to search for `scanf`, shuffle priority questions, practice by source or retry mistakes. The five priorities range from skippable to worth special attention. They guide revision time and do not predict exam questions.
-4. Open **Báo cáo** to review progress and compare answers. See the [185-page report](../OnThi/BaoCao-506.pdf) for all questions, choices, examples, priorities and solutions. The [43-page review](../OnThi/DoiChieu.pdf) covers the 112 questions that need extra context. The interface supports light and dark themes, touch and keyboard shortcuts.
+4. Open **Báo cáo** to review progress and compare answers. See the [214-page report](../OnThi/BaoCao-506.pdf) for all questions, choices, examples, priorities and solutions. The [52-page review](../OnThi/DoiChieu.pdf) covers the 127 questions that need extra context. The interface supports light and dark themes, touch and keyboard shortcuts.
+
+## Practice the 34 additions
+
+Choose **Bộ đề → Luyện 34 câu mới**. PDF 01 has 30 questions across ten topics with a suggested time of 45 minutes. PDF 02 shares 257 questions and their progress with the original sets. Its solutions to exercises 12–15 in section 6 treat 12 as a sixth array element. In the original, 12 was the question number. Compare `11-12` through `11-15` against the five-element exercises `5-12` through `5-15`. The repository, ZIP and report retain `506` in their names to preserve shared links.
+
+Search **Báo cáo** by ID. `10-3` explains the change to `f()` in C23. `10-11` limits the demo to six iterations. `10-12` assumes eight-byte pointers, while the WebAssembly demo uses four. `10-14` corrects the precedence of postfix increment. `10-19` accepts X because pointer addition goes beyond the first row. Its demo uses valid row and column indices. `10-23` uses a writable array in the demo to avoid modifying a string literal.
 
 ## Try the C runner
+
+[Open the worked example for Final 13](https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/OnThi/PPLT.html#7-13). When `i` is 1, `i++ == 1` succeeds and `i` becomes 2. `break` skips the print. The next `do` iteration resets only `j`. The inner loop prints 3 and 4 before the outer condition is tested again.
+
+Each solution has an expandable walkthrough. Supported snippets show observed steps. Theory and ambiguous cases use a reasoning table based on the explanation. For your own code, enable **Giải thích**, run it and choose **Chạy tay**. Tap a step number to inspect the line. Run again after editing. Complex tests may show only the branch outcome.
 
 Choose **Chạy C** and **Nạp ví dụ**. Enter `5` for `scanf`, enable **Giải thích** and press **Chạy mã**. The program prints `Tong = 15`. In **Chú thích**, click the output to jump to `printf` on line 10. In **Từng bước**, use the slider or the previous and next buttons to see `sum` take the values 1, 3, 6, 10 and 15. Return to **Soạn mã**, change the input to `3` and check that the sum becomes 6. **Chạy thử** opens a snippet from a question.
 
@@ -25,7 +35,7 @@ The embedded WebAssembly compiler uses a worker and a virtual file system with a
 
 ## Answer conventions
 
-The 506 questions come from nine exercise files with a ten-topic syllabus. Original numbering, pages and option order are preserved. Position distinguishes repeated numbers. The 44 calculation exercises have added options. The explanations use C17 and state assumptions such as type sizes and ASCII. Source markings can differ from the accepted answers. Select any accepted option on questions with multiple valid answers. Choose `X` when information is missing or no original option is fully correct, including some cases of undefined behavior.
+The 540 questions come from eleven exercise files with a ten-topic syllabus. Original numbering, pages and option order are preserved. Position distinguishes repeated numbers. The 48 calculation exercises have added options. The explanations use C17 and state assumptions such as type sizes and ASCII. Source markings can differ from the accepted answers. Select any accepted option on questions with multiple valid answers. Choose `X` when information is missing or no original option is fully correct, including some cases of undefined behavior.
 
 ## Build and check
 
@@ -44,9 +54,13 @@ python -m pip install playwright
 python -X utf8 src/build.py --pdf
 python -X utf8 src/check_calculations.py
 python -X utf8 src/check.py
+python -X utf8 src/check_supplement.py
+python -X utf8 src/check_walkthrough.py
 ```
 
-Check pagination if Segoe UI and Consolas are unavailable. Publish the edited sources, generated data, `OnThi/` outputs and ZIP together. GitHub Pages serves the root of `main`. The calculation checker verified all 44 exercises without running their C snippets. Report corrections in [Issues](https://github.com/nguyenminhhieu19nht/506-trac-nghiem-pplt-tdtu-501042/issues) with the source, page, question number and reasoning.
+The supplemental data lives in `src/supplement.json`, explanations in `src/selected.txt` and merge rules in `src/supplement.py`. To regenerate the extracted data with both original PDFs available, install PyMuPDF and run `python -X utf8 src/import_pdfs.py "folder containing both PDFs"` before building.
+
+Check pagination if Segoe UI and Consolas are unavailable. Publish the edited sources, generated data, `OnThi/` outputs and ZIP together. GitHub Pages serves the root of `main`. The calculation checker verified all 48 exercises without running their C snippets. Report corrections in [Issues](https://github.com/nguyenminhhieu19nht/506-trac-nghiem-pplt-tdtu-501042/issues) with the source, page, question number and reasoning.
 
 The app uses Framework7, Framework7 Icons, fflate, browser_wasi_shim, XCC and Lezer C++. See **Báo cáo → Công nghệ và giấy phép** for third-party notices and [LICENSE.txt](../LICENSE.txt) for attribution.
 

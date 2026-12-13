@@ -1,4 +1,4 @@
-# 506 trắc nghiệm PPLT TDTU 501042
+# 540 câu trắc nghiệm PPLT TDTU 501042
 
 **[Vào ôn thi ngay](https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/)** · [Tải ZIP ngoại tuyến](https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/PPLT-506.zip) · [Hướng dẫn có hình](docs/huong-dan.md) · [English](docs/README.en.md)
 
@@ -10,13 +10,20 @@ Gửi các bạn khóa sau, nếu chỉ còn một buổi để ôn, hãy bắt 
 
 - **Trực tuyến** — Mở [trang ôn thi](https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/) bằng điện thoại hoặc máy tính. Không cần tài khoản. GitHub Pages phục vụ trang ngay cả khi máy của người biên soạn đã tắt.
 - **Ngoại tuyến** — [Tải PPLT-506.zip](https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/PPLT-506.zip), giải nén đầy đủ, rồi mở `PPLT.html` bằng Chrome hoặc Edge. Giữ nguyên ba PDF trong cùng thư mục để dùng các liên kết tài liệu bên trong.
-- **Chỉ đọc PDF** — [Ôn nhanh · 4 trang](OnThi/OnNhanh.pdf) · [Báo cáo 506 câu · 185 trang](OnThi/BaoCao-506.pdf) · [Đối chiếu · 43 trang](OnThi/DoiChieu.pdf).
+- **Chỉ đọc PDF** — [Ôn nhanh · 4 trang](OnThi/OnNhanh.pdf) · [Báo cáo 540 câu · 214 trang](OnThi/BaoCao-506.pdf) · [Đối chiếu · 52 trang](OnThi/DoiChieu.pdf).
+
+## Ôn 34 câu bổ sung
+
+Mở **Bộ đề → Luyện 34 câu mới**. Đề 01 có 30 câu dễ mắc bẫy thuộc 10 chủ đề, thời gian gợi ý 45 phút. Đề 02 tổng hợp 261 câu, trong đó 257 câu dùng chung tiến độ với các bộ ban đầu. Bốn bài sắp xếp ở phần 6 dùng dãy sáu số trong lời giải của bản tổng hợp. Bạn có thể luyện riêng và đối chiếu từng lượt với dãy năm số ở đề gốc 2.3.
+
+Tên kho, ZIP và báo cáo vẫn chứa `506` để các liên kết đã chia sẻ tiếp tục hoạt động. Tìm mã `10-19` trong **Báo cáo** để xem một trường hợp đáp án khác nguồn theo C17.
 
 ## Có gì trong ứng dụng?
 
-- **506 câu hỏi** từ 9 tệp bài tập, kèm đề cương 10 chủ đề. Mỗi câu giữ số câu, trang nguồn, đoạn mã và thứ tự phương án. Những câu trùng số được phân biệt theo vị trí trong tài liệu.
+- **[Xem mẫu bảng chạy tay ở câu Final 13](https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/OnThi/PPLT.html#7-13)**. Sau khi chọn đáp án, mở bảng dưới **Cách giải** để theo dõi các lượt lặp hoặc từng bước suy luận. Khi tự viết mã, bật **Giải thích → Chạy mã → Chạy tay** để xem bảng theo dữ liệu vừa nhập.
+- **540 câu hỏi** từ 11 tệp bài tập, kèm đề cương 10 chủ đề. Mỗi câu giữ số câu, trang nguồn, đoạn mã và thứ tự phương án. Những câu trùng số được phân biệt theo vị trí trong tài liệu.
 - **Chọn đáp án là xem kết quả ngay:** lời giải, ví dụ gần gũi, đáp án có đánh dấu trong tài liệu và ghi chú riêng khi cần đối chiếu. Tiến độ, dấu trang và câu trả lời được lưu trong trình duyệt.
-- **Luyện đúng mục tiêu:** bộ ôn nhanh 20 câu, trộn câu trọng tâm, làm theo từng tệp, lọc 5 mức độ và luyện lại câu sai. 44 câu tự tính có lựa chọn bổ sung để người học có thể tự kiểm tra.
+- **Luyện đúng mục tiêu** — Ôn nhanh 20 câu, trộn câu trọng tâm, làm theo từng tệp, lọc 5 mức độ và luyện lại câu sai. 48 câu tự tính có lựa chọn bổ sung để người học có thể tự kiểm tra.
 - **Trình chạy C/WebAssembly** — Nhập dữ liệu cho `scanf`, sửa mã và chạy chương trình ngay trong trình duyệt. Trình biên dịch nằm trong bản HTML và dùng hệ thống tệp ảo.
 - **Giải thích compiler có thể bật hoặc tắt:** chọn **Nhẹ**, **Bình thường** hoặc **Cao**; xem chú thích từng dòng, trạng thái biến, kết quả từng lần in và điều kiện lặp. Dùng mục **Từng bước**, thanh trượt, hoặc nhấn vào phần kết quả để lần tới lệnh tương ứng.
 - **Cửa sổ compiler nổi:** kéo để di chuyển; kéo góc dưới phải để đổi cỡ; thu nhỏ, phóng to hoặc đóng bằng ×. Dùng tốt trên điện thoại lẫn máy tính.
@@ -48,14 +55,14 @@ Mức *Có thể bỏ qua / Thấp / Trung bình / Cao / Đáng lưu tâm* là g
 | `OnThi/PPLT.html` | Bản HTML độc lập, có thể mở offline. |
 | `PPLT-506.zip` | Ứng dụng offline, 3 PDF và hướng dẫn. |
 | `OnThi/OnNhanh.pdf` | Tài liệu ôn cấp tốc, 4 trang. |
-| `OnThi/BaoCao-506.pdf` | Phân tích 506 câu, lời giải, ví dụ và mức ưu tiên. |
-| `OnThi/DoiChieu.pdf` | 43 trang đối chiếu 112 câu cần xem lại. |
-| `src/ready.json` | Bộ dữ liệu đã biên tập cho ứng dụng; gồm 506 câu, lựa chọn, lời giải và ví dụ. |
+| `OnThi/BaoCao-506.pdf` | Phân tích 540 câu, lời giải, ví dụ và mức ưu tiên. |
+| `OnThi/DoiChieu.pdf` | 52 trang đối chiếu 127 câu cần xem lại. |
+| `src/ready.json` | Dữ liệu đã biên tập gồm 540 câu, lựa chọn, lời giải và ví dụ. |
 | `src/` | Mã tạo ứng dụng, biên dịch WebAssembly, phân tích cú pháp, kiểm định và dàn PDF. |
 
 ## Kiểm tra và cập nhật
 
-Tài liệu được tạo từ gói bài tập do người biên soạn cung cấp. `src/check_calculations.py` kiểm định riêng 44 câu tự tính mà không thực thi mã không tin cậy từ đề; kết quả lần rà soát: **44 câu, 0 lỗi phép tính**. Bản web được thử trên Chrome ở kích thước desktop, điện thoại và chế độ offline.
+`src/check_calculations.py` kiểm định riêng 48 câu tự tính bằng cách mô phỏng phép tính. `src/check_supplement.py` kiểm tra các bộ bổ sung, chấm điểm và các ví dụ chạy C trong Chrome ngoại tuyến. Xem [ghi chú đối chiếu](docs/huong-dan.md#doi-chieu) về những câu cần đọc kỹ.
 
 [Hướng dẫn tạo lại web, PDF và ZIP](docs/huong-dan.md#tao-ban-moi) dành cho các bạn muốn cập nhật nội dung. Bản ZIP kèm [hướng dẫn đọc nhanh](src/guide.txt). Khi phát hiện câu cần sửa, hãy [gửi góp ý](https://github.com/nguyenminhhieu19nht/506-trac-nghiem-pplt-tdtu-501042/issues) kèm tên bộ đề, số câu, trang và lý do.
 

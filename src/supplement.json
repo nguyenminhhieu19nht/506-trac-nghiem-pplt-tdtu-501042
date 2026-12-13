@@ -1,0 +1,2026 @@
+{
+  "files": [
+    "01_De_on_tap_30_cau_PPLT_kem_dap_an.pdf",
+    "02_Tong_hop_tat_ca_de_review_PPLT_co_dap_an.pdf"
+  ],
+  "selected": [
+    {
+      "n": 1,
+      "p": 1,
+      "t": "Kết quả in ra màn hình của đoạn chương trình C sau là gì?\n#include <stdio.h>\nint main() {\n    int a = 7 / 2;\n    float b = 7 / 2;\n    float c = (float)7 / 2;\n    printf(\"%d %.1f %.1f\", a, b, c);\n    return 0;\n}",
+      "o": [
+        "3 3.5 3.5",
+        "3 3.0 3.5",
+        "3 3.0 3.0",
+        "3.5 3.5 3.5"
+      ],
+      "k": "B",
+      "topic": 1,
+      "difficulty": "Dễ - Trung bình",
+      "solutionPage": 12
+    },
+    {
+      "n": 2,
+      "p": 1,
+      "t": "Cho đoạn mã sau (với hằng số hệ 8 và hệ 16). Giá trị in ra là gì?\n#include <stdio.h>\nint main() {\n    int x = 012;\n    int y = 0x10;\n    int z = (x > 10) || (y == 16);\n    printf(\"%d %d\", x, z);\n    return 0;\n}",
+      "o": [
+        "12 1",
+        "10 0",
+        "10 1",
+        "12 0"
+      ],
+      "k": "C",
+      "topic": 1,
+      "difficulty": "Trung bình",
+      "solutionPage": 12
+    },
+    {
+      "n": 3,
+      "p": 2,
+      "t": "Trong ngôn ngữ C chuẩn, sự khác nhau giữa hai khai báo nguyên mẫu hàm void f(void); và void f(); là gì?",
+      "o": [
+        "Giống hệt nhau, cả hai đều không nhận bất kỳ tham số nào",
+        "f(void) không nhận tham số nào; còn f() có nghĩa hàm có thể nhận số lượng tham số chưa xác định",
+        "f() hợp lệ còn f(void) gây lỗi biên dịch",
+        "f(void) bắt buộc phải có lệnh return 0; bên trong hàm"
+      ],
+      "k": "B",
+      "topic": 2,
+      "difficulty": "Dễ",
+      "solutionPage": 12
+    },
+    {
+      "n": 4,
+      "p": 2,
+      "t": "Kết quả in ra màn hình của chương trình sau là gì?\n#include <stdio.h>\nint calc(int a, int *b) {\n    static int s = 1;\n    a += 5;\n    *b += s;\n    s++;\n    return a + *b;\n}\nint main() {\n    int x = 2, y = 3;\n    int r1 = calc(x, &y);\n    int r2 = calc(x, &y);\n    printf(\"%d %d %d %d\", x, y, r1, r2);\n    return 0;\n}",
+      "o": [
+        "2 5 11 12",
+        "7 6 11 13",
+        "2 6 11 13",
+        "2 6 11 12"
+      ],
+      "k": "C",
+      "topic": 2,
+      "difficulty": "Vận dụng",
+      "solutionPage": 13
+    },
+    {
+      "n": 5,
+      "p": 2,
+      "t": "Phát biểu nào sau đây ĐÚNG về con trỏ hàm (function pointer) trong C?",
+      "o": [
+        "Khai báo int *fp(int, int); là một con trỏ trỏ tới hàm nhận 2 số nguyên và trả về int",
+        "Con trỏ hàm dùng để lưu địa chỉ của một hàm và cho phép truyền hàm làm tham số cho hàm khác (như hàm so sánh trong qsort)",
+        "Có thể dùng toán tử fp++ trên con trỏ hàm để nhảy sang hàm kế tiếp trong bộ nhớ",
+        "Con trỏ hàm chỉ trỏ được tới các hàm có kiểu trả về void"
+      ],
+      "k": "B",
+      "topic": 2,
+      "difficulty": "Trung bình",
+      "solutionPage": 13
+    },
+    {
+      "n": 6,
+      "p": 3,
+      "t": "Kết quả in ra của đoạn lệnh switch...case sau là gì?\n#include <stdio.h>\nint main() {\n    int k = 2, sum = 0;\n    switch (k) {\n        case 1: sum += 1;\n        case 2: sum += 2;\n        case 3: sum += 3; break;\n        default: sum += 10;\n    }\n    printf(\"%d\", sum);\n    return 0;\n}",
+      "o": [
+        "2",
+        "5",
+        "15",
+        "6"
+      ],
+      "k": "B",
+      "topic": 3,
+      "difficulty": "Trung bình",
+      "solutionPage": 13
+    },
+    {
+      "n": 7,
+      "p": 3,
+      "t": "Kết quả của đoạn code sau là gì?\n#include <stdio.h>\nint main() {\n    int i;\n    for (i = 0; i < 4; i++);\n    do {\n        i += 2;\n    } while (i < 4);\n    printf(\"%d\", i);\n    return 0;\n}",
+      "o": [
+        "4",
+        "5",
+        "6",
+        "Lỗi biên dịch vì có dấu chấm phẩy sau for"
+      ],
+      "k": "C",
+      "topic": 3,
+      "difficulty": "Trung bình",
+      "solutionPage": 13
+    },
+    {
+      "n": 8,
+      "p": 4,
+      "t": "Vòng lặp for dưới đây thực hiện thân vòng lặp bao nhiêu lần?\nint cnt = 0;\nfor (int i = 2, j = 10; i < j; i += 3, j -= 2) {\n    cnt++;\n}",
+      "o": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "k": "B",
+      "topic": 3,
+      "difficulty": "Trung bình",
+      "solutionPage": 13
+    },
+    {
+      "n": 9,
+      "p": 4,
+      "t": "Kết quả in ra màn hình của đoạn chương trình có vòng lặp lồng nhau sau là gì?\n#include <stdio.h>\nint main() {\n    int s = 0;\n    for (int i = 1; i <= 3; i++) {\n        for (int j = 1; j <= 3; j++) {\n            if (j == 2) continue;\n            if (i == 2) break;\n            s += j;\n        }\n    }\n    printf(\"%d\", s);\n    return 0;\n}",
+      "o": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "k": "C",
+      "topic": 3,
+      "difficulty": "Vận dụng",
+      "solutionPage": 14
+    },
+    {
+      "n": 10,
+      "p": 5,
+      "t": "Kết quả in ra của đoạn mã sau là gì?\n#include <stdio.h>\nint main() {\n    int i = 0;\n    while (i++ < 5) {\n        if (i % 2 == 0) continue;\n        printf(\"%d \", i);\n    }\n    return 0;\n}",
+      "o": [
+        "0 2 4",
+        "1 3",
+        "1 3 5",
+        "0 1 3"
+      ],
+      "k": "C",
+      "topic": 3,
+      "difficulty": "Vận dụng",
+      "solutionPage": 14
+    },
+    {
+      "n": 11,
+      "p": 5,
+      "t": "Điều gì xảy ra khi chạy đoạn chương trình sau?\n#include <stdio.h>\nint main() {\n    unsigned int i = 3;\n    while (i >= 0) {\n        printf(\"%u \", i);\n        i--;\n    }\n    return 0;\n}",
+      "o": [
+        "In ra 3 2 1 0 rồi kết thúc",
+        "In ra 3 2 1 rồi kết thúc",
+        "Lỗi biên dịch vì unsigned int không thể trừ 1",
+        "Chạy vòng lặp vô hạn"
+      ],
+      "k": "D",
+      "topic": 3,
+      "difficulty": "Vận dụng",
+      "solutionPage": 14
+    },
+    {
+      "n": 12,
+      "p": 6,
+      "t": "Trên máy tính kiến trúc 64-bit, kết quả của đoạn mã sau là gì?\n#include <stdio.h>\nint main() {\n    int a[5] = {2, 4};\n    char *p1 = NULL;\n    double *p2 = NULL;\n    printf(\"%d %zu %zu\", a[3], sizeof(p1), sizeof(p2));\n    return 0;\n}",
+      "o": [
+        "0 1 8",
+        "0 8 8",
+        "Giá trị rác 1 8",
+        "Giá trị rác 8 8"
+      ],
+      "k": "B",
+      "topic": 4,
+      "difficulty": "Dễ",
+      "solutionPage": 14
+    },
+    {
+      "n": 13,
+      "p": 6,
+      "t": "Kết quả in ra màn hình của đoạn mã sau là gì?\n#include <stdio.h>\nint main() {\n    int arr[] = {10, 20, 30, 40};\n    printf(\"%d %d\", *arr + 1, *(arr + 1));\n    return 0;\n}",
+      "o": [
+        "20 20",
+        "11 11",
+        "11 20",
+        "20 11"
+      ],
+      "k": "C",
+      "topic": 4,
+      "difficulty": "Trung bình",
+      "solutionPage": 14
+    },
+    {
+      "n": 14,
+      "p": 6,
+      "t": "Kết quả in ra của đoạn mã sau là gì?\n#include <stdio.h>\nint main() {\n    int a[] = {10, 20, 30};\n    int *p = a;\n    int x = *p++;\n    int y = (*p)++;\n    printf(\"%d %d %d %d\", x, y, a[1], *p);\n    return 0;\n}",
+      "o": [
+        "10 20 21 21",
+        "11 20 20 21",
+        "10 21 21 21",
+        "20 21 20 30"
+      ],
+      "k": "A",
+      "topic": 4,
+      "difficulty": "Vận dụng",
+      "solutionPage": 15
+    },
+    {
+      "n": 15,
+      "p": 7,
+      "t": "Cho mảng double a[5]; biết sizeof(double) = 8 bytes và địa chỉ phần tử đầu tiên &a[0] là 0x1000 (hệ thập lục phân). Địa chỉ của phần tử &a[3] là bao nhiêu?",
+      "o": [
+        "0x1003",
+        "0x1018",
+        "0x1024",
+        "0x1012"
+      ],
+      "k": "B",
+      "topic": 4,
+      "difficulty": "Vận dụng",
+      "solutionPage": 15
+    },
+    {
+      "n": 16,
+      "p": 7,
+      "t": "Kết quả in ra màn hình của đoạn chương trình sau là gì?\n#include <stdio.h>\nvoid edit(int *x, int *y, int z) {\n    *x += z;\n    z = *x + 2;\n    x = y;\n    *x = z;\n}\nint main() {\n    int a = 3, b = 7, c = 5;\n    int *p = &a;\n    edit(p, &b, c);\n    printf(\"%d %d %d %d\", a, b, c, *p);\n    return 0;\n}",
+      "o": [
+        "8 10 5 8",
+        "8 10 5 10",
+        "8 7 10 8",
+        "10 7 5 10"
+      ],
+      "k": "A",
+      "topic": 4,
+      "difficulty": "Vận dụng",
+      "solutionPage": 15
+    },
+    {
+      "n": 17,
+      "p": 7,
+      "t": "Cho hai mảng int a[3] = {1, 2, 3}; và int b[3] = {1, 2, 3}; . Vì sao biểu thức if (a == b) trả về sai (0), và cách cấp phát động một mảng n số nguyên nào sau đây là chuẩn xác?",
+      "o": [
+        "Vì a == b chỉ so sánh phần tử đầu a[0] == b[0] ; cấp phát dùng malloc(n)",
+        "Vì a == b so sánh hai địa chỉ vùng nhớ khác nhau của a và b ; cấp phát dùng (int *)malloc(n * sizeof(int))",
+        "Vì C cấm so sánh mảng nên a == b gây lỗi biên dịch; cấp phát dùng malloc(sizeof(n))",
+        "Vì a == b so sánh tổng các phần tử; cấp phát dùng free(n * sizeof(int))"
+      ],
+      "k": "B",
+      "topic": 4,
+      "difficulty": "Trung bình",
+      "solutionPage": 15
+    },
+    {
+      "n": 18,
+      "p": 8,
+      "t": "Phát biểu nào sau đây SAI về mảng nhiều chiều và con trỏ trong C?",
+      "o": [
+        "int a[2][4]; là mảng 2 chiều gồm 2 hàng, 4 cột (tổng 8 số nguyên)",
+        "int *a[2]; là một mảng gồm 2 con trỏ kiểu int *",
+        "int (*p)[5]; là một con trỏ trỏ tới một mảng gồm 5 số nguyên",
+        "Khi truyền mảng 2 chiều vào hàm, ta có thể khai báo tham số là void func(int a[][])"
+      ],
+      "k": "D",
+      "topic": 5,
+      "difficulty": "Trung bình",
+      "solutionPage": 15
+    },
+    {
+      "n": 19,
+      "p": 8,
+      "t": "Kết quả in ra màn hình của đoạn mã sau là gì?\n#include <stdio.h>\nint main() {\n    int a[2][3] = {{1, 2, 3}, {4, 5, 6}};\n    int *p = &a[0][0];\n    printf(\"%d %d\", *(*(a + 1) + 2), *(p + 4));\n    return 0;\n}",
+      "o": [
+        "6 5",
+        "5 4",
+        "6 4",
+        "3 5"
+      ],
+      "k": "A",
+      "topic": 5,
+      "difficulty": "Vận dụng",
+      "solutionPage": 16
+    },
+    {
+      "n": 20,
+      "p": 8,
+      "t": "Phát biểu nào sau đây ĐÚNG khi thao tác với tập tin bằng thư viện <stdio.h> trong C?",
+      "o": [
+        "Mở file bằng fopen(\"data.txt\", \"w\") khi file đã có dữ liệu sẽ ghi nối tiếp vào cuối file",
+        "Nếu mở file chế độ \"r\" mà file không tồn tại, hàm fopen trả về giá trị NULL",
+        "Hàm feof(fp) trả về khác 0 ngay tại lần đọc ký tự cuối cùng của file",
+        "Để mở file nhị phân ở chế độ đọc, ta dùng mode \"rt\""
+      ],
+      "k": "B",
+      "topic": 6,
+      "difficulty": "Trung bình",
+      "solutionPage": 16
+    },
+    {
+      "n": 21,
+      "p": 8,
+      "t": "Giả sử trên hệ 32/64-bit, kiểu int chiếm 4 bytes. Nếu ghi một số nguyên int n = 123456; ra file bằng hàm fprintf(f1, \"%d\", n); (tập tin văn bản) và bằng fwrite(&n, sizeof(int), 1, f2); (tập tin nhị phân), dung lượng dữ liệu tương ứng trong f1 và f2 là bao nhiêu?",
+      "o": [
+        "f1: 4 bytes, f2: 4 bytes",
+        "f1: 6 bytes, f2: 4 bytes",
+        "f1: 4 bytes, f2: 6 bytes",
+        "f1: 7 bytes, f2: 8 bytes"
+      ],
+      "k": "B",
+      "topic": 6,
+      "difficulty": "Trung bình",
+      "solutionPage": 16
+    },
+    {
+      "n": 22,
+      "p": 9,
+      "t": "Biết mã ASCII của 'A' = 65 , 'a' = 97 , '0' = 48 . Kết quả in ra của đoạn mã sau là gì?\n#include <stdio.h>\n#include <ctype.h>\nint main() {\n    char c = 'D' + ('a' - 'A');\n    printf(\"%c %d %d\", c, isdigit('5') != 0, isalpha('5') != 0);\n    return 0;\n}",
+      "o": [
+        "d 1 0",
+        "D 1 0",
+        "d 0 1",
+        "g 1 0"
+      ],
+      "k": "A",
+      "topic": 7,
+      "difficulty": "Dễ - Trung bình",
+      "solutionPage": 16
+    },
+    {
+      "n": 23,
+      "p": 9,
+      "t": "Xét hai khai báo chuỗi sau. Kết quả in ra của đoạn (1) và vấn đề của đoạn (2) lần lượt là gì?\n// Đoạn (1)\nchar s1[] = \"TDTU\";\nprintf(\"%zu %zu\", strlen(s1), sizeof(s1));\n// Đoạn (2)\nchar *s2 = \"TDTU\";\ns2[0] = 't';",
+      "o": [
+        "Đoạn (1) in 4 4; Đoạn (2) đổi thành \"tDTU\"",
+        "Đoạn (1) in 4 5; Đoạn (2) gây lỗi runtime / hành vi không xác định",
+        "Đoạn (1) in 5 5; Đoạn (2) lỗi biên dịch ở dòng khai báo",
+        "Đoạn (1) in 4 5; Đoạn (2) đổi thành \"tDTU\""
+      ],
+      "k": "B",
+      "topic": 7,
+      "difficulty": "Trung bình",
+      "solutionPage": 16
+    },
+    {
+      "n": 24,
+      "p": 9,
+      "t": "Kết quả in ra màn hình của đoạn mã sau là gì? (Nhớ trong bảng mã ASCII, chữ hoa đứng trước chữ thường).\n#include <stdio.h>\n#include <string.h>\nint main() {\n    char s[20] = \"Hello\";\n    char *p = strchr(s, 'l');\n    printf(\"%s %d\", p, strcmp(\"abc\", \"abC\") > 0 ? 1 : 0);\n    return 0;\n}",
+      "o": [
+        "lo 0",
+        "llo 0",
+        "llo 1",
+        "l 1"
+      ],
+      "k": "C",
+      "topic": 7,
+      "difficulty": "Vận dụng",
+      "solutionPage": 17
+    },
+    {
+      "n": 25,
+      "p": 10,
+      "t": "Kết quả in ra màn hình khi gọi rec(4); là gì?\n#include <stdio.h>\nvoid rec(int n) {\n    if (n <= 0) return;\n    printf(\"%d \", n);\n    rec(n - 2);\n    printf(\"%d \", n);\n}",
+      "o": [
+        "4 2",
+        "4 2 0 2 4",
+        "4 2 2 4",
+        "2 4 4 2"
+      ],
+      "k": "C",
+      "topic": 8,
+      "difficulty": "Vận dụng",
+      "solutionPage": 17
+    },
+    {
+      "n": 26,
+      "p": 10,
+      "t": "Đoạn code bên dưới cài đặt thuật toán nào và độ phức tạp thời gian trung bình/xấu nhất của nó là bao nhiêu?\nfor (int i = 0; i < n - 1; i++) {\n    int idx = i;\n    for (int j = i + 1; j < n; j++) {\n        if (a[j] < a[idx])\n            idx = j;\n    }\n    int tmp = a[i]; a[i] = a[idx]; a[idx] = tmp;\n}",
+      "o": [
+        "Bubble Sort (Sắp xếp nổi bọt) – O(n)",
+        "Bubble Sort (Sắp xếp nổi bọt) – O(n²)",
+        "Selection Sort (Sắp xếp chọn) – O(n log n)",
+        "Selection Sort (Sắp xếp chọn) – O(n²)"
+      ],
+      "k": "D",
+      "topic": 9,
+      "difficulty": "Trung bình",
+      "solutionPage": 17
+    },
+    {
+      "n": 27,
+      "p": 10,
+      "t": "Cho mảng đã sắp xếp int a[] = {2, 5, 8, 12, 16, 23, 38, 56}; (8 phần tử, chỉ số 0..7 ). Áp dụng thuật toán Tìm kiếm nhị phân chuẩn với mid = left + (right - left) / 2 để tìm key = 23 . Sau đúng 2 lần kiểm tra a[mid] , kết quả như thế nào?",
+      "o": [
+        "Tìm thấy ở chỉ số mid = 5 ngay ở lần kiểm tra thứ 2",
+        "Chưa tìm thấy; lúc này left = 5, right = 6",
+        "Tìm thấy ở chỉ số mid = 5 ngay ở lần kiểm tra đầu tiên",
+        "Chưa tìm thấy; lúc này left = 4, right = 7"
+      ],
+      "k": "A",
+      "topic": 9,
+      "difficulty": "Vận dụng",
+      "solutionPage": 17
+    },
+    {
+      "n": 28,
+      "p": 11,
+      "t": "Cho mảng ban đầu {29, 10, 14, 37, 13} . Nếu chạy thuật toán Selection Sort tăng dần (mỗi bước chọn phần tử nhỏ nhất đưa về đầu đoạn chưa sắp xếp), trạng thái của mảng ngay sau 2 bước (i = 0 và i = 1) là gì?",
+      "o": [
+        "10 14 29 37 13",
+        "10 13 14 37 29",
+        "10 13 29 14 37",
+        "10 14 13 29 37"
+      ],
+      "k": "B",
+      "topic": 9,
+      "difficulty": "Vận dụng",
+      "solutionPage": 17
+    },
+    {
+      "n": 29,
+      "p": 11,
+      "t": "Xét định nghĩa struct Point { int x; int y; }; trong C chuẩn. Khai báo và thao tác nào sau đây là HỢP LỆ?",
+      "o": [
+        "Point p1 = {1, 2};",
+        "struct Point p1 = {1, 2}, *ptr = &p1; (*ptr)->x = 10;",
+        "struct Point p1 = {1, 2}, p2 = {1, 2}; if (p1 == p2) printf(\"Bang\");",
+        "struct Point p1 = {1, 2}, p2, *ptr = &p1; p2 = p1; (*ptr).x = 10;"
+      ],
+      "k": "D",
+      "topic": 10,
+      "difficulty": "Trung bình",
+      "solutionPage": 18
+    },
+    {
+      "n": 30,
+      "p": 11,
+      "t": "Trên hệ thống thông thường có sizeof(char) = 1 , sizeof(int) = 4 và căn chỉnh bộ nhớ (alignment) theo bội của 4 bytes. Kết quả của sizeof(struct Box) là bao nhiêu?\nstruct Box {\n    char a;\n    int b;\n    char c;\n};",
+      "o": [
+        "6 bytes",
+        "8 bytes",
+        "9 bytes",
+        "12 bytes"
+      ],
+      "k": "D",
+      "topic": 10,
+      "difficulty": "Vận dụng",
+      "solutionPage": 18
+    }
+  ],
+  "review": {
+    "0-1": {
+      "part": "1",
+      "n": 1,
+      "p": 1,
+      "key": "B"
+    },
+    "0-2": {
+      "part": "1",
+      "n": 2,
+      "p": 1,
+      "key": "C"
+    },
+    "0-3": {
+      "part": "1",
+      "n": 3,
+      "p": 1,
+      "key": "B"
+    },
+    "0-4": {
+      "part": "1",
+      "n": 4,
+      "p": 2,
+      "key": "C"
+    },
+    "0-5": {
+      "part": "1",
+      "n": 5,
+      "p": 2,
+      "key": "B"
+    },
+    "0-6": {
+      "part": "1",
+      "n": 6,
+      "p": 2,
+      "key": "B"
+    },
+    "0-7": {
+      "part": "1",
+      "n": 7,
+      "p": 2,
+      "key": "C"
+    },
+    "0-8": {
+      "part": "1",
+      "n": 8,
+      "p": 2,
+      "key": "D"
+    },
+    "0-9": {
+      "part": "1",
+      "n": 9,
+      "p": 3,
+      "key": "B"
+    },
+    "0-10": {
+      "part": "1",
+      "n": 10,
+      "p": 3,
+      "key": "B"
+    },
+    "0-11": {
+      "part": "1",
+      "n": 11,
+      "p": 3,
+      "key": "C"
+    },
+    "0-12": {
+      "part": "1",
+      "n": 12,
+      "p": 3,
+      "key": "B"
+    },
+    "0-13": {
+      "part": "1",
+      "n": 13,
+      "p": 3,
+      "key": "C"
+    },
+    "0-14": {
+      "part": "1",
+      "n": 14,
+      "p": 4,
+      "key": "A"
+    },
+    "0-15": {
+      "part": "1",
+      "n": 15,
+      "p": 4,
+      "key": "B"
+    },
+    "0-16": {
+      "part": "1",
+      "n": 16,
+      "p": 4,
+      "key": "C"
+    },
+    "0-17": {
+      "part": "1",
+      "n": 17,
+      "p": 4,
+      "key": "C"
+    },
+    "0-18": {
+      "part": "1",
+      "n": 18,
+      "p": 5,
+      "key": "A"
+    },
+    "0-19": {
+      "part": "1",
+      "n": 19,
+      "p": 5,
+      "key": "C"
+    },
+    "0-20": {
+      "part": "1",
+      "n": 20,
+      "p": 5,
+      "key": "C"
+    },
+    "1-1": {
+      "part": "2",
+      "n": 1,
+      "p": 6,
+      "key": "A"
+    },
+    "1-2": {
+      "part": "2",
+      "n": 2,
+      "p": 6,
+      "key": "0 1 2 3 4"
+    },
+    "1-3": {
+      "part": "2",
+      "n": 3,
+      "p": 6,
+      "key": "5"
+    },
+    "1-4": {
+      "part": "2",
+      "n": 4,
+      "p": 6,
+      "key": "3"
+    },
+    "1-5": {
+      "part": "2",
+      "n": 5,
+      "p": 7,
+      "key": "C"
+    },
+    "1-6": {
+      "part": "2",
+      "n": 6,
+      "p": 7,
+      "key": "5 4 3 2 1"
+    },
+    "1-7": {
+      "part": "2",
+      "n": 7,
+      "p": 7,
+      "key": "B"
+    },
+    "1-8": {
+      "part": "2",
+      "n": 8,
+      "p": 7,
+      "key": "0 1 2"
+    },
+    "1-9": {
+      "part": "2",
+      "n": 9,
+      "p": 8,
+      "key": "A"
+    },
+    "1-10": {
+      "part": "2",
+      "n": 10,
+      "p": 8,
+      "key": "10"
+    },
+    "1-11": {
+      "part": "2",
+      "n": 11,
+      "p": 8,
+      "key": "A"
+    },
+    "1-12": {
+      "part": "2",
+      "n": 12,
+      "p": 8,
+      "key": "0 1 2"
+    },
+    "1-13": {
+      "part": "2",
+      "n": 13,
+      "p": 9,
+      "key": "3"
+    },
+    "1-14": {
+      "part": "2",
+      "n": 14,
+      "p": 9,
+      "key": "5 4 3 2 1"
+    },
+    "1-15": {
+      "part": "2",
+      "n": 15,
+      "p": 9,
+      "key": "B"
+    },
+    "1-16": {
+      "part": "2",
+      "n": 16,
+      "p": 10,
+      "key": "0 1 2"
+    },
+    "1-17": {
+      "part": "2",
+      "n": 17,
+      "p": 10,
+      "key": "B"
+    },
+    "1-18": {
+      "part": "2",
+      "n": 18,
+      "p": 10,
+      "key": "A"
+    },
+    "1-19": {
+      "part": "2",
+      "n": 19,
+      "p": 11,
+      "key": "6"
+    },
+    "1-20": {
+      "part": "2",
+      "n": 20,
+      "p": 11,
+      "key": "0 2 4"
+    },
+    "1-21": {
+      "part": "2",
+      "n": 21,
+      "p": 11,
+      "key": "A"
+    },
+    "1-22": {
+      "part": "2",
+      "n": 22,
+      "p": 11,
+      "key": "1 2 3"
+    },
+    "1-23": {
+      "part": "2",
+      "n": 23,
+      "p": 12,
+      "key": "B"
+    },
+    "1-24": {
+      "part": "2",
+      "n": 24,
+      "p": 12,
+      "key": "1 3 4"
+    },
+    "1-25": {
+      "part": "2",
+      "n": 25,
+      "p": 12,
+      "key": "B"
+    },
+    "1-26": {
+      "part": "2",
+      "n": 26,
+      "p": 12,
+      "key": "3 2 1"
+    },
+    "1-27": {
+      "part": "2",
+      "n": 27,
+      "p": 13,
+      "key": "A"
+    },
+    "1-28": {
+      "part": "2",
+      "n": 28,
+      "p": 13,
+      "key": "2 4"
+    },
+    "1-29": {
+      "part": "2",
+      "n": 29,
+      "p": 13,
+      "key": "B"
+    },
+    "1-30": {
+      "part": "2",
+      "n": 30,
+      "p": 13,
+      "key": "1 2 3"
+    },
+    "1-31": {
+      "part": "2",
+      "n": 31,
+      "p": 14,
+      "key": "B"
+    },
+    "1-32": {
+      "part": "2",
+      "n": 32,
+      "p": 14,
+      "key": "A"
+    },
+    "1-33": {
+      "part": "2",
+      "n": 33,
+      "p": 14,
+      "key": "1 2 3"
+    },
+    "1-34": {
+      "part": "2",
+      "n": 34,
+      "p": 14,
+      "key": "C"
+    },
+    "1-35": {
+      "part": "2",
+      "n": 35,
+      "p": 14,
+      "key": "B"
+    },
+    "1-36": {
+      "part": "2",
+      "n": 36,
+      "p": 15,
+      "key": "A"
+    },
+    "1-37": {
+      "part": "2",
+      "n": 37,
+      "p": 15,
+      "key": "D"
+    },
+    "1-38": {
+      "part": "2",
+      "n": 38,
+      "p": 15,
+      "key": "6"
+    },
+    "1-39": {
+      "part": "2",
+      "n": 39,
+      "p": 15,
+      "key": "B"
+    },
+    "1-40": {
+      "part": "2",
+      "n": 40,
+      "p": 16,
+      "key": "3"
+    },
+    "2-1": {
+      "part": "3",
+      "n": 1,
+      "p": 17,
+      "key": "C"
+    },
+    "2-2": {
+      "part": "3",
+      "n": 2,
+      "p": 17,
+      "key": "C"
+    },
+    "2-3": {
+      "part": "3",
+      "n": 3,
+      "p": 17,
+      "key": "B"
+    },
+    "2-4": {
+      "part": "3",
+      "n": 4,
+      "p": 17,
+      "key": "C"
+    },
+    "2-5": {
+      "part": "3",
+      "n": 5,
+      "p": 17,
+      "key": "A"
+    },
+    "2-6": {
+      "part": "3",
+      "n": 6,
+      "p": 18,
+      "key": "C"
+    },
+    "2-7": {
+      "part": "3",
+      "n": 7,
+      "p": 18,
+      "key": "A"
+    },
+    "2-8": {
+      "part": "3",
+      "n": 8,
+      "p": 18,
+      "key": "C"
+    },
+    "2-9": {
+      "part": "3",
+      "n": 9,
+      "p": 18,
+      "key": "C"
+    },
+    "2-10": {
+      "part": "3",
+      "n": 10,
+      "p": 19,
+      "key": "B"
+    },
+    "2-11": {
+      "part": "3",
+      "n": 11,
+      "p": 19,
+      "key": "A"
+    },
+    "2-12": {
+      "part": "3",
+      "n": 12,
+      "p": 19,
+      "key": "A"
+    },
+    "2-13": {
+      "part": "3",
+      "n": 13,
+      "p": 19,
+      "key": "B"
+    },
+    "2-14": {
+      "part": "3",
+      "n": 14,
+      "p": 20,
+      "key": "B"
+    },
+    "2-15": {
+      "part": "3",
+      "n": 15,
+      "p": 20,
+      "key": "B"
+    },
+    "2-16": {
+      "part": "3",
+      "n": 16,
+      "p": 20,
+      "key": "A"
+    },
+    "2-17": {
+      "part": "3",
+      "n": 17,
+      "p": 21,
+      "key": "B"
+    },
+    "2-18": {
+      "part": "3",
+      "n": 18,
+      "p": 21,
+      "key": "A"
+    },
+    "2-19": {
+      "part": "3",
+      "n": 19,
+      "p": 21,
+      "key": "A"
+    },
+    "2-20": {
+      "part": "3",
+      "n": 20,
+      "p": 22,
+      "key": "B"
+    },
+    "2-21": {
+      "part": "3",
+      "n": 21,
+      "p": 22,
+      "key": "B"
+    },
+    "2-22": {
+      "part": "3",
+      "n": 22,
+      "p": 22,
+      "key": "B"
+    },
+    "2-23": {
+      "part": "3",
+      "n": 23,
+      "p": 22,
+      "key": "A"
+    },
+    "2-24": {
+      "part": "3",
+      "n": 24,
+      "p": 23,
+      "key": "C"
+    },
+    "2-25": {
+      "part": "3",
+      "n": 25,
+      "p": 23,
+      "key": "C"
+    },
+    "2-26": {
+      "part": "3",
+      "n": 26,
+      "p": 23,
+      "key": "B"
+    },
+    "2-27": {
+      "part": "3",
+      "n": 27,
+      "p": 23,
+      "key": "B"
+    },
+    "2-28": {
+      "part": "3",
+      "n": 28,
+      "p": 24,
+      "key": "A"
+    },
+    "2-29": {
+      "part": "3",
+      "n": 29,
+      "p": 24,
+      "key": "D"
+    },
+    "2-30": {
+      "part": "3",
+      "n": 30,
+      "p": 24,
+      "key": "D"
+    },
+    "2-31": {
+      "part": "3",
+      "n": 31,
+      "p": 24,
+      "key": "C"
+    },
+    "2-32": {
+      "part": "3",
+      "n": 32,
+      "p": 25,
+      "key": "A"
+    },
+    "2-33": {
+      "part": "3",
+      "n": 33,
+      "p": 25,
+      "key": "B"
+    },
+    "2-34": {
+      "part": "3",
+      "n": 34,
+      "p": 25,
+      "key": "B"
+    },
+    "2-35": {
+      "part": "3",
+      "n": 35,
+      "p": 26,
+      "key": "A"
+    },
+    "2-36": {
+      "part": "3",
+      "n": 36,
+      "p": 26,
+      "key": "B"
+    },
+    "2-37": {
+      "part": "3",
+      "n": 37,
+      "p": 26,
+      "key": "B"
+    },
+    "2-38": {
+      "part": "3",
+      "n": 38,
+      "p": 27,
+      "key": "B"
+    },
+    "2-39": {
+      "part": "3",
+      "n": 39,
+      "p": 27,
+      "key": "B"
+    },
+    "2-40": {
+      "part": "3",
+      "n": 40,
+      "p": 27,
+      "key": "B"
+    },
+    "3-1": {
+      "part": "4A",
+      "n": 1,
+      "p": 28,
+      "key": "B"
+    },
+    "3-2": {
+      "part": "4A",
+      "n": 2,
+      "p": 28,
+      "key": "A"
+    },
+    "3-3": {
+      "part": "4A",
+      "n": 3,
+      "p": 28,
+      "key": "B"
+    },
+    "3-4": {
+      "part": "4A",
+      "n": 4,
+      "p": 28,
+      "key": "B"
+    },
+    "3-5": {
+      "part": "4A",
+      "n": 5,
+      "p": 29,
+      "key": "C"
+    },
+    "3-6": {
+      "part": "4A",
+      "n": 6,
+      "p": 29,
+      "key": "A"
+    },
+    "3-7": {
+      "part": "4A",
+      "n": 7,
+      "p": 29,
+      "key": "3"
+    },
+    "3-8": {
+      "part": "4A",
+      "n": 8,
+      "p": 29,
+      "key": "B"
+    },
+    "3-9": {
+      "part": "4A",
+      "n": 9,
+      "p": 29,
+      "key": "15"
+    },
+    "3-10": {
+      "part": "4A",
+      "n": 10,
+      "p": 30,
+      "key": "D"
+    },
+    "3-11": {
+      "part": "4A",
+      "n": 11,
+      "p": 30,
+      "key": "0"
+    },
+    "3-12": {
+      "part": "4A",
+      "n": 12,
+      "p": 30,
+      "key": "B"
+    },
+    "3-13": {
+      "part": "4A",
+      "n": 13,
+      "p": 30,
+      "key": "30"
+    },
+    "3-14": {
+      "part": "4A",
+      "n": 14,
+      "p": 31,
+      "key": "C"
+    },
+    "3-15": {
+      "part": "4A",
+      "n": 15,
+      "p": 31,
+      "key": "B"
+    },
+    "3-16": {
+      "part": "4A",
+      "n": 16,
+      "p": 31,
+      "key": "2 2"
+    },
+    "3-17": {
+      "part": "4A",
+      "n": 17,
+      "p": 32,
+      "key": "B"
+    },
+    "3-18": {
+      "part": "4A",
+      "n": 18,
+      "p": 32,
+      "key": "C"
+    },
+    "3-19": {
+      "part": "4A",
+      "n": 19,
+      "p": 32,
+      "key": "2 3"
+    },
+    "3-20": {
+      "part": "4A",
+      "n": 20,
+      "p": 33,
+      "key": "4"
+    },
+    "3-21": {
+      "part": "4B",
+      "n": 1,
+      "p": 34,
+      "key": "A"
+    },
+    "3-22": {
+      "part": "4B",
+      "n": 2,
+      "p": 34,
+      "key": "D"
+    },
+    "3-23": {
+      "part": "4B",
+      "n": 3,
+      "p": 34,
+      "key": "D"
+    },
+    "3-24": {
+      "part": "4B",
+      "n": 4,
+      "p": 34,
+      "key": "A"
+    },
+    "3-25": {
+      "part": "4B",
+      "n": 5,
+      "p": 35,
+      "key": "C"
+    },
+    "3-26": {
+      "part": "4B",
+      "n": 6,
+      "p": 35,
+      "key": "B"
+    },
+    "3-27": {
+      "part": "4B",
+      "n": 7,
+      "p": 35,
+      "key": "B"
+    },
+    "3-28": {
+      "part": "4B",
+      "n": 8,
+      "p": 35,
+      "key": "C"
+    },
+    "3-29": {
+      "part": "4B",
+      "n": 9,
+      "p": 36,
+      "key": "D"
+    },
+    "3-30": {
+      "part": "4B",
+      "n": 10,
+      "p": 36,
+      "key": "A"
+    },
+    "3-31": {
+      "part": "4B",
+      "n": 11,
+      "p": 36,
+      "key": "6"
+    },
+    "3-32": {
+      "part": "4B",
+      "n": 12,
+      "p": 36,
+      "key": "B"
+    },
+    "3-33": {
+      "part": "4B",
+      "n": 13,
+      "p": 37,
+      "key": "B"
+    },
+    "3-34": {
+      "part": "4B",
+      "n": 14,
+      "p": 37,
+      "key": "4"
+    },
+    "3-35": {
+      "part": "4B",
+      "n": 15,
+      "p": 37,
+      "key": "5"
+    },
+    "3-36": {
+      "part": "4B",
+      "n": 16,
+      "p": 37,
+      "key": "0"
+    },
+    "3-37": {
+      "part": "4B",
+      "n": 17,
+      "p": 38,
+      "key": "4"
+    },
+    "3-38": {
+      "part": "4B",
+      "n": 18,
+      "p": 38,
+      "key": "B"
+    },
+    "3-39": {
+      "part": "4B",
+      "n": 19,
+      "p": 38,
+      "key": "100"
+    },
+    "3-40": {
+      "part": "4B",
+      "n": 20,
+      "p": 39,
+      "key": "5 6"
+    },
+    "4-1": {
+      "part": "5",
+      "n": 1,
+      "p": 40,
+      "key": "B"
+    },
+    "4-2": {
+      "part": "5",
+      "n": 2,
+      "p": 40,
+      "key": "A"
+    },
+    "4-3": {
+      "part": "5",
+      "n": 3,
+      "p": 40,
+      "key": "A"
+    },
+    "4-4": {
+      "part": "5",
+      "n": 4,
+      "p": 40,
+      "key": "A"
+    },
+    "4-5": {
+      "part": "5",
+      "n": 5,
+      "p": 40,
+      "key": "C"
+    },
+    "4-6": {
+      "part": "5",
+      "n": 6,
+      "p": 41,
+      "key": "B"
+    },
+    "4-7": {
+      "part": "5",
+      "n": 7,
+      "p": 41,
+      "key": "A"
+    },
+    "4-8": {
+      "part": "5",
+      "n": 8,
+      "p": 41,
+      "key": "C"
+    },
+    "4-9": {
+      "part": "5",
+      "n": 9,
+      "p": 41,
+      "key": "C"
+    },
+    "4-10": {
+      "part": "5",
+      "n": 10,
+      "p": 41,
+      "key": "D"
+    },
+    "4-11": {
+      "part": "5",
+      "n": 11,
+      "p": 42,
+      "key": "A"
+    },
+    "4-12": {
+      "part": "5",
+      "n": 12,
+      "p": 42,
+      "key": "B"
+    },
+    "4-13": {
+      "part": "5",
+      "n": 13,
+      "p": 42,
+      "key": "A"
+    },
+    "4-14": {
+      "part": "5",
+      "n": 14,
+      "p": 43,
+      "key": "B"
+    },
+    "4-15": {
+      "part": "5",
+      "n": 15,
+      "p": 43,
+      "key": "D"
+    },
+    "4-16": {
+      "part": "5",
+      "n": 16,
+      "p": 43,
+      "key": "C"
+    },
+    "4-17": {
+      "part": "5",
+      "n": 17,
+      "p": 44,
+      "key": "D"
+    },
+    "4-18": {
+      "part": "5",
+      "n": 18,
+      "p": 44,
+      "key": "D"
+    },
+    "4-19": {
+      "part": "5",
+      "n": 19,
+      "p": 44,
+      "key": "A"
+    },
+    "4-20": {
+      "part": "5",
+      "n": 20,
+      "p": 45,
+      "key": "C"
+    },
+    "5-1": {
+      "part": "6",
+      "n": 1,
+      "p": 46,
+      "key": "A"
+    },
+    "5-2": {
+      "part": "6",
+      "n": 2,
+      "p": 46,
+      "key": "B"
+    },
+    "5-3": {
+      "part": "6",
+      "n": 3,
+      "p": 46,
+      "key": "B"
+    },
+    "5-4": {
+      "part": "6",
+      "n": 4,
+      "p": 46,
+      "key": "D"
+    },
+    "5-5": {
+      "part": "6",
+      "n": 5,
+      "p": 47,
+      "key": "B"
+    },
+    "5-6": {
+      "part": "6",
+      "n": 6,
+      "p": 47,
+      "key": "A"
+    },
+    "5-7": {
+      "part": "6",
+      "n": 7,
+      "p": 47,
+      "key": "A"
+    },
+    "5-8": {
+      "part": "6",
+      "n": 8,
+      "p": 48,
+      "key": "B"
+    },
+    "5-9": {
+      "part": "6",
+      "n": 9,
+      "p": 48,
+      "key": "A"
+    },
+    "5-10": {
+      "part": "6",
+      "n": 10,
+      "p": 49,
+      "key": "A"
+    },
+    "5-11": {
+      "part": "6",
+      "n": 11,
+      "p": 49,
+      "key": "A"
+    },
+    "11-12": {
+      "part": "6",
+      "n": 12,
+      "p": 49,
+      "key": "1 10 8 6 5 12"
+    },
+    "11-13": {
+      "part": "6",
+      "n": 13,
+      "p": 49,
+      "key": "12 10 1 6 5 8"
+    },
+    "11-14": {
+      "part": "6",
+      "n": 14,
+      "p": 50,
+      "key": "8 1 6 5 10 12"
+    },
+    "11-15": {
+      "part": "6",
+      "n": 15,
+      "p": 50,
+      "key": "10 8 6 5 12 1"
+    },
+    "5-16": {
+      "part": "6",
+      "n": 16,
+      "p": 50,
+      "key": "Chỉ số 7"
+    },
+    "5-17": {
+      "part": "6",
+      "n": 17,
+      "p": 50,
+      "key": "Không tìm thấy"
+    },
+    "5-18": {
+      "part": "6",
+      "n": 18,
+      "p": 50,
+      "key": "Không tìm thấy"
+    },
+    "5-19": {
+      "part": "6",
+      "n": 19,
+      "p": 50,
+      "key": "Không tìm thấy"
+    },
+    "5-20": {
+      "part": "6",
+      "n": 20,
+      "p": 50,
+      "key": "Chỉ số 2"
+    },
+    "5-21": {
+      "part": "6",
+      "n": 21,
+      "p": 51,
+      "key": "Không tìm thấy"
+    },
+    "6-1": {
+      "part": "7A",
+      "n": 1,
+      "p": 52,
+      "key": "B"
+    },
+    "6-2": {
+      "part": "7A",
+      "n": 2,
+      "p": 52,
+      "key": "B"
+    },
+    "6-3": {
+      "part": "7A",
+      "n": 3,
+      "p": 52,
+      "key": "B"
+    },
+    "6-4": {
+      "part": "7A",
+      "n": 4,
+      "p": 52,
+      "key": "D"
+    },
+    "6-5": {
+      "part": "7A",
+      "n": 5,
+      "p": 52,
+      "key": "B"
+    },
+    "6-6": {
+      "part": "7A",
+      "n": 6,
+      "p": 53,
+      "key": "C"
+    },
+    "6-7": {
+      "part": "7A",
+      "n": 7,
+      "p": 53,
+      "key": "C"
+    },
+    "6-8": {
+      "part": "7A",
+      "n": 8,
+      "p": 53,
+      "key": "C"
+    },
+    "6-9": {
+      "part": "7A",
+      "n": 9,
+      "p": 53,
+      "key": "B"
+    },
+    "6-10": {
+      "part": "7A",
+      "n": 10,
+      "p": 53,
+      "key": "A"
+    },
+    "6-11": {
+      "part": "7A",
+      "n": 11,
+      "p": 54,
+      "key": "A"
+    },
+    "6-12": {
+      "part": "7A",
+      "n": 12,
+      "p": 54,
+      "key": "B"
+    },
+    "6-13": {
+      "part": "7A",
+      "n": 13,
+      "p": 54,
+      "key": "C"
+    },
+    "6-14": {
+      "part": "7A",
+      "n": 14,
+      "p": 54,
+      "key": "B"
+    },
+    "6-15": {
+      "part": "7A",
+      "n": 15,
+      "p": 55,
+      "key": "A"
+    },
+    "6-16": {
+      "part": "7A",
+      "n": 16,
+      "p": 55,
+      "key": "B"
+    },
+    "6-17": {
+      "part": "7A",
+      "n": 17,
+      "p": 55,
+      "key": "B"
+    },
+    "6-18": {
+      "part": "7A",
+      "n": 18,
+      "p": 56,
+      "key": "A"
+    },
+    "6-19": {
+      "part": "7A",
+      "n": 19,
+      "p": 56,
+      "key": "D"
+    },
+    "6-20": {
+      "part": "7A",
+      "n": 20,
+      "p": 56,
+      "key": "A"
+    },
+    "6-21": {
+      "part": "7B",
+      "n": 1,
+      "p": 57,
+      "key": "C"
+    },
+    "6-22": {
+      "part": "7B",
+      "n": 2,
+      "p": 57,
+      "key": "C"
+    },
+    "6-23": {
+      "part": "7B",
+      "n": 3,
+      "p": 57,
+      "key": "C"
+    },
+    "6-24": {
+      "part": "7B",
+      "n": 4,
+      "p": 57,
+      "key": "C"
+    },
+    "6-25": {
+      "part": "7B",
+      "n": 5,
+      "p": 57,
+      "key": "B"
+    },
+    "6-26": {
+      "part": "7B",
+      "n": 6,
+      "p": 58,
+      "key": "B"
+    },
+    "6-27": {
+      "part": "7B",
+      "n": 7,
+      "p": 58,
+      "key": "C"
+    },
+    "6-28": {
+      "part": "7B",
+      "n": 8,
+      "p": 58,
+      "key": "D"
+    },
+    "6-29": {
+      "part": "7B",
+      "n": 9,
+      "p": 58,
+      "key": "A"
+    },
+    "6-30": {
+      "part": "7B",
+      "n": 10,
+      "p": 58,
+      "key": "A"
+    },
+    "6-31": {
+      "part": "7B",
+      "n": 11,
+      "p": 59,
+      "key": "D"
+    },
+    "6-32": {
+      "part": "7B",
+      "n": 12,
+      "p": 59,
+      "key": "A"
+    },
+    "6-33": {
+      "part": "7B",
+      "n": 13,
+      "p": 59,
+      "key": "A"
+    },
+    "6-34": {
+      "part": "7B",
+      "n": 14,
+      "p": 60,
+      "key": "B"
+    },
+    "6-35": {
+      "part": "7B",
+      "n": 15,
+      "p": 60,
+      "key": "B"
+    },
+    "6-36": {
+      "part": "7B",
+      "n": 16,
+      "p": 60,
+      "key": "D"
+    },
+    "6-37": {
+      "part": "7B",
+      "n": 17,
+      "p": 61,
+      "key": "A"
+    },
+    "6-38": {
+      "part": "7B",
+      "n": 18,
+      "p": 61,
+      "key": "A"
+    },
+    "6-39": {
+      "part": "7B",
+      "n": 19,
+      "p": 61,
+      "key": "D"
+    },
+    "6-40": {
+      "part": "7B",
+      "n": 20,
+      "p": 62,
+      "key": "B"
+    },
+    "7-1": {
+      "part": "8",
+      "n": 1,
+      "p": 63,
+      "key": "B"
+    },
+    "7-2": {
+      "part": "8",
+      "n": 2,
+      "p": 63,
+      "key": "B"
+    },
+    "7-3": {
+      "part": "8",
+      "n": 3,
+      "p": 63,
+      "key": "B"
+    },
+    "7-4": {
+      "part": "8",
+      "n": 4,
+      "p": 64,
+      "key": "B"
+    },
+    "7-5": {
+      "part": "8",
+      "n": 5,
+      "p": 64,
+      "key": "B"
+    },
+    "7-6": {
+      "part": "8",
+      "n": 6,
+      "p": 64,
+      "key": "B"
+    },
+    "7-7": {
+      "part": "8",
+      "n": 7,
+      "p": 65,
+      "key": "B"
+    },
+    "7-8": {
+      "part": "8",
+      "n": 8,
+      "p": 65,
+      "key": "B"
+    },
+    "7-9": {
+      "part": "8",
+      "n": 9,
+      "p": 65,
+      "key": "A"
+    },
+    "7-10": {
+      "part": "8",
+      "n": 10,
+      "p": 66,
+      "key": "A"
+    },
+    "7-11": {
+      "part": "8",
+      "n": 11,
+      "p": 66,
+      "key": "A"
+    },
+    "7-12": {
+      "part": "8",
+      "n": 12,
+      "p": 66,
+      "key": "A"
+    },
+    "7-13": {
+      "part": "8",
+      "n": 13,
+      "p": 67,
+      "key": "1 3 4"
+    },
+    "7-14": {
+      "part": "8",
+      "n": 14,
+      "p": 67,
+      "key": "B"
+    },
+    "7-15": {
+      "part": "8",
+      "n": 15,
+      "p": 68,
+      "key": "A"
+    },
+    "7-16": {
+      "part": "8",
+      "n": 16,
+      "p": 68,
+      "key": "A"
+    },
+    "7-17": {
+      "part": "8",
+      "n": 17,
+      "p": 69,
+      "key": "B"
+    },
+    "7-18": {
+      "part": "8",
+      "n": 18,
+      "p": 69,
+      "key": "B"
+    },
+    "7-19": {
+      "part": "8",
+      "n": 19,
+      "p": 70,
+      "key": "C"
+    },
+    "7-20": {
+      "part": "8",
+      "n": 20,
+      "p": 70,
+      "key": "A"
+    },
+    "7-21": {
+      "part": "8",
+      "n": 21,
+      "p": 70,
+      "key": "B"
+    },
+    "7-22": {
+      "part": "8",
+      "n": 22,
+      "p": 71,
+      "key": "Hành vi không xác định"
+    },
+    "7-23": {
+      "part": "8",
+      "n": 23,
+      "p": 71,
+      "key": "B"
+    },
+    "7-24": {
+      "part": "8",
+      "n": 24,
+      "p": 71,
+      "key": "C"
+    },
+    "7-25": {
+      "part": "8",
+      "n": 25,
+      "p": 71,
+      "key": "C"
+    },
+    "7-26": {
+      "part": "8",
+      "n": 26,
+      "p": 72,
+      "key": "Hành vi không xác định"
+    },
+    "7-27": {
+      "part": "8",
+      "n": 27,
+      "p": 72,
+      "key": "A"
+    },
+    "7-28": {
+      "part": "8",
+      "n": 28,
+      "p": 72,
+      "key": "A"
+    },
+    "7-29": {
+      "part": "8",
+      "n": 29,
+      "p": 73,
+      "key": "B"
+    },
+    "7-30": {
+      "part": "8",
+      "n": 30,
+      "p": 73,
+      "key": "B"
+    },
+    "7-31": {
+      "part": "8",
+      "n": 31,
+      "p": 74,
+      "key": "B"
+    },
+    "7-32": {
+      "part": "8",
+      "n": 32,
+      "p": 74,
+      "key": "C"
+    },
+    "7-33": {
+      "part": "8",
+      "n": 33,
+      "p": 75,
+      "key": "A"
+    },
+    "7-34": {
+      "part": "8",
+      "n": 34,
+      "p": 75,
+      "key": "C"
+    },
+    "7-35": {
+      "part": "8",
+      "n": 35,
+      "p": 75,
+      "key": "C"
+    },
+    "7-36": {
+      "part": "8",
+      "n": 36,
+      "p": 76,
+      "key": "B"
+    },
+    "7-37": {
+      "part": "8",
+      "n": 37,
+      "p": 76,
+      "key": "A"
+    },
+    "7-38": {
+      "part": "8",
+      "n": 38,
+      "p": 77,
+      "key": "C"
+    },
+    "7-39": {
+      "part": "8",
+      "n": 39,
+      "p": 77,
+      "key": "A"
+    },
+    "7-40": {
+      "part": "8",
+      "n": 40,
+      "p": 78,
+      "key": "A"
+    }
+  }
+}

@@ -2,6 +2,7 @@
 import argparse,base64,collections,json,re,subprocess,shutil,zipfile
 from pathlib import Path
 from html import escape
+from supplement import extend
 parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--pdf',action='store_true',help='Regenerate study PDFs with Chrome before packaging')
 args=parser.parse_args()
@@ -113,6 +114,8 @@ def text(p):return Path('src',p).read_text(encoding='utf8')
 def b64(p):return base64.b64encode(Path('src',p).read_bytes()).decode()
 
 data=dict(Q=Q,S=S,L=L,**json.loads(text('course.json')))
+extend(data)
+print('Tổng',len(Q),collections.Counter(q['diff'] for q in Q))
 payload=json.dumps(data,ensure_ascii=False)
 Path('src/ready.json').write_text(payload,encoding='utf8')
 if args.pdf:
@@ -125,7 +128,7 @@ licenses=['node_modules/framework7/LICENSE','node_modules/framework7-icons/LICEN
 licenses.extend('node_modules/@lezer/'+lib+'/LICENSE' for lib in ['common','lr','highlight','cpp'])
 html=text('app.html')
 for marker,content in {
-    '/*LABCSS*/':text('lab.css'), '/*LABJS*/':text('lab.js'),
+    '/*LABCSS*/':text('lab.css'), '/*LABJS*/':text('lab.js')+'\n'+text('walkthrough.js'),
     '/*F7*/':text('node_modules/framework7/framework7.min.css'),
     'ICON64':b64('node_modules/framework7-icons/fonts/Framework7Icons-Regular.woff2'),
     'ZIP64':b64('wcc.zip'), '/*WORKER*/':json.dumps(text('run.min.js')).replace('</','<\\/'),

@@ -1,6 +1,6 @@
 """python -X utf8 src/check_calculations.py
 
-Kiểm tra 44 câu tự tính. Chỉ đọc văn bản JSON, không dịch hay chạy mã C.
+Kiểm tra 48 câu tự tính. Chỉ đọc văn bản JSON, không dịch hay chạy mã C.
 Mô hình từng bài độc lập với khóa chấm. Với văn xuôi, đối chiếu các số
 theo thứ tự và các ý chính đã đọc thủ công, không suy diễn ngôn ngữ tự do.
 """
@@ -198,7 +198,7 @@ def searching(q, errors):
 def check_case(q, models, errors, warnings):
     key = q['id']
     if key not in models:
-        if key in {'5-12', '5-13', '5-14', '5-15'}:
+        if key.startswith('11-') or key in {'5-12', '5-13', '5-14', '5-15'}:
             return sorting(q, errors)
         return searching(q, errors)
     answer, why, rule, example, cue = models[key]
@@ -242,11 +242,11 @@ def main():
     data = json.loads(Path(__file__).with_name('ready.json').read_text(encoding='utf-8'))
     questions = [q for q in data['Q'] if q.get('add') is True]
     models = {**loops(), **arrays()}
-    expected = set(models) | {f'5-{n}' for n in range(12, 22)}
+    expected = set(models) | {f'5-{n}' for n in range(12, 22)} | {f'11-{n}' for n in range(12,16)}
     found = {q['id'] for q in questions}
-    invalid = len(questions) != 44 or found != expected
+    invalid = len(questions) != len(expected) or found != expected
     if invalid:
-        print(f'Cần đúng 44 ID duy nhất, có {len(questions)} câu, thiếu {expected - found}, thừa {found - expected}')
+        print(f'Cần đúng {len(expected)} ID duy nhất, có {len(questions)} câu, thiếu {expected - found}, thừa {found - expected}')
     failures = cautions = 0
     for q in questions:
         key = q['id']

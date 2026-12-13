@@ -19,6 +19,8 @@
 !/src/app.html
 !/src/lab.css
 !/src/lab.js
+!/src/walkthrough.js
+!/src/check_walkthrough.py
 !/src/runner.js
 !/src/instrument.js
 !/src/teaching.js
@@ -26,6 +28,11 @@
 !/src/xcc.LICENSE
 !/src/package*.json
 !/src/build.py
+!/src/import_pdfs.py
+!/src/supplement.json
+!/src/supplement.py
+!/src/selected.txt
+!/src/check_supplement.py
 !/src/check.py
 !/src/check_calculations.py
 !/src/printdocs.py

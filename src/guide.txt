@@ -1,4 +1,4 @@
-ÔN CUỐI KỲ PHƯƠNG PHÁP LẬP TRÌNH — 506 CÂU
+ÔN CUỐI KỲ PHƯƠNG PHÁP LẬP TRÌNH — 540 CÂU
 Nguyễn Minh Hiếu - Hệ thống Thông tin
 Astra 6.3 High hân hạnh đồng hành cùng chương trình
 
@@ -7,7 +7,9 @@ https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/
 
 Nếu chỉ còn ít thời gian, đọc OnNhanh.pdf (4 trang), làm bộ Ôn nhanh 20 câu rồi chọn Ôn lại câu sai. Mở Bộ đề để lọc câu Đáng lưu tâm hoặc chọn theo từng tệp gốc. Tiến độ được lưu trong trình duyệt, riêng cho từng bản và từng thiết bị.
 
-Chọn một phương án để xem kết quả, lời giải, ví dụ và đáp án nguồn. Với câu có nhiều đáp án hợp lệ, chỉ cần chọn một đáp án được chấp nhận. X là lựa chọn bổ sung khi đề thiếu dữ kiện hoặc không có đáp án hoàn toàn đúng. 44 câu tự tính có phương án soạn thêm. Xem các giả định C17 trong Báo cáo.
+Trong Bộ đề, chọn 01 để làm 30 câu dễ mắc bẫy trong khoảng 45 phút. Bộ 02 tổng hợp 261 câu, trong đó 257 câu dùng chung tiến độ với các đề cũ. Bốn bài sắp xếp dùng dãy sáu số có thể luyện riêng. Tên ZIP và báo cáo vẫn có số 506 để giữ liên kết cũ.
+
+Chọn một phương án để xem kết quả, lời giải, ví dụ và đáp án nguồn. Với câu có nhiều đáp án hợp lệ, chỉ cần chọn một đáp án được chấp nhận. X là lựa chọn bổ sung khi đề thiếu dữ kiện hoặc không có đáp án hoàn toàn đúng. 48 câu tự tính có phương án soạn thêm. Xem các giả định C17 trong Báo cáo.
 
 Chọn Chạy C hoặc Chạy thử bên cạnh đoạn mã. Kéo thanh tiêu đề để di chuyển cửa sổ, kéo góc dưới phải để đổi kích thước. Dùng dấu trừ để thu nhỏ, nút vuông để phóng to và dấu × để đóng. Điền dữ liệu đầu vào trước khi chạy. Trình chạy tự dừng sau 5 giây. Kết quả máy chạy không chứng minh mã có hành vi xác định.
 
@@ -15,6 +17,10 @@ BaoCao-506.pdf có đề, lựa chọn, lời giải, ví dụ và mức ưu ti�
 DoiChieu.pdf ghi riêng các trường hợp cần xem lại, bao gồm đáp án khác nguồn và câu phụ thuộc giả định.
 
 KHI MUỐN HIỂU TỪNG DÒNG C
+Bên dưới Cách giải, mở Bảng chạy tay từng bước hoặc Bảng suy luận từng bước. Trong Báo cáo, tìm mã 7-13 để xem vì sao chương trình in 1 3 4. Dòng màu xanh là lệnh in, màu cam đánh dấu chỗ chuyển hướng như break.
+
+Bên trong Chạy C, bật Giải thích, chọn Chạy mã rồi mở Chạy tay. Chạm số bước để xem đúng dòng lệnh. Với điều kiện đơn giản như i++ < 3, so sánh dùng giá trị cũ và biến vẫn tăng khi điều kiện sai. Nếu không có dấu vết phù hợp, hãy xem Chú thích.
+
 Bật Giải thích trước khi chạy. Nhẹ nêu mục đích, Bình thường giải thích điều kiện và dữ liệu, Cao đi sâu vào toán tử, kiểu và định dạng. Có thể đổi mức sau khi chạy để đọc thêm.
 
 Ở Chú thích, chọn một phần kết quả để đến bước đã in ra nó. Ở Từng bước, dùng Trước, Tiếp hoặc kéo thanh trượt. Chọn số dòng để quay lại sửa mã. Nếu tắt Giải thích, chương trình chỉ chạy bản gốc.
