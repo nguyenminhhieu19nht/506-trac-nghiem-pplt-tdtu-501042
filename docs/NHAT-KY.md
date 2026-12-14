@@ -1,5 +1,13 @@
 # Nhật ký dự án · PPLT TDTU 501042
 
+## Cập nhật sau buổi thi ngày 14/12/2026
+
+Đã thêm nhật ký của tác giả tại Báo cáo → Về dự án → Nhật ký và trang 250 của bản PDF tổng hợp lưu riêng trên máy. Nhận xét về độ khó và tỷ lệ câu hỏi thuộc trải nghiệm của lớp tác giả trong học kỳ I năm học 2026–2027. Hai ví dụ Charge và Hold lấy từ các mẫu 02 và 06 ở trang 9 của đề ELIT.
+
+Đã cập nhật dòng ghi công trong ứng dụng, ba PDF và gói ZIP. `src/check_release.py` kiểm tra được đường dẫn mở nhật ký trên màn hình rộng 390 px và đối chiếu đủ 540 câu cùng 127 mục cần xem lại. Bản tổng hợp dùng một phông Times New Roman, chữ đen, đã so nội dung với cả ba PDF.
+
+## Bản phát hành trước khi thêm nhật ký
+
 Mốc chốt ứng dụng: **14/12/2026 · `a93027a167685bb1256c64aed7112c5d76eff11f`**. [Trang học](https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/) · [Bản nguồn đúng mốc](https://github.com/nguyenminhhieu19nht/506-trac-nghiem-pplt-tdtu-501042/tree/a93027a) · [Bàn giao](BAN-GIAO.md) · [Quy trình và dữ liệu](CAM-NANG-WEB-TRAC-NGHIEM.md).
 
 Đây là nhật ký kỹ thuật tổng hợp từ lịch sử Git, thông tin bàn giao từ các phiên trước và phép đo của lần phát hành. Thời gian Git tính theo UTC+7, giờ Pages ghi UTC nếu có chữ Z. Các phiên cũ chỉ còn một phần nội dung; không có bản ghi nguyên văn của mọi lệnh, kết quả GCC hay mọi lần dịch vụ gián đoạn. Không dùng kết quả được kể lại để thay cho kiểm định hiện tại.

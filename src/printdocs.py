@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright
 
 SRC = Path(__file__).resolve().parent
 OUTPUT = SRC.parent / 'OnThi'
-CREDIT = 'Tạo bởi Nguyễn Minh Hiếu - Hệ thống Thông tin · Astra 6.3 High hân hạnh đồng hành cùng chương trình'
+CREDIT = 'Nguyễn Minh Hiếu - Hệ thống Thông tin'
 LEGEND = ('Nhiều chữ cái ghi các lựa chọn được chấp nhận. '
           '<b>X</b> nghĩa là không có đáp án hoàn toàn đúng hoặc đề thiếu dữ kiện.')
 

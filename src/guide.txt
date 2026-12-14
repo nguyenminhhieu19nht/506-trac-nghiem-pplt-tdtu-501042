@@ -1,6 +1,5 @@
 ÔN CUỐI KỲ PHƯƠNG PHÁP LẬP TRÌNH — 540 CÂU
 Nguyễn Minh Hiếu - Hệ thống Thông tin
-Astra 6.3 High hân hạnh đồng hành cùng chương trình
 
 Giải nén toàn bộ ZIP, mở PPLT.html bằng Chrome hoặc Edge trên máy tính. Giữ ba PDF trong cùng thư mục để mở từ mục Bộ đề hoặc Báo cáo. Trang luyện thi và trình chạy C hoạt động ngoại tuyến. Nếu điện thoại chỉ hiện bản xem trước của tệp HTML, mở bản web trong trình duyệt.
 https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/

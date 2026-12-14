@@ -2,7 +2,7 @@
 
 **[Vào ôn thi ngay](https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/)** · [Tải ZIP ngoại tuyến](https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/PPLT-506.zip) · [Hướng dẫn có hình](docs/huong-dan.md) · [English](docs/README.en.md)
 
-Ứng dụng ôn tập **Phương pháp lập trình (C)** của Trường Đại học Tôn Đức Thắng — mã học phần **501042**. Do **Nguyễn Minh Hiếu – Hệ thống Thông tin** biên soạn với sự đồng hành của **Astra 6.3 High**.
+Ứng dụng ôn tập **Phương pháp lập trình (C)** của Trường Đại học Tôn Đức Thắng — mã học phần **501042**. Do **Nguyễn Minh Hiếu – Hệ thống Thông tin** biên soạn.
 
 Gửi các bạn khóa sau, nếu chỉ còn một buổi để ôn, hãy bắt đầu với **Ôn nhanh 20 câu**. Khi gặp đoạn C khó, thử ghi kết quả ra giấy rồi dùng **Chạy C** để tìm dòng đầu tiên mà máy chạy khác với dự đoán của bạn.
 
@@ -76,4 +76,4 @@ Mức *Có thể bỏ qua / Thấp / Trung bình / Cao / Đáng lưu tâm* là g
 
 **Chúc các bạn ôn tập hiệu quả, bình tĩnh đọc từng dòng code và may mắn trong kỳ thi!**
 
-*Nguyễn Minh Hiếu – Hệ thống Thông tin · Astra 6.3 High hân hạnh đồng hành cùng chương trình.*
+*Nguyễn Minh Hiếu – Hệ thống Thông tin.*

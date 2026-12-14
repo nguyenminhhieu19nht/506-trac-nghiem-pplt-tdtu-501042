@@ -20,7 +20,7 @@ def check_print():
     for name in PDFS:
         with pymupdf.open(ROOT/'OnThi'/name) as doc:
             pages = [p.get_text() for p in doc]
-        assert all('Nguyễn Minh Hiếu' in p and 'Astra 6.3 High' in p for p in pages)
+        assert all('Nguyễn Minh Hiếu - Hệ thống Thông tin' in p and 'đồng hành cùng chương trình' not in p for p in pages)
         print(name, len(pages), 'pages')
         if name == 'OnNhanh.pdf':
             assert len(pages) == 4
@@ -67,6 +67,13 @@ def offline(page):
     page.get_by_text('Trộn 30 câu', exact=True).click()
     assert page.evaluate('new Set(list).size===30 && list.every(q=>q.l>=3)')
     page.locator('nav button').nth(2).click()
+    assert page.locator('#journal summary').is_hidden()
+    page.get_by_text('Về dự án', exact=True).click()
+    assert page.locator('#journal .entry').is_hidden()
+    page.get_by_text('Nhật ký', exact=True).click()
+    entry = page.locator('#journal .entry')
+    assert entry.is_visible() and '14/12/2026' in entry.inner_text()
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     page.locator('button').filter(has_text='Xem các câu chấm khác').click()
     assert page.evaluate('found.length') == 58
     page.locator('#more').click()

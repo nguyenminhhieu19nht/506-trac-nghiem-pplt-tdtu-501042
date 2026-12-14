@@ -19,6 +19,8 @@ Chỉ học: mở `OnThi/PPLT.html` trực tiếp. Muốn kiểm thử bản đ�
 
 ## 2. Bản đồ tệp và nơi sửa
 
+Ghi công Nguyễn Minh Hiếu - Hệ thống Thông tin trên web, tài liệu và gói ngoại tuyến. Nhật ký cá nhân nằm trong `#projectInfo` ở `src/app.html`. Giữ mục này thu gọn trong Báo cáo → Về dự án → Nhật ký. Khi dàn bản PDF tổng hợp để tác giả tự chia sẻ, dùng cùng nội dung ở trang cuối và giữ lưu ý về phạm vi học kỳ.
+
 | Phạm vi | Đọc/sửa | Vai trò và lưu ý |
 |---|---|---|
 | Web công khai | `index.html`, `.nojekyll` | Chuyển tới `OnThi/PPLT.html`. Pages phục vụ `main:/`. Không đổi tên kho, tệp ZIP, báo cáo, đường dẫn HTML để giữ link cũ. |

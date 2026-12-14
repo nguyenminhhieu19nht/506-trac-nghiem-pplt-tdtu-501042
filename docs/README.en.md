@@ -2,7 +2,7 @@
 
 **[Start studying](https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/)** · [Download the offline ZIP](https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/PPLT-506.zip) · [Tiếng Việt](../README.md)
 
-Nguyễn Minh Hiếu – Information Systems prepared this Vietnamese study app for the Programming Methodology course at Ton Duc Thang University with support from Astra 6.3 High. GitHub Pages hosts the app independently of the author's computer. No account is required.
+Nguyễn Minh Hiếu – Information Systems prepared this Vietnamese study app for the Programming Methodology course at Ton Duc Thang University. GitHub Pages hosts the app independently of the author's computer. No account is required.
 
 ## Study online or offline
 
