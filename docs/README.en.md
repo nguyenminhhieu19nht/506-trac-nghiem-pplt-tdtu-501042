@@ -45,6 +45,8 @@ The 540 questions come from eleven exercise files with a ten-topic syllabus. Ori
 
 ## Build and check
 
+Vietnamese maintainer resources: [handoff and file map](BAN-GIAO.md), [release log and hashes](NHAT-KY.md), [reusable quiz project handbook with the full bank](CAM-NANG-WEB-TRAC-NGHIEM.md). After editing the bank, run `python -X utf8 src/export_handbook.py` after the build to refresh the handbook appendix.
+
 `index.html` opens `OnThi/PPLT.html`. The three PDFs live in `OnThi/`. The root ZIP contains those four files and the [quick guide](../src/guide.txt). Use Python 3.11+, Node.js 20+ and npm from the repository root. The default build reuses existing PDFs.
 
 ```bash

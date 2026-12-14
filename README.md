@@ -65,6 +65,9 @@ Mức *Có thể bỏ qua / Thấp / Trung bình / Cao / Đáng lưu tâm* là g
 
 ## Kiểm tra và cập nhật
 
+- [Bàn giao cho người tiếp quản](docs/BAN-GIAO.md) · [Nhật ký, kết quả kiểm thử và SHA-256](docs/NHAT-KY.md)
+- [Cẩm nang làm web trắc nghiệm cho môn khác](docs/CAM-NANG-WEB-TRAC-NGHIEM.md) — từng bước, ví dụ ngoài lập trình và toàn bộ dữ liệu mẫu 540 câu trong một tệp Markdown.
+
 `src/check_calculations.py` kiểm định riêng 48 câu tự tính bằng cách mô phỏng phép tính. `src/check_supplement.py` kiểm tra các bộ bổ sung, chấm điểm và các ví dụ chạy C trong Chrome ngoại tuyến. Xem [ghi chú đối chiếu](docs/huong-dan.md#doi-chieu) về những câu cần đọc kỹ.
 
 [Hướng dẫn tạo lại web, PDF và ZIP](docs/huong-dan.md#tao-ban-moi) dành cho các bạn muốn cập nhật nội dung. Bản ZIP kèm [hướng dẫn đọc nhanh](src/guide.txt). Khi đề xuất chỉnh sửa qua [pull request](https://github.com/nguyenminhhieu19nht/506-trac-nghiem-pplt-tdtu-501042/pulls), hãy ghi tên bộ đề, mã câu, trang và lý do.

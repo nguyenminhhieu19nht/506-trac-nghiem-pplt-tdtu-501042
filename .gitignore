@@ -37,6 +37,7 @@
 !/src/check_supplement.py
 !/src/check.py
 !/src/check_release.py
+!/src/export_handbook.py
 !/src/check_calculations.py
 !/src/printdocs.py
 !/src/course.json
