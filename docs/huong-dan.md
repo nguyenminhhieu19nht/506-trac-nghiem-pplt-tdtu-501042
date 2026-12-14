@@ -13,7 +13,9 @@ Tiến độ được lưu trên trình duyệt đang dùng. Bản ngoại tuy�
 <a id="doi-chieu"></a>
 ## Đối chiếu đề bổ sung
 
-Trong **Bộ đề**, chọn **Luyện 34 câu mới** hoặc làm riêng từng đề. Khi tra cứu trong **Báo cáo**, nhập mã như `10-19` để đến đúng câu. Mở **Ghi chú gốc và đối chiếu** để xem số trang và đáp án trong PDF 02 của các câu dùng chung.
+Trong **Bộ đề**, chọn **Ôn 193 câu ưu tiên** để làm 74 câu Đáng lưu tâm trước, tiếp đến 119 câu Cao. Bộ này lấy từ hai PDF bổ sung. **Luyện 34 câu mới** chỉ gồm các mã vừa thêm. Khi tra cứu trong **Báo cáo**, nhập mã như `10-19` để đến đúng câu. Mở **Ghi chú gốc và đối chiếu** để xem số trang và đáp án trong PDF 02 của các câu dùng chung.
+
+**Ôn lại câu sai** xóa lựa chọn sai trong các câu được đưa vào lượt ôn để bạn trả lời lại. **Làm lại bộ này** xóa toàn bộ câu trả lời trong bộ sau khi bạn xác nhận. Một mã câu dùng chung kết quả ở mọi danh sách. Dấu trang vẫn được giữ.
 
 | Mã | Điểm cần kiểm tra |
 |---|---|
@@ -42,6 +44,25 @@ Chọn **Nhẹ** để đọc ý chính, **Bình thường** để theo dõi d�
 
 Kéo tiêu đề để di chuyển, kéo góc dưới phải để đổi cỡ cửa sổ. Các nút trên cùng dùng để thu nhỏ, phóng to và đóng. Chương trình tự dừng sau 5 giây. Một số thư viện cũ như `conio.h` không có trên WebAssembly.
 
+<a id="sua-loi"></a>
+## Khi mã C không biên dịch được
+
+Thử dán chương trình dưới đây vào **Soạn mã** rồi chọn **Chạy mã**.
+
+```c
+#include <stdio.h>
+int main(void) {
+    int n = 7 // số đầu
+    printf("%d", n);
+    return 0;
+}
+```
+
+1. Xem **Thông báo gốc**. Máy đọc tới `printf` ở dòng 4 mới phát hiện câu lệnh trước còn thiếu dấu `;`.
+2. Bấm **Đến dòng 3**. Đặt `;` sau số `7`, trước `//`. Phần sau `//` là chú thích nên viết dấu ở cuối dòng sẽ không có tác dụng.
+3. Nếu có nút **Áp dụng gợi ý**, web đã thử biên dịch bản sửa riêng và không nhận cảnh báo hay lỗi. Bấm **Hoàn tác** ngay sau khi áp dụng nếu muốn tự sửa. Chạy lại để kiểm tra đầu ra `7`.
+4. Với nhiều lỗi, xử lý lỗi đầu rồi chạy lại. Có trường hợp chỉ có lời giải thích hoặc thông báo gốc. Biên dịch thành công vẫn cần kiểm tra kết quả. Gợi ý lỗi hoạt động cả khi tắt **Giải thích**.
+
 <a id="tao-ban-moi"></a>
 ## Tạo lại web, PDF và ZIP
 
@@ -56,14 +77,16 @@ python -X utf8 src/check_calculations.py
 Khi sửa nội dung, dùng `src/raw.json` cho đề, `src/course.json` cho đề cương, `src/review.txt`, `src/study.txt` và `src/build.py` cho đáp án, `src/examplesA.txt` đến `src/examplesF.txt` cho ví dụ. `src/ready.json` được tạo tự động. Muốn cập nhật cả PDF và kiểm tra trong trình duyệt, cài Google Chrome và các gói npm ở trên rồi chạy các lệnh dưới đây.
 
 ```bash
-python -m pip install playwright
+python -m pip install playwright pymupdf
 python -X utf8 src/build.py --pdf
 python -X utf8 src/check_calculations.py
 python -X utf8 src/check.py
 python -X utf8 src/check_supplement.py
 python -X utf8 src/check_walkthrough.py
+python -X utf8 src/check_diagnostics.py
+python -X utf8 src/check_release.py
 ```
 
 `src/supplement.json` chứa dữ liệu đã trích từ hai đề bổ sung. `src/selected.txt` chứa đáp án chấm, mức ôn, lời giải và ví dụ cho 30 câu. `src/supplement.py` ghép các nguồn, gắn ghi chú và tính các lượt sắp xếp. Nếu có hai PDF gốc và muốn trích lại, cài PyMuPDF rồi chạy `python -X utf8 src/import_pdfs.py "thư mục chứa hai PDF"` trước khi tạo lại tài liệu.
 
-Kiểm tra dàn trang khi máy dùng phông chữ khác. Bản gốc dùng Segoe UI và Consolas trên Windows. GitHub Pages phục vụ thư mục gốc của nhánh `main`. Khi cập nhật, đưa cả tệp nguồn đã sửa, `src/ready.json`, các tệp đầu ra trong `OnThi/` và `PPLT-506.zip` lên cùng một phiên bản.
+Kiểm tra dàn trang khi máy dùng phông chữ khác. Bản gốc dùng Segoe UI và Consolas trên Windows. GitHub Pages phục vụ thư mục gốc của nhánh `main`. Khi cập nhật, đưa cả tệp nguồn đã sửa, `src/ready.json`, các tệp đầu ra trong `OnThi/` và `PPLT-506.zip` lên cùng một phiên bản. Sau khi Pages triển khai xong, chạy `python -X utf8 src/check_release.py --live` để so từng tệp công khai với bản trên máy và thử các luồng chính.

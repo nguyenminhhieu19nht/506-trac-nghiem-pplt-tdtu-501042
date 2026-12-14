@@ -7,7 +7,7 @@ https://nguyenminhhieu19nht.github.io/506-trac-nghiem-pplt-tdtu-501042/
 
 Nếu chỉ còn ít thời gian, đọc OnNhanh.pdf (4 trang), làm bộ Ôn nhanh 20 câu rồi chọn Ôn lại câu sai. Mở Bộ đề để lọc câu Đáng lưu tâm hoặc chọn theo từng tệp gốc. Tiến độ được lưu trong trình duyệt, riêng cho từng bản và từng thiết bị.
 
-Trong Bộ đề, chọn 01 để làm 30 câu dễ mắc bẫy trong khoảng 45 phút. Bộ 02 tổng hợp 261 câu, trong đó 257 câu dùng chung tiến độ với các đề cũ. Bốn bài sắp xếp dùng dãy sáu số có thể luyện riêng. Tên ZIP và báo cáo vẫn có số 506 để giữ liên kết cũ.
+Trong Bộ đề, chọn Ôn 193 câu ưu tiên để học 74 câu Đáng lưu tâm trước rồi tới 119 câu Cao của hai PDF. Chọn Luyện 34 câu mới nếu chỉ muốn làm phần bổ sung. Đề 01 có 30 câu dễ mắc bẫy, gợi ý 45 phút. Bộ 02 tổng hợp 261 câu, trong đó 257 câu dùng chung tiến độ với các đề cũ. Bốn bài sắp xếp dùng dãy sáu số có thể luyện riêng. Tên ZIP và báo cáo vẫn có số 506 để giữ liên kết cũ.
 
 Chọn một phương án để xem kết quả, lời giải, ví dụ và đáp án nguồn. Với câu có nhiều đáp án hợp lệ, chỉ cần chọn một đáp án được chấp nhận. X là lựa chọn bổ sung khi đề thiếu dữ kiện hoặc không có đáp án hoàn toàn đúng. 48 câu tự tính có phương án soạn thêm. Xem các giả định C17 trong Báo cáo.
 
@@ -26,5 +26,8 @@ Bật Giải thích trước khi chạy. Nhẹ nêu mục đích, Bình thườn
 Ở Chú thích, chọn một phần kết quả để đến bước đã in ra nó. Ở Từng bước, dùng Trước, Tiếp hoặc kéo thanh trượt. Chọn số dòng để quay lại sửa mã. Nếu tắt Giải thích, chương trình chỉ chạy bản gốc.
 
 Trang ghi tối đa 800 bước từ một bản sao có theo dõi, rồi kiểm tra đầu ra và mã thoát với bản gốc. Các bước có thể thiếu khi mã dùng macro, kiểu phức tạp, con trỏ hoặc cách in khác. Ghi chú cú pháp vẫn có thể xuất hiện ở những dòng không được chạy. Không dùng một lần chạy để kết luận về hành vi không xác định.
+
+KHI MÃ KHÔNG BIÊN DỊCH ĐƯỢC
+Đọc lỗi đầu tiên và bấm Đến dòng để đặt con trỏ ở vị trí gợi ý. Nếu máy báo ở printf, hãy xem dòng ngay phía trên có thiếu dấu chấm phẩy không. Mở Thông báo gốc để xem chi tiết. Chỉ khi bản sửa thử biên dịch sạch mới có nút Áp dụng gợi ý. Có thể Hoàn tác ngay sau khi áp dụng. Chạy mã lại và kiểm tra kết quả với dữ liệu đã biết.
 
 Bạn có thể gửi nguyên tệp ZIP cho người khác để họ học ngoại tuyến, không cần tài khoản.

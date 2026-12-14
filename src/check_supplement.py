@@ -23,6 +23,38 @@ def test_app(page):
       list:['0-1','7-1'],pos:1,picks:{'0-1':'B'},stars:{'7-1':true},title:'Đề cũ'}))""")
     page.reload()
     assert page.evaluate("cur().id==='7-1' && flag(cur()) && ok(byId.get('0-1'))")
+    # Audit the source keys independently of the app's scoring. Free responses
+    # are compared by text, not by the letters assigned to our added options.
+    rows=page.evaluate('''[...groups[10],...fullReview].sort((a,b)=>b.l-a.l)''')
+    assert len({q['id'] for q in rows})==291
+    exceptions={
+        '1-5':'D','1-15':'A','2-17':'X','2-29':'B','3-6':'X','3-8':'BD',
+        '3-34':'D','3-40':'C','4-10':'C','4-16':'X','5-1':'B',
+        '6-4':'CD','6-6':'BCD','6-19':'A','6-31':'ABCD','6-39':'AD',
+        '7-13':'X','7-22':'X','7-25':'X','7-26':'X','7-31':'X','7-32':'A',
+        '10-19':'X',
+    }
+    refs=json.loads((ROOT/'src/supplement.json').read_text(encoding='utf8'))['review']
+    for q in rows:
+        key=q['id']
+        if key in exceptions:
+            assert q['a']==exceptions[key] and q['diff'],key
+        elif q['f']==10:
+            assert q['k']==q['a'],key
+        elif q['f']==11:
+            assert q['o'][ord(q['a'])-65]==refs[key]['key'] and q['note'],key
+        elif q['add']:
+            answer=q['o'][ord(q['a'])-65]
+            if q['f']==5:
+                assert q['review']['key'].lower() in answer.lower(),key
+            else:
+                assert q['review']['key']==answer.removesuffix(' lần'),key
+        else:
+            assert q['a']==q['review']['key'],key
+    page.locator('nav button').nth(1).click()
+    page.get_by_text('Ôn 193 câu ưu tiên',exact=True).click()
+    assert page.evaluate('list.map(q=>q.l)')==[4]*74+[3]*119
+    assert page.evaluate('new Set(list).size')==193
     page.locator('nav button').nth(1).click()
     page.get_by_text('02 · Tổng hợp 261 câu',exact=True).first.click()
     ids = page.evaluate('list.map(q=>q.id)')

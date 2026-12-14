@@ -142,7 +142,11 @@ outdir=Path('OnThi')
 outdir.mkdir(exist_ok=True)
 (outdir/'PPLT.html').write_text(html,encoding='utf8',newline='\n')
 with zipfile.ZipFile('PPLT-506.zip.tmp','w',compression=zipfile.ZIP_DEFLATED) as z:
-    for file in ['PPLT.html','OnNhanh.pdf','BaoCao-506.pdf','DoiChieu.pdf']:
-        z.write(outdir/file,file)
-    z.write('src/guide.txt','DOC-TRUOC.txt')
+    # Ignore checkout timestamps so identical inputs yield a stable download.
+    for file in ['PPLT.html','OnNhanh.pdf','BaoCao-506.pdf','DoiChieu.pdf','DOC-TRUOC.txt']:
+        path=Path('src/guide.txt') if file.endswith('.txt') else outdir/file
+        info=zipfile.ZipInfo(file)
+        info.create_system=3
+        info.external_attr=0o100644 << 16
+        z.writestr(info,path.read_bytes(),compress_type=zipfile.ZIP_DEFLATED)
 Path('PPLT-506.zip.tmp').replace('PPLT-506.zip')

@@ -2,7 +2,8 @@ import {WASI,File,OpenFile,PreopenDirectory,ConsoleStdout,Directory} from '@bjor
 import {unzipSync} from 'fflate';
 import {instrument} from './instrument.js';
 import {teach} from './teaching.js';
-async function execute(files,code,input,observe){
+import {diagnose} from './diagnostics.js';
+async function execute(files,code,input,observe,compileOnly=false){
   const enc=new TextEncoder(),dec=new TextDecoder(),root=new Map(),work=new Map();
  let out='',stage='Biên dịch',diagnostics='';
  function write(bytes){out+=dec.decode(bytes,{stream:true});if(out.length>20000)throw Error('Dừng vì in quá 20.000 ký tự. Hãy kiểm tra điều kiện lặp.')}
@@ -22,14 +23,29 @@ async function execute(files,code,input,observe){
   }
   root.set('tmp',new Directory(new Map()));work.set('main.c',new File(enc.encode(code+'\n')));
   let status=await run(files['usr/bin/cc'],['/usr/bin/cc','-o','test.wasm','main.c'],'');
-  if(status||!work.has('test.wasm'))throw Error('Không thể tạo chương trình. Kiểm tra lỗi bên trên.');
+   if(status||!work.has('test.wasm'))throw Error('Không thể tạo chương trình. Kiểm tra lỗi bên trên.');
+   if(compileOnly)return {compiled:true,diagnostics:out};
   diagnostics=out;out='';stage='Thực thi';status=await run(work.get('test.wasm').data,['test.wasm'],input);
   return {out:out+dec.decode(),status,diagnostics};
  }catch(e){return {out:out.slice(0,3000)+'\n'+stage+' · '+e.message,error:true,stage,diagnostics}}
 }
 self.onmessage=async ({data:{zip,code,input,explain}})=>{
  const files=unzipSync(Uint8Array.from(atob(zip),c=>c.charCodeAt(0)));
- const original=await execute(files,code,input);
+  const original=await execute(files,code,input);
+  if(original.error&&original.stage==='Biên dịch'){
+    try{
+      const hint=diagnose(code,original.out);
+      original.hint=hint;
+      postMessage({original});
+      if(hint.patch){
+        const {from,to,text}=hint.patch;
+        const revised=code.slice(0,from)+text+code.slice(to);
+        const trial=await execute(files,revised,'',null,true);
+        hint.verified=!!trial.compiled&&!trial.diagnostics.trim();
+      }
+    }catch{original.warning='Chưa phân tích được vị trí lỗi. Xem thông báo gốc bên dưới.'}
+    postMessage(original);return;
+  }
  if(!explain){postMessage(original);return}
  postMessage({original});
  try{

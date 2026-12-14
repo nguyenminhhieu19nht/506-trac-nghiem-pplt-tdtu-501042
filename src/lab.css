@@ -1,4 +1,10 @@
 #pip [hidden]{display:none!important}
+#pip .fixCard{display:grid;grid-template-columns:minmax(0,1fr);gap:9px;padding:13px;border:1px solid var(--line);border-radius:14px;font-size:14px;background:var(--surface)}
+#pip .fixCard strong{color:var(--hot);font-size:16px}
+#pip .fixCard .code{min-height:0;margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+#pip .fixCard mark{background:#ffdb83;color:#241604;border-radius:2px}
+#pip .fixCard button{justify-self:start;margin:0}
+#pip .fixCard summary{color:var(--muted);cursor:pointer}
 #pip .lab{container-type:inline-size;overflow-wrap:anywhere}
 #pip .teachOptions,#pip .explainSwitch,#pip .labTabs{display:flex;align-items:center;gap:8px}
 #pip .teachOptions{justify-content:space-between;flex-wrap:wrap}

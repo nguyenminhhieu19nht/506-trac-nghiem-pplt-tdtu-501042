@@ -16,6 +16,29 @@ NOTES = {
     30: 'Giả sử int và struct căn 4 byte, trình biên dịch chỉ chèn lượng đệm cần thiết.',
 }
 
+# State the convention before grading when the original prompt admits two readings.
+ASSUMPTIONS = {
+    '1-5': 'Xét đoạn lệnh nằm trong thân hàm, đã có khai báo printf.',
+    '1-15': 'Xét đoạn lệnh nằm trong thân hàm, đã có khai báo printf.',
+    '2-17': 'Xét theo chuẩn C17, không dùng quy tắc kiểu ngầm định của C90.',
+    '2-29': 'Chọn mô tả luôn đúng theo C17, kể cả khi cách biểu diễn địa chỉ thay đổi.',
+    '3-6': 'Chọn phát biểu đúng trong mọi trường hợp theo C17.',
+    '3-14': 'Tính kích thước mảng với int 4 byte. Giả sử đã dùng %zu khi in.',
+    '3-32': 'Tính kích thước mảng với int 4 byte. Giả sử đã dùng %zu khi in.',
+    '4-13': 'Tính giá trị strlen(str). Khi in, giả sử đã thay %d bằng %zu.',
+    '5-1': 'Xét khi nào nên chọn thuật toán này cho một lần tìm kiếm.',
+    '6-19': 'Chọn hàm cho phép chỉ định vị trí đích trong phạm vi hợp lệ của tệp.',
+    '7-9': 'Đếm số lần chạy thân vòng lặp, kể cả khi thân là lệnh rỗng.',
+    '7-25': 'Xét điều C17 bảo đảm, kể cả khi chương trình không báo lỗi lúc chạy.',
+    '7-28': 'Chọn đúng dãy chữ số, bỏ qua khoảng cách giữa các chữ số trong lựa chọn.',
+    '7-30': 'Giả sử tệp nonexist.txt không tồn tại.',
+    '7-32': 'Xét mã nguyên văn theo C17. Chọn lỗi đầu tiên phải được chẩn đoán khi dịch.',
+    '10-3': 'Xét hai khai báo theo C17.',
+    '10-12': 'Giả sử cả hai con trỏ đều rộng 64 bit và một byte có 8 bit.',
+    '10-19': 'Chọn kết quả được chuẩn C17 bảo đảm cho toàn bộ chương trình.',
+    '10-23': 'Xét từng đoạn độc lập, đã khai báo các hàm thư viện cần dùng.',
+}
+
 
 def selected(rows):
     lines = (SRC/'selected.txt').read_text(encoding='utf8').splitlines()
@@ -80,6 +103,8 @@ def extend(data):
     qs.extend(variants(refs))
     for q in qs:
         key = q['id']
+        if key in ASSUMPTIONS:
+            q['ask']=ASSUMPTIONS[key]
         if key not in refs or q['f']==11:
             continue
         ref = refs[key]
@@ -94,6 +119,9 @@ def extend(data):
             extra+=' D chỉ hợp lý nếu tính cả trường hợp đặc biệt là về đầu tệp. Chấm theo yêu cầu chọn được vị trí.'
         if key=='1-39':
             extra+=' Bản tổng hợp đã sửa đáp án C trong ảnh thành B.'
+        if key=='7-13':
+            extra+=' Bản tổng hợp đính chính kết quả. Không có phương án A–D khớp nên chọn X.'
+            q['why']='Kết quả là 1 3 4. Khi i đang bằng 1, phép so sánh i++ == 1 đúng và i thành 2. break thoát khỏi while bên trong trước khi in 2. Vì 2 < 3, vòng do bắt đầu lượt mới và chỉ đặt lại j. Vòng trong in 3 rồi 4 trước khi chương trình kiểm tra điều kiện cuối do.'
         q['note'] = '\n'.join(filter(None,[q['note'],extra]))
         if not q['k']:
             if ref['key'] in ('A','B','C','D'):

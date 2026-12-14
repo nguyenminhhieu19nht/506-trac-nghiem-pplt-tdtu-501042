@@ -7,11 +7,43 @@ function lab(){
  <div class="teachOptions"><label class="explainSwitch"><input type="checkbox" id="explain" ${data.explain?'checked':''} onchange="toggleNotes(this.checked)">Giải thích</label><div id="density" class="labTabs">${levels.map((name,i)=>`<button onclick="density(${i+1})">${name}</button>`).join('')}</div></div>
  <div class="labTabs" id="labTabs"><button onclick="viewLab(0)">Soạn mã</button><button onclick="viewLab(1)">Chú thích</button><button onclick="viewLab(2)">Từng bước</button><button onclick="viewLab(3)">Chạy tay</button></div>
  <div id="codeEdit"><textarea class="mono" id="editor" aria-label="Mã C" spellcheck="false" autocapitalize="off" autocorrect="off" oninput="labCode=this.value;invalidateLab()">${esc(labCode)}</textarea><label for="stdin"><small>Dữ liệu vào · scanf, fgets, getchar</small></label><textarea spellcheck="false" class="mono" id="stdin" placeholder="Ví dụ 5 10" oninput="labIn=this.value;invalidateLab()">${esc(labIn)}</textarea></div>
- <div class="between"><b>Kết quả</b><small id="exitStatus"></small><button id="run" class="button button-fill" onclick="runC()">${icon('play_fill')} Chạy mã</button></div><pre id="stdout" class="code" role="status">Nhấn Chạy mã hoặc Ctrl + Enter.</pre>
+  <div class="between"><b>Kết quả</b><small id="exitStatus"></small><button id="run" class="button button-fill" onclick="runC()">${icon('play_fill')} Chạy mã</button></div>
+  <div id="fixPanel" hidden aria-live="polite"></div><pre id="stdout" class="code" role="status">Nhấn Chạy mã hoặc Ctrl + Enter.</pre>
  <div id="analysisPanel"></div><details class="small"><summary>Hướng dẫn · XCC / WebAssembly</summary>Kéo tiêu đề để di chuyển, kéo góc dưới bên phải để đổi kích thước. Chạy thử từ đề có thể thêm main, stdio.h và đổi nháy cong. Chương trình dùng tệp ảo, tự dừng sau 5 giây. Một số thư viện cũ như conio.h không có trên WebAssembly.<br>Chú thích giải thích cú pháp cả ở nhánh không chạy. Các bước được ghi từ bản sao có lệnh theo dõi. Trang chỉ hiện các bước khi đầu ra và mã thoát trùng bản gốc. Có thể thiếu bước với macro, biểu thức phức tạp, biến con trỏ hoặc thao tác mảng. Kết quả quan sát không chứng minh mã đúng chuẩn C.</details>`;
  viewLab(0);
 }
-function invalidateLab(){if(worker)stopRun();lesson=null;stepIndex=0;$('#exitStatus').textContent='';$('#stdout').textContent='Mã hoặc đầu vào đã đổi. Hãy chạy lại.';$('#analysisPanel').innerHTML='';updateControls()}
+function invalidateLab(){if(worker)stopRun();lesson=null;stepIndex=0;$('#exitStatus').textContent='';$('#stdout').textContent='Mã hoặc đầu vào đã đổi. Hãy chạy lại.';$('#analysisPanel').innerHTML='';clearFix();updateControls()}
+function clearFix(){const panel=$('#fixPanel');panel.hidden=true;panel.replaceChildren();$('#stdout').hidden=false}
+function focusFault(pos){
+ const editor=$('#editor');editor.focus();editor.setSelectionRange(pos,pos);
+ editor.scrollTop=Math.max(0,(labCode.slice(0,pos).split('\n').length-3)*parseFloat(getComputedStyle(editor).lineHeight));
+ $('#pip .lab').scrollTop=0;
+}
+function applyFix(){
+ const h=lesson?.hint,editor=$('#editor');if(!h?.verified||!h.patch||editor.value!==labCode)return;
+ const {from,to,text}=h.patch,old=labCode;
+ editor.setRangeText(text,from,to,'end');labCode=editor.value;invalidateLab();
+ $('#stdout').textContent='Đã áp dụng. Nhấn Chạy mã để kiểm tra kết quả.';
+ const undo=document.createElement('button');undo.className='link';undo.textContent='Hoàn tác';
+ undo.onclick=()=>{editor.value=labCode=old;invalidateLab();focusFault(h.pos??0)};
+ $('#fixPanel').hidden=false;$('#fixPanel').append(undo);focusFault(from+text.length);
+}
+function showFix(r){
+ const h=r.hint;if(!h)return;
+ const panel=$('#fixPanel');panel.hidden=false;$('#stdout').hidden=true;
+ const line=h.target?labCode.split('\n')[h.target-1]:'';
+ const column=h.target?h.pos-(labCode.lastIndexOf('\n',h.pos-1)+1):0;
+ const source=h.target?`<pre class="code">${esc(line.slice(0,column))}<mark>${esc(line[column]||'▏')}</mark>${esc(line.slice(column+1))}</pre>`:'';
+ panel.innerHTML=`<div class="fixCard"><strong>${esc(h.title)}</strong>
+ ${h.target?`<button id="toFault" class="link">Đến dòng ${h.target} · cột ${column+1} ›</button>${source}`:''}
+ <div>${esc(h.why)}</div><div><b>Cách sửa</b> · ${esc(h.how)}</div>
+ ${h.example?`<small>${h.verified?'Gợi ý đã kiểm tra':'Ví dụ tham khảo'}</small><pre class="code">${esc(h.example)}</pre>`:''}
+ ${h.verified?'<small>Bản gợi ý đã biên dịch được. Hãy chạy lại để kiểm tra kết quả.</small><button id="applyFix" class="button button-fill" onclick="applyFix()">Áp dụng gợi ý</button>':''}
+ ${h.multiple?'<small>Hãy sửa lỗi này trước. Một lỗi có thể kéo theo nhiều thông báo.</small>':''}
+ <details><summary>Thông báo gốc${h.reported?' · dòng '+h.reported:''}</summary><pre class="code">${esc(r.out)}</pre></details></div>`;
+ if(h.target)$('#toFault').onclick=()=>focusFault(h.pos);
+ const lab=$('#pip .lab');lab.scrollTop+=panel.getBoundingClientRect().top-lab.getBoundingClientRect().top-48;
+}
 function toggleNotes(on){data.explain=on;save();viewLab(on&&lesson?.notes?1:0);if(on&&lesson&&!lesson.notes)toast('Nhấn Chạy mã để ghi các bước.')}
 function density(n){data.density=n;save();viewLab(labTab)}
 function updateControls(){
@@ -62,7 +94,7 @@ function renderStep(){
 }
 function explainResult(){
  const r=lesson,steps=r.steps||[];
- if(r.error){const bad=r.out.match(/main\.c\((\d+)\):\s*([^\n]+)/);let hint='';if(bad){hint=/undeclared/.test(bad[2])?'Tên này chưa được khai báo. Kiểm tra kiểu, tên biến và tệp tiêu đề.':/expected/.test(bad[2])?'Kiểm tra dấu chấm phẩy và các cặp ngoặc ở dòng này và dòng trước.':'Đọc thông báo đầu tiên trước khi sửa các lỗi tiếp theo.'}return `<div class="runtimeNote hot">${bad?`<button class="link" onclick="editLine(${+bad[1]})">Sửa dòng ${bad[1]} ›</button> ${hint}`:'Lần chạy bị gián đoạn. Kiểm tra thông báo phía trên.'}</div>`}
+  if(r.error)return '<div class="runtimeNote hot">Chương trình đã biên dịch nhưng bị gián đoạn khi chạy. Xem thông báo phía trên.</div>';
  if(!steps.length)return '';
  const writes=steps.filter(s=>s.kind==='print'),total=steps.map(s=>s.printed||'').join(''),clipped=r.count>steps.length;
  const output=total===r.out&&writes.length&&!clipped?`<b>Vì sao có kết quả này?</b><div>${writes.length} lần ghi đầu ra, theo thứ tự bên dưới. Chọn một phần để xem đúng bước in.</div><div class="chunks">${steps.map((s,i)=>s.kind==='print'?`<button onclick="showStep(${i})" class="chunk"><small>Dòng ${s.line}</small><code>${esc(JSON.stringify(trimNote(s.printed,80)))}</code></button>`:'').join('')}</div>`:r.out?'Kết quả trên được lấy từ lần chạy gốc. Chỉ các lệnh in được nhận diện mới có ghi chú.':'Không có dữ liệu in ra. Xem các bước để kiểm tra nhánh nào đã chạy.';
@@ -89,11 +121,12 @@ function finishRun(r){
  $('#exitStatus').textContent=r.error?'Có lỗi':'Mã thoát '+r.status;
  if(!labOut)$('#stdout').textContent='(Không có đầu ra)';
  viewLab(1);
- if(!labTab)$('#pip .lab').scrollTop=$('#pip .lab').scrollHeight;
+ if(r.hint)showFix(r);
+ else if(!labTab)$('#pip .lab').scrollTop=$('#pip .lab').scrollHeight;
 }
 function runC(){
  if(worker){stopRun();lesson=null;viewLab(0);return}
- lesson=null;viewLab(0);let original=null;
+ lesson=null;clearFix();viewLab(0);let original=null;
  const url=URL.createObjectURL(new Blob([workerSource],{type:'text/javascript'}));
  try{
   worker=new Worker(url);const task=worker;$('#run').textContent='Dừng';$('#exitStatus').textContent='';$('#stdout').textContent='Đang biên dịch…';

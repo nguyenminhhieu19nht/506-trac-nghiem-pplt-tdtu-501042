@@ -22,6 +22,8 @@
 !/src/walkthrough.js
 !/src/check_walkthrough.py
 !/src/runner.js
+!/src/diagnostics.js
+!/src/check_diagnostics.py
 !/src/instrument.js
 !/src/teaching.js
 !/src/wcc.zip
@@ -34,6 +36,7 @@
 !/src/selected.txt
 !/src/check_supplement.py
 !/src/check.py
+!/src/check_release.py
 !/src/check_calculations.py
 !/src/printdocs.py
 !/src/course.json
