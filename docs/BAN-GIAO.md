@@ -19,7 +19,7 @@ Chỉ học: mở `OnThi/PPLT.html` trực tiếp. Muốn kiểm thử bản đ�
 
 ## 2. Bản đồ tệp và nơi sửa
 
-Ghi công Nguyễn Minh Hiếu - Hệ thống Thông tin trên web, tài liệu và gói ngoại tuyến. Trên web, căn giữa dòng “Môn: Phương pháp Lập trình (C)” ngay dưới tên tác giả. Nhật ký trong `#projectInfo` ở `src/app.html` là mục riêng, mở sẵn trong Báo cáo. Khi dàn bản PDF tổng hợp để tác giả tự chia sẻ, dùng cùng nội dung ở trang cuối và giữ lưu ý về phạm vi học kỳ.
+Ghi công Nguyễn Minh Hiếu - Hệ thống Thông tin trên web, tài liệu và gói ngoại tuyến. Trên web, căn giữa dòng “Môn: Phương pháp Lập trình (C)” ngay dưới tên tác giả. Nhật ký trong `#projectInfo` ở `src/app.html` là mục riêng trong Báo cáo. Luôn hiển thị tiêu đề và mặc định thu gọn nội dung cho đến khi người học nhấn vào tiêu đề. Khi dàn bản PDF tổng hợp để tác giả tự chia sẻ, dùng cùng nội dung ở trang cuối và giữ lưu ý về phạm vi học kỳ.
 
 | Phạm vi | Đọc/sửa | Vai trò và lưu ý |
 |---|---|---|

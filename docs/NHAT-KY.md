@@ -2,7 +2,7 @@
 
 ## Cập nhật sau buổi thi ngày 14/12/2026
 
-Nhật ký của tác giả hiện mở sẵn trong Báo cáo trên web và nằm ở trang 250 của bản PDF tổng hợp lưu riêng trên máy. Nhận xét về độ khó và tỷ lệ câu hỏi thuộc trải nghiệm của lớp tác giả trong học kỳ I năm học 2026–2027. Hai ví dụ Charge và Hold lấy từ các mẫu 02 và 06 ở trang 9 của đề ELIT.
+Trong Báo cáo trên web, người học nhấn Nhật ký để mở nội dung và nhấn lại để thu gọn. Nhật ký cũng nằm ở trang 250 của bản PDF tổng hợp lưu riêng trên máy. Nhận xét về độ khó và tỷ lệ câu hỏi thuộc trải nghiệm của lớp tác giả trong học kỳ I năm học 2026–2027. Hai ví dụ Charge và Hold lấy từ các mẫu 02 và 06 ở trang 9 của đề ELIT.
 
 Đã cập nhật dòng ghi công trong ứng dụng, ba PDF và gói ZIP. `src/check_release.py` kiểm tra được đường dẫn mở nhật ký trên màn hình rộng 390 px và đối chiếu đủ 540 câu cùng 127 mục cần xem lại. Bản tổng hợp dùng một phông Times New Roman, chữ đen, đã so nội dung với cả ba PDF.
 
