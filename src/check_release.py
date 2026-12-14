@@ -67,12 +67,11 @@ def offline(page):
     page.get_by_text('Trộn 30 câu', exact=True).click()
     assert page.evaluate('new Set(list).size===30 && list.every(q=>q.l>=3)')
     page.locator('nav button').nth(2).click()
-    assert page.locator('#journal summary').is_hidden()
-    page.get_by_text('Về dự án', exact=True).click()
-    assert page.locator('#journal .entry').is_hidden()
-    page.get_by_text('Nhật ký', exact=True).click()
+    assert page.locator('#journal').is_visible()
+    assert page.locator('#journal .entry').is_visible()
     entry = page.locator('#journal .entry')
-    assert entry.is_visible() and '14/12/2026' in entry.inner_text()
+    assert '14/12/2026' in entry.inner_text()
+    assert page.locator('#courseLabel').inner_text() == 'Môn: Phương pháp Lập trình (C)'
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     page.locator('button').filter(has_text='Xem các câu chấm khác').click()
     assert page.evaluate('found.length') == 58

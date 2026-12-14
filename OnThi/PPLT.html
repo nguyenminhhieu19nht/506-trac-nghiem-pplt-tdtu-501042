@@ -100,16 +100,16 @@ html.ios button:not(.button):not(.choice):not(.item):not(.bubble){width:auto}htm
 }
 @container (max-width:310px){#pip #labTabs{display:grid;grid-template-columns:1fr 1fr}}
 
-#aboutStudy summary{cursor:pointer;padding:8px 0}
-#journal{margin:4px 0 0 12px}
-#journal .entry{max-width:68ch;font-size:16px;line-height:1.55;color:var(--text,inherit);overflow-wrap:anywhere}
+.author>span:last-child{text-align:center}
+#courseLabel{font-size:11px;font-weight:500;line-height:1.3;margin-top:2px}
+#journal>summary{font-size:19px;font-weight:650;cursor:pointer}
+#journal .entry{max-width:80ch;font-size:16px;line-height:1.55;overflow-wrap:anywhere}
 #journal .entry p{margin:10px 0}
 #journal .entry h3{margin:20px 0 6px}
 </style></head><body>
-<header><div class="bar"><button class="author" onclick="go(1)"><span class="logo">C</span><span>Nguyễn Minh Hiếu - Hệ thống Thông tin</span></button><nav></nav><button class="bubble" id="theme" onclick="theme()" aria-label="Đổi giao diện sáng tối"></button></div></header>
+<header><div class="bar"><button class="author" onclick="go(1)"><span class="logo">C</span><span>Nguyễn Minh Hiếu - Hệ thống Thông tin<small id="courseLabel">Môn: Phương pháp Lập trình (C)</small></span></button><nav></nav><button class="bubble" id="theme" onclick="theme()" aria-label="Đổi giao diện sáng tối"></button></div></header>
 <template id="projectInfo">
-<details class="small" id="aboutStudy"><summary>Về dự án</summary>
-<details id="journal"><summary>Nhật ký</summary>
+<details id="journal" class="box pad" open><summary>Nhật ký</summary>
 <div class="entry">
 <p><b>14/12/2026 · Nguyễn Minh Hiếu</b></p>
 <h3>Thi cuối kỳ</h3>
@@ -122,7 +122,7 @@ html.ios button:not(.button):not(.choice):not(.item):not(.bubble){width:auto}htm
 <p>Bạn hãy chọn một bộ dữ liệu mẫu, che kết quả rồi tự trả lời ba câu: Chương trình đi vào nhánh nào? Sau mỗi bước, biến nào thay đổi? Cuối cùng chương trình ghi gì ra tệp?</p>
 <p>Chẳng hạn, hãy thử hai ví dụ ở trang 9 của đề ELIT. Với <b>100 4 2 50 Charge</b>, kết quả là <b>25 0 0.000</b>. Chỉ đổi Charge thành Hold, kết quả lại là <b>20 20 0.000</b>. Theo bạn, quy tắc nào khiến hai số đầu thay đổi?</p>
 <p><b>Lưu ý:</b> Đây là trải nghiệm cá nhân của mình ở học kỳ I, năm học 2026–2027. Đề tài báo cáo, tỷ lệ câu hỏi, độ khó và trọng tâm thi ở các học kỳ sau có thể khác. Bạn nhớ xem đề cương và hướng dẫn của giảng viên lớp mình nhé.</p>
-</div></details></details>
+</div></details>
 </template>
 <main></main><div id="live" role="status"></div>
 <section id="pip" role="dialog" aria-label="Trình chạy C" hidden><div class="barC" title="Kéo để di chuyển"><b><i>play_fill</i> Chạy C</b><button id="mini" aria-label="Thu nhỏ" onclick="mode(winMode==='mini'?'normal':'mini')">−</button><button id="maxi" aria-label="Phóng to" onclick="mode(winMode==='maxi'?'normal':'maxi')">⛶</button><button id="closeC" aria-label="Đóng" onclick="closeC()">×</button></div><div class="lab"></div><div id="handle" title="Kéo để đổi kích thước"></div></section>
